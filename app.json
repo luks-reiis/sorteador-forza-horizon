@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "fc-scaffold",
-    "slug": "fc-scaffold",
+    "name": "Forza Companion",
+    "slug": "forza-companion",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "fcscaffold",
+    "scheme": "forza-companion",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
@@ -21,7 +21,7 @@
     },
     "web": {
       "bundler": "metro",
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [

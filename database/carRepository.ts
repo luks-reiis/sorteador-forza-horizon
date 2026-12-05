@@ -1,0 +1,176 @@
+import type { SQLiteDatabase } from 'expo-sqlite';
+
+import type { CarClass, ForzaCar, GameId } from './types';
+
+export type Pool = 'all' | 'owned' | 'missing';
+
+export interface CarFilter {
+  gameId: GameId;
+  pool?: Pool;
+  wishlistOnly?: boolean;
+  carClasses?: CarClass[];
+  make?: string;
+  rarity?: string;
+  maxPrice?: number;
+  search?: string;
+}
+
+export type CarFlag = 'owned' | 'wishlist' | 'favorite';
+
+const FLAG_COLUMNS: Record<CarFlag, string> = {
+  owned: 'is_owned',
+  wishlist: 'is_wishlist',
+  favorite: 'is_favorite',
+};
+
+const CAR_COLUMNS = `
+  id, game_id, year, make, model, full_name, pi, car_class, rarity, price,
+  acquisition, image_url, is_owned, is_wishlist, is_favorite, times_rolled
+`;
+
+interface CarRow {
+  id: string;
+  game_id: GameId;
+  year: number;
+  make: string;
+  model: string;
+  full_name: string;
+  pi: number;
+  car_class: CarClass;
+  rarity: string | null;
+  price: number | null;
+  acquisition: string | null;
+  image_url: string | null;
+  is_owned: number;
+  is_wishlist: number;
+  is_favorite: number;
+  times_rolled: number;
+}
+
+export interface GameProgress {
+  total: number;
+  owned: number;
+  wishlistCount: number;
+  wishlistCost: number;
+  wishlistWithoutPrice: number;
+}
+
+function toCar(row: CarRow): ForzaCar {
+  return {
+    id: row.id,
+    gameId: row.game_id,
+    year: row.year,
+    make: row.make,
+    model: row.model,
+    fullName: row.full_name,
+    pi: row.pi,
+    carClass: row.car_class,
+    rarity: row.rarity,
+    price: row.price,
+    acquisition: row.acquisition,
+    imageUrl: row.image_url,
+    isOwned: row.is_owned === 1,
+    isWishlist: row.is_wishlist === 1,
+    isFavorite: row.is_favorite === 1,
+    timesRolled: row.times_rolled,
+  };
+}
+
+function buildWhere(filter: CarFilter): { where: string; params: (string | number)[] } {
+  const clauses = ['game_id = ?'];
+  const params: (string | number)[] = [filter.gameId];
+
+  if (filter.pool === 'owned') clauses.push('is_owned = 1');
+  if (filter.pool === 'missing') clauses.push('is_owned = 0');
+  if (filter.wishlistOnly) clauses.push('is_wishlist = 1');
+  if (filter.carClasses?.length) {
+    clauses.push(`car_class IN (${filter.carClasses.map(() => '?').join(', ')})`);
+    params.push(...filter.carClasses);
+  }
+  if (filter.make) {
+    clauses.push('make = ?');
+    params.push(filter.make);
+  }
+  if (filter.rarity) {
+    clauses.push('rarity = ?');
+    params.push(filter.rarity);
+  }
+  if (filter.maxPrice !== undefined) {
+    clauses.push('price IS NOT NULL AND price <= ?');
+    params.push(filter.maxPrice);
+  }
+  if (filter.search?.trim()) {
+    clauses.push('full_name LIKE ?');
+    params.push(`%${filter.search.trim()}%`);
+  }
+
+  return { where: clauses.join(' AND '), params };
+}
+
+export async function listCars(db: SQLiteDatabase, filter: CarFilter): Promise<ForzaCar[]> {
+  const { where, params } = buildWhere(filter);
+  const rows = await db.getAllAsync<CarRow>(
+    `SELECT ${CAR_COLUMNS} FROM cars WHERE ${where} ORDER BY make, model`,
+    params,
+  );
+  return rows.map(toCar);
+}
+
+export async function pickRandomCar(db: SQLiteDatabase, filter: CarFilter): Promise<ForzaCar | null> {
+  const { where, params } = buildWhere(filter);
+  const row = await db.getFirstAsync<CarRow>(
+    `SELECT ${CAR_COLUMNS} FROM cars WHERE ${where} ORDER BY RANDOM() LIMIT 1`,
+    params,
+  );
+  return row ? toCar(row) : null;
+}
+
+export async function listMakes(db: SQLiteDatabase, gameId: GameId): Promise<string[]> {
+  const rows = await db.getAllAsync<{ make: string }>(
+    'SELECT DISTINCT make FROM cars WHERE game_id = ? ORDER BY make',
+    [gameId],
+  );
+  return rows.map((row) => row.make);
+}
+
+export async function setCarFlag(
+  db: SQLiteDatabase,
+  carId: string,
+  flag: CarFlag,
+  value: boolean,
+): Promise<void> {
+  await db.runAsync(`UPDATE cars SET ${FLAG_COLUMNS[flag]} = ? WHERE id = ?`, [value ? 1 : 0, carId]);
+}
+
+export async function recordRoll(db: SQLiteDatabase, carId: string): Promise<void> {
+  await db.runAsync('UPDATE cars SET times_rolled = times_rolled + 1 WHERE id = ?', [carId]);
+}
+
+/** Progresso de coleção e custo da lista de compras (só carros marcados e ainda não possuídos). */
+export async function getGameProgress(db: SQLiteDatabase, gameId: GameId): Promise<GameProgress> {
+  const row = await db.getFirstAsync<{
+    total: number;
+    owned: number;
+    wishlist_count: number;
+    wishlist_cost: number;
+    wishlist_without_price: number;
+  }>(
+    `SELECT
+       COUNT(*) AS total,
+       COALESCE(SUM(is_owned), 0) AS owned,
+       COALESCE(SUM(CASE WHEN is_wishlist = 1 AND is_owned = 0 THEN 1 ELSE 0 END), 0) AS wishlist_count,
+       COALESCE(SUM(CASE WHEN is_wishlist = 1 AND is_owned = 0 THEN price END), 0) AS wishlist_cost,
+       COALESCE(SUM(CASE WHEN is_wishlist = 1 AND is_owned = 0 AND price IS NULL THEN 1 ELSE 0 END), 0)
+         AS wishlist_without_price
+     FROM cars WHERE game_id = ?`,
+    [gameId],
+  );
+
+  return {
+    total: row?.total ?? 0,
+    owned: row?.owned ?? 0,
+    wishlistCount: row?.wishlist_count ?? 0,
+    wishlistCost: row?.wishlist_cost ?? 0,
+    wishlistWithoutPrice: row?.wishlist_without_price ?? 0,
+  };
+}
