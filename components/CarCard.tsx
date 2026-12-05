@@ -1,5 +1,6 @@
+import { Image } from 'expo-image';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { Check, Plus, Minus, Star } from 'lucide-react-native';
+import { Car, Check, Plus, Minus, Star } from 'lucide-react-native';
 
 import { formatPrice } from '@/lib/format';
 import type { CarFlag } from '@/database/carRepository';
@@ -16,14 +17,17 @@ export function CarCard({ car, onToggle }: CarCardProps) {
 
   return (
     <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-      <View style={styles.info}>
-        <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
-          {car.fullName}
-        </Text>
-        <Text style={{ color: colors.muted, fontSize: 13 }}>
-          {car.year} · PI {car.pi} · Classe {car.carClass}
-          {car.price !== null ? ` · ${formatPrice(car.price)} cr` : ' · preço indisponível'}
-        </Text>
+      <View style={styles.header}>
+        <CarImage uri={car.imageUrl} />
+        <View style={styles.info}>
+          <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
+            {car.fullName}
+          </Text>
+          <Text style={{ color: colors.muted, fontSize: 13 }}>
+            {car.year} · PI {car.pi} · Classe {car.carClass}
+            {car.price !== null ? ` · ${formatPrice(car.price)} cr` : ' · preço indisponível'}
+          </Text>
+        </View>
       </View>
       <View style={styles.actions}>
         <ActionButton
@@ -47,6 +51,34 @@ export function CarCard({ car, onToggle }: CarCardProps) {
         />
       </View>
     </View>
+  );
+}
+
+interface CarImageProps {
+  uri: string | null;
+}
+
+/** Miniatura do carro; sem imagem, mostra um placeholder do mesmo tamanho. */
+function CarImage({ uri }: CarImageProps) {
+  const colors = useThemeColors();
+
+  if (!uri) {
+    return (
+      <View style={[styles.image, styles.placeholder, { backgroundColor: colors.border }]}>
+        <Car size={28} color={colors.muted} />
+      </View>
+    );
+  }
+
+  return (
+    <Image
+      source={{ uri }}
+      style={[styles.image, { backgroundColor: colors.border }]}
+      contentFit="cover"
+      cachePolicy="memory-disk"
+      transition={150}
+      accessibilityLabel="Imagem do carro"
+    />
   );
 }
 
@@ -83,8 +115,23 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
   },
-  info: {
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
     marginBottom: 10,
+  },
+  image: {
+    width: 112,
+    height: 70,
+    borderRadius: 8,
+  },
+  placeholder: {
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  info: {
+    flex: 1,
   },
   name: {
     fontSize: 16,

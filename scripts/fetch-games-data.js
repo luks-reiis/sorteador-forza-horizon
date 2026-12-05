@@ -9,6 +9,8 @@ const path = require('node:path');
 const API = 'https://forza.fandom.com/api.php';
 const USER_AGENT = 'forza-companion-data-fetcher/1.0 (personal project)';
 const REQUEST_INTERVAL_MS = 1000;
+const IMAGE_WIDTH = 400;
+const IMAGE_EXTENSION = /\.(png|jpe?g|webp)$/i;
 const OUTPUT_DIR = path.join(__dirname, '..', 'assets', 'data');
 
 const GAMES = {
@@ -135,9 +137,43 @@ function slugify(text) {
     .replace(/^-|-$/g, '');
 }
 
-function imageUrlFromFile(file) {
-  if (!file) return null;
-  return `https://forza.fandom.com/wiki/Special:FilePath/${encodeURIComponent(file.trim())}`;
+/** Só letras e números em minúsculo, para comparar nomes de carro com nomes de arquivo. */
+function normalizeName(text) {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '');
+}
+
+/**
+ * Associa cada carro a um único arquivo do wiki nomeado "<JOGO> <Marca> <Modelo>".
+ * Aceita também "<JOGO> <Marca> <Modelo> Front" quando não há arquivo exato.
+ * Carros com nome repetido no jogo, ou com mais de um arquivo candidato, ficam sem imagem.
+ * Devolve um Map de car.id para o nome do arquivo.
+ */
+function matchCarImages(gameId, cars, files) {
+  const prefix = gameId.toUpperCase();
+  const filesByName = new Map();
+  for (const file of files) {
+    const key = normalizeName(file.name.replace(IMAGE_EXTENSION, ''));
+    filesByName.set(key, [...(filesByName.get(key) || []), file.name]);
+  }
+  const nameCounts = new Map();
+  for (const car of cars) {
+    const key = normalizeName(car.fullName);
+    nameCounts.set(key, (nameCounts.get(key) || 0) + 1);
+  }
+  const matches = new Map();
+  for (const car of cars) {
+    if (nameCounts.get(normalizeName(car.fullName)) > 1) continue;
+    const candidates =
+      filesByName.get(normalizeName(`${prefix} ${car.fullName}`)) ||
+      filesByName.get(normalizeName(`${prefix} ${car.fullName} Front`)) ||
+      [];
+    if (candidates.length === 1) matches.set(car.id, candidates[0]);
+  }
+  return matches;
 }
 
 /** Converte uma linha de template em um carro, ou null se não for uma linha de carro. */
@@ -147,7 +183,6 @@ function parseCarLine(line, gameId) {
   // Argumentos nomeados (other=, life=, lvl=) não são posicionais e deslocariam os índices.
   const args = splitTemplate(line).filter((a) => /^image\s*=/i.test(a) || !/^[a-z_]+\s*=/i.test(a));
   const get = (index) => (index !== undefined && index < args.length ? args[index] : '');
-  const image = args.find((a) => /^image\s*=/i.test(a));
 
   const linkName = format.link !== undefined ? linkTarget(get(format.link)) : '';
   const altName = format.alt !== undefined ? get(format.alt) : '';
@@ -173,7 +208,7 @@ function parseCarLine(line, gameId) {
     acquisition: acquisitionCode
       ? ACQUISITION_LABELS[acquisitionCode.toLowerCase()] || acquisitionCode
       : null,
-    imageUrl: image ? imageUrlFromFile(image.replace(/^image\s*=/i, '')) : null,
+    imageUrl: null,
   };
 }
 
@@ -193,30 +228,87 @@ function parseCarsFromWikitext(wikitext, gameId) {
   return cars;
 }
 
-async function fetchWikitext(title) {
-  const url = `${API}?action=parse&prop=wikitext&format=json&page=${encodeURIComponent(title)}`;
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Chamada à API MediaWiki, respeitando o intervalo entre requisições. */
+async function apiGet(params) {
+  await sleep(REQUEST_INTERVAL_MS);
+  const url = `${API}?${new URLSearchParams({ format: 'json', ...params })}`;
   const response = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
-  if (!response.ok) throw new Error(`HTTP ${response.status} para ${title}`);
+  if (!response.ok) throw new Error(`HTTP ${response.status} para ${url}`);
   const data = await response.json();
-  if (data.error) throw new Error(`${title}: ${data.error.info || data.error.code}`);
+  if (data.error) throw new Error(data.error.info || data.error.code);
+  return data;
+}
+
+async function fetchWikitext(title) {
+  const data = await apiGet({ action: 'parse', prop: 'wikitext', page: title });
   return data.parse.wikitext['*'];
 }
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+/** Lista todos os arquivos de imagem do wiki cujo nome começa com o código do jogo. */
+async function fetchGameFiles(gameId) {
+  const files = [];
+  let continueParams = {};
+  do {
+    const data = await apiGet({
+      action: 'query',
+      list: 'allimages',
+      aiprefix: `${gameId.toUpperCase()} `,
+      ailimit: '500',
+      aiprop: 'mime',
+      ...continueParams,
+    });
+    files.push(...data.query.allimages.filter((f) => f.mime.startsWith('image/')));
+    continueParams = data.continue || null;
+  } while (continueParams);
+  return files;
+}
+
+/** Miniaturas de IMAGE_WIDTH px, em lotes de 50 títulos (limite da API). */
+async function fetchThumbUrls(fileNames) {
+  const thumbs = new Map();
+  const titles = fileNames.map((name) => `File:${name.replaceAll('_', ' ')}`);
+  for (let i = 0; i < titles.length; i += 50) {
+    const data = await apiGet({
+      action: 'query',
+      prop: 'imageinfo',
+      iiprop: 'url',
+      iiurlwidth: String(IMAGE_WIDTH),
+      titles: titles.slice(i, i + 50).join('|'),
+    });
+    for (const page of Object.values(data.query.pages)) {
+      const info = page.imageinfo && page.imageinfo[0];
+      if (info) thumbs.set(page.title.replace(/^File:/, ''), info.thumburl);
+    }
+  }
+  return thumbs;
+}
+
+/** Preenche car.imageUrl com a miniatura do arquivo correspondente, ou deixa null. */
+async function attachImages(gameId, cars) {
+  const files = await fetchGameFiles(gameId);
+  const matches = matchCarImages(gameId, cars, files);
+  const thumbs = await fetchThumbUrls([...new Set(matches.values())]);
+  for (const car of cars) {
+    const fileName = matches.get(car.id);
+    car.imageUrl = fileName ? thumbs.get(fileName.replaceAll('_', ' ')) || null : null;
+  }
+  return cars.filter((car) => car.imageUrl).length;
+}
 
 async function main() {
   const requested = process.argv.slice(2);
   const gameIds = requested.length ? requested : Object.keys(GAMES);
   fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
-  for (let i = 0; i < gameIds.length; i++) {
-    const gameId = gameIds[i];
+  for (const gameId of gameIds) {
     const game = GAMES[gameId];
     if (!game) throw new Error(`Jogo desconhecido: ${gameId}`);
-    if (i > 0) await sleep(REQUEST_INTERVAL_MS);
 
     const wikitext = await fetchWikitext(game.title);
     const cars = parseCarsFromWikitext(wikitext, gameId);
+    const withImage = await attachImages(gameId, cars);
     const output = {
       gameId,
       source: `https://forza.fandom.com/wiki/${game.title.replace(/ /g, '_')}`,
@@ -224,11 +316,11 @@ async function main() {
       cars,
     };
     fs.writeFileSync(path.join(OUTPUT_DIR, `${gameId}.json`), JSON.stringify(output, null, 2) + '\n');
-    console.log(`${gameId}: ${cars.length} carros`);
+    console.log(`${gameId}: ${cars.length} carros, ${withImage} com imagem`);
   }
 }
 
-module.exports = { parseCarsFromWikitext, parseCarLine, splitTemplate, classFromPi, splitMakeModel };
+module.exports = { parseCarsFromWikitext, parseCarLine, splitTemplate, classFromPi, splitMakeModel, matchCarImages };
 
 if (require.main === module) {
   main().catch((error) => {

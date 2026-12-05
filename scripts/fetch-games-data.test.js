@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { parseCarLine, classFromPi } = require('./fetch-games-data.js');
+const { parseCarLine, classFromPi, matchCarImages } = require('./fetch-games-data.js');
 
 test('FH4 named args do not shift positional fields', () => {
   const car = parseCarLine(
@@ -24,13 +24,38 @@ test('FH5 nowiki pipe stays inside the name', () => {
   assert.equal(car.pi, 748);
 });
 
-test('FH3 image param is kept and links with text are unwrapped', () => {
+test('wikitext image param is ignored; links with text are unwrapped', () => {
   const car = parseCarLine(
     '{{CarListFH3|2010|[[Abarth 500 Esseesse|Abarth 500]]|563|S2|image=Abarth 500.jpg|1|2}}',
     'fh3',
   );
   assert.equal(car.fullName, 'Abarth 500 Esseesse');
-  assert.match(car.imageUrl, /Special:FilePath\/Abarth%20500\.jpg$/);
+  assert.equal(car.imageUrl, null);
+});
+
+test('image match uses the exact game-prefixed file, then the Front view', () => {
+  const cars = [
+    { id: 'a', fullName: 'Abarth 124 Spider' },
+    { id: 'b', fullName: 'Abarth 695 Biposto' },
+  ];
+  const files = [
+    { name: 'FH6_Abarth_124_Spider.png' },
+    { name: 'FH6_Abarth_695_Biposto_Front.jpg' },
+    { name: 'FH5_Abarth_124_Spider.png' },
+  ];
+  const matches = matchCarImages('fh6', cars, files);
+  assert.equal(matches.get('a'), 'FH6_Abarth_124_Spider.png');
+  assert.equal(matches.get('b'), 'FH6_Abarth_695_Biposto_Front.jpg');
+});
+
+test('image match skips duplicate car names and ambiguous files', () => {
+  const cars = [
+    { id: 'x1', fullName: 'Audi RS 6' },
+    { id: 'x2', fullName: 'Audi RS 6' },
+    { id: 'y', fullName: 'Audi RS 4' },
+  ];
+  const files = [{ name: 'FH6_Audi_RS_4.png' }, { name: 'FH6_Audi_RS_4.jpg' }];
+  assert.equal(matchCarImages('fh6', cars, files).size, 0);
 });
 
 test('class thresholds follow PI bands', () => {

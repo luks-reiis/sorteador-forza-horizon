@@ -11,16 +11,17 @@ import type { GameSnapshot } from './types';
 const SNAPSHOTS = [fh1, fh2, fh3, fh4, fh5, fh6] as GameSnapshot[];
 
 const INSERT_CAR_SQL = `
-  INSERT OR IGNORE INTO cars
+  INSERT INTO cars
     (id, game_id, year, make, model, full_name, pi, car_class, rarity, price, acquisition, image_url)
   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  ON CONFLICT(id) DO UPDATE SET image_url = excluded.image_url
 `;
 
 const PROGRESS_STEP = 50;
 
 /**
- * Insere os carros dos snapshots. INSERT OR IGNORE preserva o progresso do usuário
- * (garagem, lista de compras, favoritos) caso o mesmo carro já exista.
+ * Insere os carros dos snapshots. Carros já existentes têm só a imagem atualizada,
+ * preservando o progresso do usuário (garagem, lista de compras, favoritos).
  */
 export async function seedSnapshots(
   db: SQLiteDatabase,

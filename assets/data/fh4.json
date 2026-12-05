@@ -43,7 +43,7 @@
       "rarity": "Rare",
       "price": 48000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d6/FH4_Abarth_695_Biposto_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190520173910"
     },
     {
       "id": "fh4-1980-abarth-fiat-131",
@@ -57,7 +57,7 @@
       "rarity": "Common",
       "price": 38000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH4_Abarth_Fiat_131_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190520173911"
     },
     {
       "id": "fh4-2001-acura-integra-type-r",
@@ -71,7 +71,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c1/FH4_Acura_Integra_Type-R_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925222132"
     },
     {
       "id": "fh4-2002-acura-rsx-type-s",
@@ -85,7 +85,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/41/FH4_Acura_RSX_Type_S_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003212820"
     },
     {
       "id": "fh4-2017-acura-nsx-2017",
@@ -113,7 +113,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8c/FH4_Alfa_Romeo_155_Q4.jpg/revision/latest/scale-to-width-down/400?cb=20201221222635"
     },
     {
       "id": "fh4-2014-alfa-romeo-4c",
@@ -127,7 +127,7 @@
       "rarity": "Rare",
       "price": 74000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/af/FH4_Alfa_Romeo_4C_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192909"
     },
     {
       "id": "fh4-2007-alfa-romeo-8c-competizione",
@@ -141,7 +141,7 @@
       "rarity": "Epic",
       "price": 300000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dc/FH4_Alfa_Romeo_8C_Competizione_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192909"
     },
     {
       "id": "fh4-2007-alfa-romeo-8c-competizione-forza-edition",
@@ -155,7 +155,7 @@
       "rarity": "Forza Edition",
       "price": 550000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d4/FH4_Alfa_Romeo_8C_Competizione_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028172124"
     },
     {
       "id": "fh4-1968-alfa-romeo-33-stradale",
@@ -169,7 +169,7 @@
       "rarity": "Legendary",
       "price": 10000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4e/FH4_Alfa_Romeo_33_Stradale_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192909"
     },
     {
       "id": "fh4-1965-alfa-romeo-giulia-sprint-gta-stradale",
@@ -183,7 +183,7 @@
       "rarity": "Rare",
       "price": 300000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c3/FH4_Alfa_Romeo_Giulia_Sprint_GTA_Stradale_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192910"
     },
     {
       "id": "fh4-1965-alfa-romeo-giulia-tz2",
@@ -197,7 +197,7 @@
       "rarity": "Legendary",
       "price": 2500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fc/FH4_Alfa_Romeo_Giulia_TZ2_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192910"
     },
     {
       "id": "fh4-2017-alfa-romeo-giulia-quadrifoglio",
@@ -211,7 +211,7 @@
       "rarity": "Rare",
       "price": 120000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a3/FH4_Alfa_Romeo_Giulia_Quadrifoglio_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004192910"
     },
     {
       "id": "fh4-2017-alfa-romeo-giulia-quadrifoglio-forza-edition",
@@ -225,7 +225,7 @@
       "rarity": "Forza Edition",
       "price": 370000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/be/FH4_Alfa_Romeo_Giulia_Quadrifoglio_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028172219"
     },
     {
       "id": "fh4-1934-alfa-romeo-p3",
@@ -239,7 +239,7 @@
       "rarity": "Legendary",
       "price": 10000000,
       "acquisition": "purchase",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e9/FH4_Alfa_Romeo_P3_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213114307"
     },
     {
       "id": "fh4-2018-alfa-romeo-stelvio-quadrifoglio",
@@ -267,7 +267,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH4_Alpine_A110_Front.jpg/revision/latest/scale-to-width-down/400?cb=20210301225544"
     },
     {
       "id": "fh4-2015-alumi-craft-class-10-race-car",
@@ -295,7 +295,7 @@
       "rarity": "Forza Edition",
       "price": 350000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/85/FH4_Alumi_Craft_Class_10_Race_Car_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028172034"
     },
     {
       "id": "fh4-1973-amc-gremlin-x",
@@ -309,7 +309,7 @@
       "rarity": "Common",
       "price": 35000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ec/FH4_AMC_Gremlin_X_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210313"
     },
     {
       "id": "fh4-1971-amc-javelin-amx",
@@ -323,7 +323,7 @@
       "rarity": "Rare",
       "price": 35000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/55/FH4_AMC_Javelin_AMX_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210313"
     },
     {
       "id": "fh4-1970-amc-rebel-the-machine",
@@ -351,7 +351,7 @@
       "rarity": "Legendary",
       "price": 850000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH4_AMG_Transport_Dynamics_M12S_Warthog_CST_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210313"
     },
     {
       "id": "fh4-2018-apollo-intensa-emozione",
@@ -407,7 +407,7 @@
       "rarity": "Epic",
       "price": 240000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/09/FH4_Ascari_KZ1R_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210313"
     },
     {
       "id": "fh4-1960-aston-martin-db4-gt-zagato",
@@ -421,7 +421,7 @@
       "rarity": "Legendary",
       "price": 500000,
       "acquisition": "Barn Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5b/FH4_Aston_Martin_DB4_GT_Zagato_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926013006"
     },
     {
       "id": "fh4-1964-aston-martin-db5",
@@ -435,7 +435,7 @@
       "rarity": "Legendary",
       "price": 800000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH4_Aston_Martin_DB5_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210314"
     },
     {
       "id": "fh4-2017-aston-martin-db11",
@@ -449,7 +449,7 @@
       "rarity": "Epic",
       "price": 300000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/82/FH4_Aston_Martin_DB11_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210314"
     },
     {
       "id": "fh4-2017-aston-martin-db11-preorder-car",
@@ -477,7 +477,7 @@
       "rarity": "Legendary",
       "price": 10000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH4_Aston_Martin_DBR1_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210314"
     },
     {
       "id": "fh4-2019-aston-martin-dbs-superleggera",
@@ -505,7 +505,7 @@
       "rarity": "Legendary",
       "price": 1400000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/72/FH4_Aston_Martin_One-77_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210314"
     },
     {
       "id": "fh4-2013-aston-martin-v12-vantage-s",
@@ -519,7 +519,7 @@
       "rarity": "Epic",
       "price": 240000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH4_Aston_Martin_V12_Vantage_S_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210354"
     },
     {
       "id": "fh4-2017-aston-martin-vanquish-zagato-coupe",
@@ -561,7 +561,7 @@
       "rarity": "Rare",
       "price": 348000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2b/FH4_Aston_Martin_Vanquish_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210354"
     },
     {
       "id": "fh4-2016-aston-martin-vantage-gt12",
@@ -575,7 +575,7 @@
       "rarity": "Epic",
       "price": 400000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7a/FH4_Aston_Martin_Vantage_GT12_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210355"
     },
     {
       "id": "fh4-2016-aston-martin-vulcan",
@@ -589,7 +589,7 @@
       "rarity": "Legendary",
       "price": 1500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/25/FH4_Aston_Martin_Vulcan_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004210355"
     },
     {
       "id": "fh4-2017-aston-martin-vulcan-amr-pro",
@@ -617,7 +617,7 @@
       "rarity": "Forza Edition",
       "price": 1750000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0c/FH4_Aston_Martin_Vulcan_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926013005"
     },
     {
       "id": "fh4-2018-ats-gt",
@@ -659,7 +659,7 @@
       "rarity": "Epic",
       "price": 290000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/50/FH4_Audi_R8_Coupe_V10_Plus_5-2_FSI_Quattro_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223710"
     },
     {
       "id": "fh4-2016-audi-r8-v10-plus",
@@ -673,7 +673,7 @@
       "rarity": "Epic",
       "price": 242000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7a/FH4_Audi_R8_V10_Plus_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223710"
     },
     {
       "id": "fh4-1995-audi-rs-2-avant",
@@ -701,7 +701,7 @@
       "rarity": "Common",
       "price": 42000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f9/FH4_Audi_RS_3_Sportback_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223711"
     },
     {
       "id": "fh4-2006-audi-rs-4",
@@ -715,7 +715,7 @@
       "rarity": "Rare",
       "price": 53000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fe/FH4_Audi_RS_4_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223711"
     },
     {
       "id": "fh4-2001-audi-rs-4-avant-2001",
@@ -729,7 +729,7 @@
       "rarity": "Rare",
       "price": 94000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/21/FH4_Audi_RS_4_Avant_2001_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223711"
     },
     {
       "id": "fh4-2013-audi-rs-4-avant-2013",
@@ -771,7 +771,7 @@
       "rarity": "Rare",
       "price": 105000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/88/FH4_Audi_RS_6_2003_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223711"
     },
     {
       "id": "fh4-2009-audi-rs-6-2009",
@@ -785,7 +785,7 @@
       "rarity": "Rare",
       "price": 155000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH4_Audi_RS_6_2009_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223711"
     },
     {
       "id": "fh4-2015-audi-rs-6-avant-2015",
@@ -869,7 +869,7 @@
       "rarity": "Common",
       "price": 52000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2b/FH4_Audi_TTS_Coupe_front.jpg/revision/latest/scale-to-width-down/400?cb=20181001232102"
     },
     {
       "id": "fh4-1964-austin-fx4-taxi",
@@ -883,7 +883,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9e/FH4_Austin_FX4_Taxi_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181026165546"
     },
     {
       "id": "fh4-1924-austin-seven",
@@ -911,7 +911,7 @@
       "rarity": "Common",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/01/FH4_Austin-Healey_3000_MKIII_front.jpg/revision/latest/scale-to-width-down/400?cb=20181005020449"
     },
     {
       "id": "fh4-1958-austin-healey-sprite-mki",
@@ -925,7 +925,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/44/FH4_Austin-Healey_Sprite_MKI_front.jpg/revision/latest/scale-to-width-down/400?cb=20181005020449"
     },
     {
       "id": "fh4-1939-auto-union-type-d",
@@ -953,7 +953,7 @@
       "rarity": "Epic",
       "price": 160000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/06/FH4_BAC_Mono_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190207112012"
     },
     {
       "id": "fh4-1931-bentley-4-1-2-liter-supercharged",
@@ -995,7 +995,7 @@
       "rarity": "Epic",
       "price": 180000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f0/FH4_Bentley_Bentayga_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190521191217"
     },
     {
       "id": "fh4-2013-bentley-continental-gt-speed",
@@ -1093,7 +1093,7 @@
       "rarity": "Rare",
       "price": 140000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e9/FH4_BMW_i8_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190124194901"
     },
     {
       "id": "fh4-2018-bmw-i8-roadster",
@@ -1107,7 +1107,7 @@
       "rarity": "Rare",
       "price": 150000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH4_BMW_i8_Roadster_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181031210945"
     },
     {
       "id": "fh4-1957-bmw-isetta-300-export",
@@ -1135,7 +1135,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7b/FH4_BMW_850CSi.jpg/revision/latest/scale-to-width-down/400?cb=20201202094626"
     },
     {
       "id": "fh4-1981-bmw-m1",
@@ -1149,7 +1149,7 @@
       "rarity": "Epic",
       "price": 585000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ec/FH4_BMW_M1_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190209233018"
     },
     {
       "id": "fh4-2016-bmw-m2-coupe",
@@ -1163,7 +1163,7 @@
       "rarity": "Common",
       "price": 69000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/11/FH4_BMW_M2_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208184716"
     },
     {
       "id": "fh4-1991-bmw-m3-1991",
@@ -1233,7 +1233,7 @@
       "rarity": "Epic",
       "price": 120000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH4_BMW_M3-GTR.jpg/revision/latest/scale-to-width-down/400?cb=20190328221751"
     },
     {
       "id": "fh4-2010-bmw-m3-gts",
@@ -1261,7 +1261,7 @@
       "rarity": "Rare",
       "price": 92000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7a/FH4_BMW_M4_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190521182359"
     },
     {
       "id": "fh4-2016-bmw-m4-gts",
@@ -1275,7 +1275,7 @@
       "rarity": "Epic",
       "price": 135000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH4_BMW_M4_GTS_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190209231609"
     },
     {
       "id": "fh4-1988-bmw-m5-1988",
@@ -1303,7 +1303,7 @@
       "rarity": "Forza Edition",
       "price": 304000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH4_BMW_M5_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171719"
     },
     {
       "id": "fh4-1995-bmw-m5-1995",
@@ -1401,7 +1401,7 @@
       "rarity": "Forza Edition",
       "price": 370000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a7/FH4_BMW_M6_Coupe_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171833"
     },
     {
       "id": "fh4-2011-bmw-x5-m",
@@ -1443,7 +1443,7 @@
       "rarity": "Common",
       "price": 30000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/14/FH4_BMW_Z3_M_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208173203"
     },
     {
       "id": "fh4-2008-bmw-z4-m-coupe",
@@ -1457,7 +1457,7 @@
       "rarity": "Rare",
       "price": 82000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/30/FH4_BMW_Z4_M_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208173755"
     },
     {
       "id": "fh4-2019-bmw-z4-roadster",
@@ -1471,7 +1471,7 @@
       "rarity": "Rare",
       "price": 35000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH4_BMW_Z4_Roadster.jpg/revision/latest/scale-to-width-down/400?cb=20190328222531"
     },
     {
       "id": "fh4-2011-bmw-z4-sdrive35is",
@@ -1485,7 +1485,7 @@
       "rarity": "Rare",
       "price": 58000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1f/FH4_BMW_Z4_sDrive35is_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208174401"
     },
     {
       "id": "fh4-2012-bowler-exr-s",
@@ -1513,7 +1513,7 @@
       "rarity": "Legendary",
       "price": 2400000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/da/FH4_Bugatti_Chiron_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213150130"
     },
     {
       "id": "fh4-2019-bugatti-divo",
@@ -1527,7 +1527,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6a/FH4_Bugatti_Divo_Front.jpg/revision/latest/scale-to-width-down/400?cb=20191025080531"
     },
     {
       "id": "fh4-1992-bugatti-eb110-super-sport",
@@ -1597,7 +1597,7 @@
       "rarity": "Rare",
       "price": 130000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/49/FH4_Buick_Regal_GNX_front.jpg/revision/latest/scale-to-width-down/400?cb=20181001234944"
     },
     {
       "id": "fh4-2016-cadillac-ats-v",
@@ -1611,7 +1611,7 @@
       "rarity": "Common",
       "price": 65000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dd/FH4_Cadillac_ATS-V_Front.jpeg/revision/latest/scale-to-width-down/400?cb=20181106163136"
     },
     {
       "id": "fh4-2016-cadillac-cts-v-sedan",
@@ -1625,7 +1625,7 @@
       "rarity": "Common",
       "price": 80000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH4_Cadillac_CTS-V_Sedan_front.jpg/revision/latest/scale-to-width-down/400?cb=20181001235527"
     },
     {
       "id": "fh4-1959-cadillac-eldorado-biarritz-convertible",
@@ -1709,7 +1709,7 @@
       "rarity": "Forza Edition",
       "price": 332000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cc/FH4_Caterham_Superlight_R500_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171111"
     },
     {
       "id": "fh4-1955-chevrolet-150-utility-sedan",
@@ -1807,7 +1807,7 @@
       "rarity": "Rare",
       "price": 86000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/47/FH4_Chevrolet_Camaro_Z28_2015_front.jpg/revision/latest/scale-to-width-down/400?cb=20181002001143"
     },
     {
       "id": "fh4-2017-chevrolet-camaro-zl1-2017",
@@ -2143,7 +2143,7 @@
       "rarity": "Forza Edition",
       "price": 297000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/30/FH4_Chevrolet_Nova_Super_Sport_396_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171602"
     },
     {
       "id": "fh4-2018-deberti-chevrolet-silverado-1500-drift-truck",
@@ -2171,7 +2171,7 @@
       "rarity": "Rare",
       "price": 60000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b7/FH4_Chrysler_VH_Valiant_Charger_RT_E49_front.jpg/revision/latest/scale-to-width-down/400?cb=20181002002250"
     },
     {
       "id": "fh4-1975-citroen-ds-23",
@@ -2199,7 +2199,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7a/FH4_Datsun_510_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181101200004"
     },
     {
       "id": "fh4-1970-dodge-challenger-r-t",
@@ -2325,7 +2325,7 @@
       "rarity": "Epic",
       "price": 95000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH4_Dodge_SRT_Viper_GTS_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925220929"
     },
     {
       "id": "fh4-2016-dodge-viper-acr",
@@ -2353,7 +2353,7 @@
       "rarity": "Rare",
       "price": 75000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/00/FH4_Dodge_Viper_GTS_ACR_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925221456"
     },
     {
       "id": "fh4-2008-dodge-viper-srt10-acr",
@@ -2409,7 +2409,7 @@
       "rarity": "Legendary",
       "price": 550000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/70/FH4_Eagle_Speedster_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181031213032"
     },
     {
       "id": "fh4-2018-exomotive-exocet-off-road",
@@ -2493,7 +2493,7 @@
       "rarity": "Legendary",
       "price": 10000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/25/FH4_Ferrari_250_GTO_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190406125934"
     },
     {
       "id": "fh4-1963-ferrari-250lm",
@@ -2703,7 +2703,7 @@
       "rarity": "Epic",
       "price": 690000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0f/FH4_Ferrari_599_GTO_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925212600"
     },
     {
       "id": "fh4-2010-ferrari-599xx",
@@ -2731,7 +2731,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/02/FH4_Ferrari_599XX_Evolution_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426140815"
     },
     {
       "id": "fh4-2017-ferrari-812-superfast",
@@ -2815,7 +2815,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/bf/FH4_Ferrari_F12tdf_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213171125"
     },
     {
       "id": "fh4-1987-ferrari-f40",
@@ -2871,7 +2871,7 @@
       "rarity": "Legendary",
       "price": 1200000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/90/FH4_Ferrari_F50_GT_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426144337"
     },
     {
       "id": "fh4-1996-ferrari-f50-gt-welcome-pack",
@@ -2927,7 +2927,7 @@
       "rarity": "Legendary",
       "price": 2500000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/51/FH4_Ferrari_FXX_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181129170612"
     },
     {
       "id": "fh4-2014-ferrari-fxx-k",
@@ -2941,7 +2941,7 @@
       "rarity": "Legendary",
       "price": 2700000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/14/FH4_Ferrari_FXX_K_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426144608"
     },
     {
       "id": "fh4-2017-ferrari-gtc4lusso",
@@ -2955,7 +2955,7 @@
       "rarity": "Epic",
       "price": 430000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/44/FH4_Ferrari_GTC4Lusso_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190117153640"
     },
     {
       "id": "fh4-2013-ferrari-laferrari",
@@ -2969,7 +2969,7 @@
       "rarity": "Legendary",
       "price": 1500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f5/FH4_Ferrari_LaFerrari_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213172455"
     },
     {
       "id": "fh4-2018-ferrari-portofino",
@@ -3025,7 +3025,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/74/FH4_FIAT_X1-9.jpg/revision/latest/scale-to-width-down/400?cb=20201221222558"
     },
     {
       "id": "fh4-1966-ford-2-gt40-mk-ii-le-mans",
@@ -3081,7 +3081,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/45/FH4_Ford_14_Rahal_Letterman_Lanigan_Racing_GRC_Fiesta_front.png/revision/latest/scale-to-width-down/400?cb=20181015185132"
     },
     {
       "id": "fh4-2018-ford-25-mustang-rtr-2018",
@@ -3123,7 +3123,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/73/FH4_Ford_Anglia_105E_front.jpg/revision/latest/scale-to-width-down/400?cb=20181015193648"
     },
     {
       "id": "fh4-1975-ford-bronco-1975",
@@ -3235,7 +3235,7 @@
       "rarity": "Common",
       "price": 35000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH4_Ford_De_Luxe_Five-Window_Coupe_front.jpg/revision/latest/scale-to-width-down/400?cb=20181002011303"
     },
     {
       "id": "fh4-1973-ford-escort-rs1600",
@@ -3291,7 +3291,7 @@
       "rarity": "Rare",
       "price": 25000,
       "acquisition": "Barn Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8b/FH4_Ford_Escort_RS_Turbo.png/revision/latest/scale-to-width-down/400?cb=20180922083443"
     },
     {
       "id": "fh4-1956-ford-f-100",
@@ -3305,7 +3305,7 @@
       "rarity": "Common",
       "price": 36000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/04/FH4_Ford_F-100_Front.jpeg/revision/latest/scale-to-width-down/400?cb=20181110215129"
     },
     {
       "id": "fh4-2018-deberti-f-150-prerunner",
@@ -3389,7 +3389,7 @@
       "rarity": "Forza Edition",
       "price": 330000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/90/FH4_Ford_Falcon_XA_GT-HO_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171006"
     },
     {
       "id": "fh4-2014-ford-fiesta-st-2014",
@@ -3585,7 +3585,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/06/FH4_Ford_M-Sport_Fiesta_RS_front.jpg/revision/latest/scale-to-width-down/400?cb=20181015202050"
     },
     {
       "id": "fh4-1968-ford-mustang-2-2-fastback",
@@ -3641,7 +3641,7 @@
       "rarity": "Rare",
       "price": 46000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6b/FH4_Ford_Mustang_GT_Coupe_front.jpg/revision/latest/scale-to-width-down/400?cb=20181015204755"
     },
     {
       "id": "fh4-2018-deberti-ford-mustang-gt",
@@ -3669,7 +3669,7 @@
       "rarity": "Epic",
       "price": 45000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1a/FH4_Ford_Mustang_Mach_1_front.jpg/revision/latest/scale-to-width-down/400?cb=20181015212118"
     },
     {
       "id": "fh4-2018-ford-mustang-rtr-spec-5",
@@ -3683,7 +3683,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/16/FH4_Ford_MustangRTR_Spec5_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190330153939"
     },
     {
       "id": "fh4-2020-ford-mustang-shelby-gt500",
@@ -3697,7 +3697,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4c/FH4_Ford_Mustang_Shelby_GT500_Front.jpg/revision/latest/scale-to-width-down/400?cb=20241012185443"
     },
     {
       "id": "fh4-1999-ford-racing-puma",
@@ -3711,7 +3711,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dd/FH4_Ford_Racing_Puma_Front.jpg/revision/latest/scale-to-width-down/400?cb=20200518025139"
     },
     {
       "id": "fh4-2019-ford-ranger-raptor",
@@ -3725,7 +3725,7 @@
       "rarity": "Common",
       "price": 58000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/98/FH4_Ford_Ranger_Raptor_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190703032122"
     },
     {
       "id": "fh4-2014-ford-ranger-t6-rally-raid",
@@ -3767,7 +3767,7 @@
       "rarity": "Legendary",
       "price": 260000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e1/FH4_Ford_RS200_Evolution_front.jpg/revision/latest/scale-to-width-down/400?cb=20181002005637"
     },
     {
       "id": "fh4-2016-ford-shelby-gt350r",
@@ -3781,7 +3781,7 @@
       "rarity": "Epic",
       "price": 75000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9f/FH4_Ford_Shelby_GT350R_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003235247"
     },
     {
       "id": "fh4-2013-ford-shelby-gt500-2013",
@@ -3893,7 +3893,7 @@
       "rarity": "Rare",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/88/FH4_Ford_Transit_Supersportvan_front.jpg/revision/latest/scale-to-width-down/400?cb=20180928192402"
     },
     {
       "id": "fh4-2011-ford-transit-supersportvan-forza-edition",
@@ -3907,7 +3907,7 @@
       "rarity": "Forza Edition",
       "price": 50000,
       "acquisition": "vip",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH4_Ford_Transit_Supersportvan_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926013007"
     },
     {
       "id": "fh4-1973-ford-xb-falcon-gt",
@@ -3977,7 +3977,7 @@
       "rarity": "Epic",
       "price": 300000,
       "acquisition": "formula",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7b/FH4_Formula_Drift_98_BMW_325i_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208185508"
     },
     {
       "id": "fh4-2007-formula-drift-117-599-gtb-fiorano",
@@ -4173,7 +4173,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH4_Hillman_Imp_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190131204100"
     },
     {
       "id": "fh4-1973-holden-hq-monaro-gts-350",
@@ -4299,7 +4299,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/14/FH4_Honda_Civic_TypeR_2004_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181027163336"
     },
     {
       "id": "fh4-2007-honda-civic-type-r-2007",
@@ -4397,7 +4397,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0a/FH4_Honda_NSX-R_GT_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190124193516"
     },
     {
       "id": "fh4-1994-honda-prelude-si",
@@ -4453,7 +4453,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5e/FH4_Honda_S2000_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181221114140"
     },
     {
       "id": "fh4-2009-honda-s2000-cr",
@@ -4719,7 +4719,7 @@
       "rarity": "Legendary",
       "price": 150000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6a/FH4_Hot_Wheels_Bone_Shaker_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181112194651"
     },
     {
       "id": "fh4-1972-hot-wheels-chevrolet-luv",
@@ -4761,7 +4761,7 @@
       "rarity": "Epic",
       "price": 300000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/be/FH4_Hot_Wheels_Ford_Mustang_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213113014"
     },
     {
       "id": "fh4-1969-hot-wheels-international-harvester-loadstar-co-1600",
@@ -4901,7 +4901,7 @@
       "rarity": "Rare",
       "price": 66000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7c/FH4_Hudson_Hornet_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190406120832"
     },
     {
       "id": "fh4-2006-hummer-h1-alpha",
@@ -4915,7 +4915,7 @@
       "rarity": "Rare",
       "price": 112000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d9/FH4_Hummer_H1_Alpha_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213140350"
     },
     {
       "id": "fh4-2006-hummer-h1-alpha-open-top",
@@ -4957,7 +4957,7 @@
       "rarity": "Rare",
       "price": 100000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c6/FH4_Infiniti_Q50_Eau_Rouge_Front.jpg/revision/latest/scale-to-width-down/400?cb=20240811171429"
     },
     {
       "id": "fh4-2015-infiniti-q60-concept",
@@ -4971,7 +4971,7 @@
       "rarity": "Rare",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH4_Infiniti_Q60_Concept_Front.jpg/revision/latest/scale-to-width-down/400?cb=20240811175415"
     },
     {
       "id": "fh4-1970-international-scout-800a",
@@ -4985,7 +4985,7 @@
       "rarity": "Common",
       "price": 40000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3a/FH4_International_Scout_800A_Front.jpg/revision/latest/scale-to-width-down/400?cb=20240824232329"
     },
     {
       "id": "fh4-2018-italdesign-zerouno",
@@ -5041,7 +5041,7 @@
       "rarity": "Legendary",
       "price": 150000,
       "acquisition": "Barn Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8e/FH4_Jaguar_E-type_S1_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926002420"
     },
     {
       "id": "fh4-2017-jaguar-f-pace-s",
@@ -5377,7 +5377,7 @@
       "rarity": "Common",
       "price": 60000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH4_Jeep_CJ5_Renegade_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201214845"
     },
     {
       "id": "fh4-1976-jeep-cj5-renegade-welcome-pack",
@@ -5447,7 +5447,7 @@
       "rarity": "Epic",
       "price": 75000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1b/FH4_Jeep_Trailcat.jpg/revision/latest/scale-to-width-down/400?cb=20180926013007"
     },
     {
       "id": "fh4-2013-deberti-wrangler-unlimited",
@@ -5475,7 +5475,7 @@
       "rarity": "Common",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a7/FH4_Jeep_Wrangler_Rubicon_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213142946"
     },
     {
       "id": "fh4-2018-kia-stinger",
@@ -5489,7 +5489,7 @@
       "rarity": "Common",
       "price": 46000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/ba/FH4_Kia_Stinger_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181031221154"
     },
     {
       "id": "fh4-2011-koenigsegg-agera",
@@ -5503,7 +5503,7 @@
       "rarity": "Legendary",
       "price": 1500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ad/FH4_Koenigsegg_Agera_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426150242"
     },
     {
       "id": "fh4-2017-koenigsegg-agera-rs",
@@ -5531,7 +5531,7 @@
       "rarity": "Legendary",
       "price": 320000,
       "acquisition": "fortune",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/af/FH4_Koenigsegg_CC8S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190210002719"
     },
     {
       "id": "fh4-2008-koenigsegg-ccgt",
@@ -5545,7 +5545,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH4_Koenigsegg_CCGT_Front.jpg/revision/latest/scale-to-width-down/400?cb=20191116071940"
     },
     {
       "id": "fh4-2006-koenigsegg-ccx",
@@ -5559,7 +5559,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH4_Koenigsegg_CCX_Front.jpg/revision/latest/scale-to-width-down/400?cb=20191129152416"
     },
     {
       "id": "fh4-2020-koenigsegg-jesko",
@@ -5573,7 +5573,7 @@
       "rarity": "Legendary",
       "price": 2800000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4c/FH4_Koenigsegg_Jesko_Front.jpg/revision/latest/scale-to-width-down/400?cb=20201222090331"
     },
     {
       "id": "fh4-2015-koenigsegg-one-1",
@@ -5587,7 +5587,7 @@
       "rarity": "Legendary",
       "price": 2850000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5d/FH4_Koenigsegg_One-1_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426150545"
     },
     {
       "id": "fh4-2016-koenigsegg-regera",
@@ -5601,7 +5601,7 @@
       "rarity": "Legendary",
       "price": 1900000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/17/FH4_Koenigsegg_Regera_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190426151105"
     },
     {
       "id": "fh4-2018-ktm-x-bow-gt4",
@@ -5615,7 +5615,7 @@
       "rarity": "Epic",
       "price": 400000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3a/FH4_KTM_X-Bow_GT4_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181129165741"
     },
     {
       "id": "fh4-2013-ktm-x-bow-r",
@@ -5755,7 +5755,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0e/FH4_Lamborghini_Diablo_GTR.jpg/revision/latest/scale-to-width-down/400?cb=20240303204105"
     },
     {
       "id": "fh4-2012-lamborghini-gallardo-lp570-4-spyder-performante",
@@ -5797,7 +5797,7 @@
       "rarity": "Epic",
       "price": 240000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/04/FH4_Lamborghini_Huracan_LP_610-4_front.jpg/revision/latest/scale-to-width-down/400?cb=20180928200500"
     },
     {
       "id": "fh4-2018-lamborghini-huracan-performante",
@@ -5895,7 +5895,7 @@
       "rarity": "Forza Edition",
       "price": 1625000,
       "acquisition": "tree",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/91/FH4_Lamborghini_Revent%C3%B3n_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171940"
     },
     {
       "id": "fh4-2011-lamborghini-sesto-elemento",
@@ -5965,7 +5965,7 @@
       "rarity": "Legendary",
       "price": 95000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/af/FH4_Lancia_037_Stradale_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003191233"
     },
     {
       "id": "fh4-1992-lancia-delta-hf-integrale-evo",
@@ -6035,7 +6035,7 @@
       "rarity": "Common",
       "price": 30000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ad/FH4_Land_Rover_Defender_90_front.jpg/revision/latest/scale-to-width-down/400?cb=20180928203143"
     },
     {
       "id": "fh4-1973-land-rover-range-rover",
@@ -6091,7 +6091,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ea/FH4_Land_Rover_Series_III.jpg/revision/latest/scale-to-width-down/400?cb=20180928191239"
     },
     {
       "id": "fh4-1972-land-rover-series-iii-forza-edition",
@@ -6105,7 +6105,7 @@
       "rarity": "Forza Edition",
       "price": 270000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e5/FH4_Land_Rover_Series_III_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926013006"
     },
     {
       "id": "fh4-2019-lego-speed-champions-bugatti-chiron",
@@ -6203,7 +6203,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/35/FH4_Lexus_LFA_Front.jpg/revision/latest/scale-to-width-down/400?cb=20200213222918"
     },
     {
       "id": "fh4-2015-lexus-rc-f",
@@ -6357,7 +6357,7 @@
       "rarity": "Legendary",
       "price": 1800000,
       "acquisition": "Barn Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2e/FH4_Lotus_Elise_GT1.png/revision/latest/scale-to-width-down/400?cb=20180922083441"
     },
     {
       "id": "fh4-2002-lotus-esprit-v8",
@@ -6385,7 +6385,7 @@
       "rarity": "Rare",
       "price": 43000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ea/FH4_Lotus_Evora_S_Front.jpeg/revision/latest/scale-to-width-down/400?cb=20190722091738"
     },
     {
       "id": "fh4-2012-lotus-exige-s",
@@ -6413,7 +6413,7 @@
       "rarity": "Legendary",
       "price": 10000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b8/FH4_Maserati_8CTF_front.jpg/revision/latest/scale-to-width-down/400?cb=20181016185449"
     },
     {
       "id": "fh4-1957-maserati-300-s",
@@ -6455,7 +6455,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5d/FH4_Maserati_Ghibli_S_Q4_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190606160145"
     },
     {
       "id": "fh4-2010-maserati-granturismo-s",
@@ -6469,7 +6469,7 @@
       "rarity": "Rare",
       "price": 156000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d9/FH4_Maserati_GranTurismo_S_Front.jpeg/revision/latest/scale-to-width-down/400?cb=20181114191713"
     },
     {
       "id": "fh4-2017-maserati-levante-s",
@@ -6483,7 +6483,7 @@
       "rarity": "Common",
       "price": 85000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/68/FH4_Maserati_Levante_S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190208163235"
     },
     {
       "id": "fh4-2004-maserati-mc12",
@@ -6497,7 +6497,7 @@
       "rarity": "Epic",
       "price": 1000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c6/FH4_Maserati_MC12_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181031221155"
     },
     {
       "id": "fh4-2004-maserati-mc12-forza-edition",
@@ -6511,7 +6511,7 @@
       "rarity": "Forza Edition",
       "price": 1250000,
       "acquisition": "tree",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/52/FH4_Maserati_MC12_Forza_Edition_Front.jpg/revision/latest/scale-to-width-down/400?cb=20251217183406"
     },
     {
       "id": "fh4-2008-maserati-mc12-versione-corsa",
@@ -6525,7 +6525,7 @@
       "rarity": "Legendary",
       "price": 2500000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f5/FH4_Maserati_MC12_Versione_Corsa_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190518094612"
     },
     {
       "id": "fh4-1961-maserati-tipo-61-birdcage",
@@ -6623,7 +6623,7 @@
       "rarity": "Common",
       "price": 35000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/02/FH4_Mazda_RX-7_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181103141644"
     },
     {
       "id": "fh4-1985-mazda-rx-7-gsl-se",
@@ -6707,7 +6707,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dc/FH4_McLaren_12C_Coupe_Front.png/revision/latest/scale-to-width-down/400?cb=20190712091033"
     },
     {
       "id": "fh4-2015-mclaren-570s-coupe",
@@ -6735,7 +6735,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/03/FH4_McLaren_600LT_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190927005612"
     },
     {
       "id": "fh4-2015-mclaren-650s-coupe",
@@ -6763,7 +6763,7 @@
       "rarity": "Epic",
       "price": 420000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH4_McLaren_650S_Spider_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181124121054"
     },
     {
       "id": "fh4-2018-mclaren-720s-coupe",
@@ -6805,7 +6805,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH4_McLaren_720S_Spider_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190927011306"
     },
     {
       "id": "fh4-1993-mclaren-f1",
@@ -6819,7 +6819,7 @@
       "rarity": "Legendary",
       "price": 2000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3e/FH4_McLaren_F1_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190918093748"
     },
     {
       "id": "fh4-1997-mclaren-f1-gt",
@@ -6875,7 +6875,7 @@
       "rarity": "Legendary",
       "price": 1000000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4f/FH4_McLaren_Senna.png/revision/latest/scale-to-width-down/400?cb=20240801231412"
     },
     {
       "id": "fh4-2019-mclaren-speedtail",
@@ -6917,7 +6917,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/54/FH4_Mercedes-AMG_E_63_S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20241022031247"
     },
     {
       "id": "fh4-2018-mercedes-amg-gt-4-door-coupe",
@@ -7141,7 +7141,7 @@
       "rarity": "Rare",
       "price": 261000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/aa/FH4_Mercedes-Benz_G_65_AMG_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004184227"
     },
     {
       "id": "fh4-2014-mercedes-benz-g-63-amg-6x6",
@@ -7183,7 +7183,7 @@
       "rarity": "Forza Edition",
       "price": 460000,
       "acquisition": "tree",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d2/FH4_Mercedes-Benz_SL_65_AMG_Black_Series_Forza_Edition_Front.jpg/revision/latest/scale-to-width-down/400?cb=20251218032117"
     },
     {
       "id": "fh4-2012-mercedes-benz-slk-55-amg",
@@ -7239,7 +7239,7 @@
       "rarity": "Common",
       "price": 100000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/11/FH4_Mercedes-Benz_Unimog_U5023_front.jpg/revision/latest/scale-to-width-down/400?cb=20181016191819"
     },
     {
       "id": "fh4-1939-mercedes-benz-w154",
@@ -7295,7 +7295,7 @@
       "rarity": "Common",
       "price": 45000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4c/FH4_Mercury_Coupe_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003193601"
     },
     {
       "id": "fh4-1971-meyers-manx",
@@ -7351,7 +7351,7 @@
       "rarity": "Common",
       "price": 30000,
       "acquisition": "Barn Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/76/FH4_MG_MGB_GT_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003194838"
     },
     {
       "id": "fh4-1938-mg-ta-midget",
@@ -7365,7 +7365,7 @@
       "rarity": "Common",
       "price": 50000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/59/FH4_MG_TA_Midget_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190117155254"
     },
     {
       "id": "fh4-1965-mini-cooper-s-1965",
@@ -7393,7 +7393,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3e/FH4_MINI_John_Cooper_Works_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190519132843"
     },
     {
       "id": "fh4-2018-mini-john-cooper-works-convertible",
@@ -7421,7 +7421,7 @@
       "rarity": "Common",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/55/FH4_MINI_John_Cooper_Works_Countryman_All4_Front.jpeg/revision/latest/scale-to-width-down/400?cb=20190723080112"
     },
     {
       "id": "fh4-2012-mini-john-cooper-works-gp-2012",
@@ -7477,7 +7477,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "mitsubishi",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/be/FH4_Mitsubishi_Eclipse_GSX_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190207124225"
     },
     {
       "id": "fh4-1992-mitsubishi-galant-vr-4",
@@ -7491,7 +7491,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "mitsubishi",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b2/FH4_Mitsubishi_Galant_VR-4_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190207131820"
     },
     {
       "id": "fh4-1997-mitsubishi-gto",
@@ -7505,7 +7505,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "mitsubishi",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a2/FH4_Mitsubishi_GTO_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190207131040"
     },
     {
       "id": "fh4-1999-mitsubishi-lancer-evolution-vi-gsr",
@@ -7575,7 +7575,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8e/FH4_Mitsubishi_Starion_ESI-R_Front.jpg/revision/latest/scale-to-width-down/400?cb=20241011012152"
     },
     {
       "id": "fh4-2014-morgan-3-wheeler",
@@ -7589,7 +7589,7 @@
       "rarity": "Rare",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d4/FH4_Morgan_3_Wheeler_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181129172802"
     },
     {
       "id": "fh4-2018-morgan-aero-gt",
@@ -7603,7 +7603,7 @@
       "rarity": "Rare",
       "price": 150000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c2/FH4_Morgan_Aero_GT_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190117152235"
     },
     {
       "id": "fh4-2010-morgan-aero-supersports",
@@ -7617,7 +7617,7 @@
       "rarity": "Rare",
       "price": 160000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH4_Morgan_Aero_Supersports_front.jpg/revision/latest/scale-to-width-down/400?cb=20181016201131"
     },
     {
       "id": "fh4-1965-morris-mini-traveller",
@@ -7673,7 +7673,7 @@
       "rarity": "Epic",
       "price": 320000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a7/FH4_Mosler_MT900S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190118192855"
     },
     {
       "id": "fh4-1933-napier-napier-railton",
@@ -7715,7 +7715,7 @@
       "rarity": "Common",
       "price": 40000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/49/FH4_Nissan_370Z_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201214349"
     },
     {
       "id": "fh4-2003-nissan-fairlady-z-2003",
@@ -7827,7 +7827,7 @@
       "rarity": "Forza Edition",
       "price": 1350000,
       "acquisition": "tree",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f9/FH4_Nissan_Nismo_GT-R_LM_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028170855"
     },
     {
       "id": "fh4-1991-nissan-pulsar-gti-r",
@@ -7855,7 +7855,7 @@
       "rarity": "Legendary",
       "price": 730000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9b/FH4_Nissan_R390_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181101200005"
     },
     {
       "id": "fh4-2018-nissan-sentra-nismo",
@@ -7883,7 +7883,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6e/FH4_Nissan_Silvia_Club_Ks_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925213820"
     },
     {
       "id": "fh4-1994-nissan-silvia-k-s",
@@ -7897,7 +7897,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH4_Nissan_Silvia_Ks_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925214539"
     },
     {
       "id": "fh4-1998-nissan-silvia-k-s-aero",
@@ -7911,7 +7911,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH4_Nissan_Silvia_Ks_Aero_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925215231"
     },
     {
       "id": "fh4-2000-nissan-silvia-spec-r",
@@ -7925,7 +7925,7 @@
       "rarity": "Common",
       "price": 35000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/06/FH4_Nissan_Silvia_Spec-R_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925215616"
     },
     {
       "id": "fh4-1971-nissan-skyline-2000gt-r",
@@ -7939,7 +7939,7 @@
       "rarity": "Rare",
       "price": 60000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ac/FH4_Nissan_Skyline_2000GT-R.png/revision/latest/scale-to-width-down/400?cb=20190622073204"
     },
     {
       "id": "fh4-1993-nissan-skyline-gt-r-v-spec-1993",
@@ -7981,7 +7981,7 @@
       "rarity": "Epic",
       "price": 63000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0f/FH4_Nissan_Skyline_GT-R_V-Spec_II_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003195833"
     },
     {
       "id": "fh4-1987-nissan-skyline-gts-r-hr31",
@@ -8023,7 +8023,7 @@
       "rarity": "Common",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a1/FH4_Nissan_Titan_Warrior_Concept_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190213143704"
     },
     {
       "id": "fh4-2016-nissan-titan-warrior-concept-forza-edition",
@@ -8037,7 +8037,7 @@
       "rarity": "Forza Edition",
       "price": 300000,
       "acquisition": "vip",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/81/FH4_Nissan_Titan_Warrior_Concept_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925001046"
     },
     {
       "id": "fh4-2010-noble-m600",
@@ -8051,7 +8051,7 @@
       "rarity": "Epic",
       "price": 450000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/08/FH4_Noble_M600_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201204024"
     },
     {
       "id": "fh4-1969-oldsmobile-hurst-olds-442",
@@ -8065,7 +8065,7 @@
       "rarity": "Rare",
       "price": 65000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f1/FH4_Oldsmobile_Hurst_Olds_442_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003200247"
     },
     {
       "id": "fh4-1963-opel-kadett-a",
@@ -8079,7 +8079,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a4/FH4_Opel_Kadett_A_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190131204621"
     },
     {
       "id": "fh4-1984-opel-manta-400",
@@ -8163,7 +8163,7 @@
       "rarity": "Forza Edition",
       "price": 1950000,
       "acquisition": "vip",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/67/FH4_Pagani_Zonda_R_Forza_Edition.jpg/revision/latest/scale-to-width-down/400?cb=20180925011936"
     },
     {
       "id": "fh4-1962-peel-p50",
@@ -8191,7 +8191,7 @@
       "rarity": "Rare",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/50/FH4_Peel_Trident_Front.jpg/revision/latest/scale-to-width-down/400?cb=20181207121659"
     },
     {
       "id": "fh4-2011-penhall-the-cholla",
@@ -8247,7 +8247,7 @@
       "rarity": "Forza Edition",
       "price": 450000,
       "acquisition": "Wheelspin",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b9/FH4_Peugeot_205_T16_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028171307"
     },
     {
       "id": "fh4-2007-peugeot-207-super-2000",
@@ -8331,7 +8331,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH4_Polaris_RZR_XP_1000_EPS_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003201353"
     },
     {
       "id": "fh4-1968-pontiac-firebird",
@@ -8401,7 +8401,7 @@
       "rarity": "Legendary",
       "price": 48000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/81/FH4_Pontiac_GTO_1965_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190327194232"
     },
     {
       "id": "fh4-1969-pontiac-gto-judge",
@@ -8639,7 +8639,7 @@
       "rarity": "Epic",
       "price": 105000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/35/FH4_Porsche_911_Carrera_S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190117162250"
     },
     {
       "id": "fh4-1998-porsche-911-gt1-strassenversion",
@@ -8737,7 +8737,7 @@
       "rarity": "Epic",
       "price": 235000,
       "acquisition": "po",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d7/FH4_Porsche_911_GT3_RS_Preorder_Car_Front.jpg/revision/latest/scale-to-width-down/400?cb=20251223001022"
     },
     {
       "id": "fh4-2019-porsche-911-gt3-rs-2019",
@@ -8821,7 +8821,7 @@
       "rarity": "Rare",
       "price": 24000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/de/FH4_Porsche9146_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190320234553"
     },
     {
       "id": "fh4-2014-porsche-918-spyder",
@@ -8835,7 +8835,7 @@
       "rarity": "Legendary",
       "price": 850000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7d/FH4_Porsche_918_Spyder_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190131212631"
     },
     {
       "id": "fh4-1993-porsche-928-gts",
@@ -8877,7 +8877,7 @@
       "rarity": "Legendary",
       "price": 400000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/79/FH4_Porsche_959_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190920070400"
     },
     {
       "id": "fh4-1993-porsche-968-turbo-s",
@@ -9059,7 +9059,7 @@
       "rarity": "Epic",
       "price": 330000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a3/FH4_Radical_RXC_Turbo_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201204610"
     },
     {
       "id": "fh4-2019-raesr-tachyon-speed",
@@ -9101,7 +9101,7 @@
       "rarity": "Common",
       "price": 47000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH4_Ram_2500_Power_Wagon_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003205855"
     },
     {
       "id": "fh4-1972-reliant-supervan-iii",
@@ -9255,7 +9255,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6a/FH4_Renault_Megane_R26R_Front.jpg/revision/latest/scale-to-width-down/400?cb=20191227091238"
     },
     {
       "id": "fh4-2018-renault-megane-r-s",
@@ -9283,7 +9283,7 @@
       "rarity": "Common",
       "price": 30000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6b/FH4_Renault_Megane_RS_250_Front.jpg/revision/latest/scale-to-width-down/400?cb=20210227222354"
     },
     {
       "id": "fh4-2003-renault-sport-clio-v6",
@@ -9339,7 +9339,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/57/FH4_Rossion_Q1_Front.jpg/revision/latest/scale-to-width-down/400?cb=20191024161338"
     },
     {
       "id": "fh4-1984-rover-sd1-vitesse",
@@ -9381,7 +9381,7 @@
       "rarity": "Epic",
       "price": 180000,
       "acquisition": "fortune",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3e/FH4_Saleen_S5S_Raptor_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190210001840"
     },
     {
       "id": "fh4-2004-saleen-s7",
@@ -9395,7 +9395,7 @@
       "rarity": "Epic",
       "price": 388000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b9/FH4_Saleen_S7_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201210517"
     },
     {
       "id": "fh4-2012-shelby-1000",
@@ -9577,7 +9577,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6a/FH4_Subaru_Legacy_RS_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190519184845"
     },
     {
       "id": "fh4-2011-subaru-wrx-sti-2011",
@@ -9675,7 +9675,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f6/FH4_Top_Gear_Track-Tor_Front.jpg/revision/latest/scale-to-width-down/400?cb=20240811164416"
     },
     {
       "id": "fh4-1993-toyota-1-t100-baja-truck",
@@ -9703,7 +9703,7 @@
       "rarity": "Legendary",
       "price": 500000,
       "acquisition": "welcome pack",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fe/FH4_Toyota_1_T100_Baja_Truck_Welcome_Pack_Front.jpg/revision/latest/scale-to-width-down/400?cb=20251225014715"
     },
     {
       "id": "fh4-1969-toyota-2000gt",
@@ -9717,7 +9717,7 @@
       "rarity": "Legendary",
       "price": 750000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a3/FH4_Toyota_2000GT_Front.jpg/revision/latest/scale-to-width-down/400?cb=20210226195512"
     },
     {
       "id": "fh4-1974-toyota-celica-gt",
@@ -9731,7 +9731,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c6/FH4_Toyota_Celica_GT.jpg/revision/latest/scale-to-width-down/400?cb=20200624180659"
     },
     {
       "id": "fh4-1992-toyota-celica-gt-four-rc-st185",
@@ -9773,7 +9773,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/54/FH4_Toyota_Corolla_SR5.jpeg/revision/latest/scale-to-width-down/400?cb=20200624000253"
     },
     {
       "id": "fh4-2013-toyota-gt86",
@@ -9787,7 +9787,7 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH4_Toyota_GT86_Front.jpg/revision/latest/scale-to-width-down/400?cb=20200924123141"
     },
     {
       "id": "fh4-2007-toyota-hilux-arctic-trucks-at38",
@@ -9913,7 +9913,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fe/FH4_Triumph_TR3B.png/revision/latest/scale-to-width-down/400?cb=20180928172834"
     },
     {
       "id": "fh4-1970-triumph-tr6-pi",
@@ -9969,7 +9969,7 @@
       "rarity": "Rare",
       "price": 105000,
       "acquisition": "Car Pass",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b4/FH4_TVR_Griffith_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190219184345"
     },
     {
       "id": "fh4-2005-tvr-sagaris",
@@ -9983,7 +9983,7 @@
       "rarity": "Epic",
       "price": 86000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0a/FH4_TVR_Sagaris_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190131211139"
     },
     {
       "id": "fh4-2005-tvr-sagaris-forza-edition",
@@ -9997,7 +9997,7 @@
       "rarity": "Forza Edition",
       "price": 336000,
       "acquisition": "tree",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a6/FH4_TVR_Sagaris_Forza_Edition_front.jpg/revision/latest/scale-to-width-down/400?cb=20181028170716"
     },
     {
       "id": "fh4-2001-tvr-tuscan-s",
@@ -10011,7 +10011,7 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH4_TVR_Tuscan_S_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190219185951"
     },
     {
       "id": "fh4-2015-ultima-evolution-coupe-1020",
@@ -10095,7 +10095,7 @@
       "rarity": "Rare",
       "price": 70000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/06/FH4_Vauxhall_Lotus_Carlton_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190519155443"
     },
     {
       "id": "fh4-2005-vauxhall-monaro-vxr",
@@ -10137,7 +10137,7 @@
       "rarity": "Epic",
       "price": 500000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3a/FH4_Volkswagen_34_Volkswagen_Andretti_Rallycross_Beetle_front.jpg/revision/latest/scale-to-width-down/400?cb=20181016230449"
     },
     {
       "id": "fh4-2018-volkswagen-94-volkswagen-motorsport-i-d-r-pikes-peak",
@@ -10193,7 +10193,7 @@
       "rarity": "Epic",
       "price": 60000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d0/FH4_Volkswagen_Class_5-1600_Baja_Bug_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017000431"
     },
     {
       "id": "fh4-1995-volkswagen-corrado-vr6",
@@ -10249,7 +10249,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/61/FH4_Volkswagen_Golf_GTI_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017001856"
     },
     {
       "id": "fh4-1992-volkswagen-golf-gti-16v-mk2",
@@ -10263,7 +10263,7 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c9/FH4_Volkswagen_Golf_GTI_16V_MK2_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017003129"
     },
     {
       "id": "fh4-2010-volkswagen-golf-r-2010",
@@ -10291,7 +10291,7 @@
       "rarity": "Rare",
       "price": 50000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fd/FH4_Volkswagen_Golf_R_%282014%29_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017004101"
     },
     {
       "id": "fh4-2003-volkswagen-golf-r32",
@@ -10305,7 +10305,7 @@
       "rarity": "Rare",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/ba/FH4_Volkswagen_Golf_R32_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003214114"
     },
     {
       "id": "fh4-1998-volkswagen-gti-vr6-mk3",
@@ -10319,7 +10319,7 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6b/FH4_Volkswagen_GTI_VR6_MK3_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017010208"
     },
     {
       "id": "fh4-1967-volkswagen-karmann-ghia",
@@ -10375,7 +10375,7 @@
       "rarity": "Common",
       "price": 48000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH4_Volkswagen_Touareg_R50_front.jpg/revision/latest/scale-to-width-down/400?cb=20181017011103"
     },
     {
       "id": "fh4-1963-volkswagen-type-2-de-luxe",
@@ -10431,7 +10431,7 @@
       "rarity": "Common",
       "price": 45000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9f/FH4_Volvo_242_Turbo_Evolution_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201213912"
     },
     {
       "id": "fh4-1997-volvo-850-r",
@@ -10473,7 +10473,7 @@
       "rarity": "Rare",
       "price": 62000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6f/FH4_Volvo_V60_Polestar_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190519171207"
     },
     {
       "id": "fh4-2017-vuhl-05rr",
@@ -10487,7 +10487,7 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2c/FH4_VUHL_05RR.jpg/revision/latest/scale-to-width-down/400?cb=20210702054945"
     },
     {
       "id": "fh4-2016-w-motors-lykan-hypersport",
@@ -10515,7 +10515,7 @@
       "rarity": "Common",
       "price": 40000,
       "acquisition": "Autoshow",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a9/FH4_Willys_MB_Jeep_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190201212357"
     },
     {
       "id": "fh4-2016-zenvo-st1",
@@ -10529,7 +10529,7 @@
       "rarity": "Legendary",
       "price": 1000000,
       "acquisition": "Horizon Life",
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a4/FH4_Zenvo_ST1_Front.jpg/revision/latest/scale-to-width-down/400?cb=20190519170038"
     },
     {
       "id": "fh4-2019-zenvo-tsr-s",
