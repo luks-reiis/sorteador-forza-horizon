@@ -3,14 +3,15 @@ import { createContext, type ReactNode, useContext, useMemo, useState } from 're
 import type { GameId } from '@/database/types';
 
 interface GameContextValue {
-  gameId: GameId;
-  setGameId: (gameId: GameId) => void;
+  /** `null` significa todos os jogos. */
+  gameId: GameId | null;
+  setGameId: (gameId: GameId | null) => void;
 }
 
 const GameContext = createContext<GameContextValue | null>(null);
 
 export function GameProvider({ children }: { children: ReactNode }) {
-  const [gameId, setGameId] = useState<GameId>('fh6');
+  const [gameId, setGameId] = useState<GameId | null>('fh6');
   const value = useMemo(() => ({ gameId, setGameId }), [gameId]);
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;
 }

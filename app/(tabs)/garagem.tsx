@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { FlatList, StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, TextInput, View } from 'react-native';
 
-import { CarCard } from '@/components/CarCard';
+import { CarDetailModal } from '@/components/CarDetailModal';
+import { CarMosaic } from '@/components/CarMosaic';
+import { Chip } from '@/components/Chip';
 import { GameSelector } from '@/components/GameSelector';
 import { PoolSelector } from '@/components/PoolSelector';
 import { useSelectedGame } from '@/context/GameContext';
@@ -17,11 +19,14 @@ export default function GaragemScreen() {
   const colors = useThemeColors();
   const [pool, setPool] = useState<Pool>('all');
   const [search, setSearch] = useState('');
+  const [favoriteOnly, setFavoriteOnly] = useState(false);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
   const { data: cars, refresh } = useDatabaseData<ForzaCar[]>(
     [],
-    (database) => listCars(database, { gameId, pool, search }),
-    [gameId, pool, search],
+    (database) => listCars(database, { gameId, pool, search, favoriteOnly }),
+    [gameId, pool, search, favoriteOnly],
   );
+  const selected = cars.find((car) => car.id === selectedId) ?? null;
 
   const toggle = async (car: ForzaCar, flag: CarFlag, value: boolean) => {
     await setCarFlag(db, car.id, flag, value);
@@ -32,6 +37,9 @@ export default function GaragemScreen() {
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <GameSelector />
       <PoolSelector value={pool} onChange={setPool} />
+      <View style={styles.filterRow}>
+        <Chip label="★ Favoritos" selected={favoriteOnly} onPress={() => setFavoriteOnly(!favoriteOnly)} />
+      </View>
       <TextInput
         value={search}
         onChangeText={setSearch}
@@ -39,12 +47,16 @@ export default function GaragemScreen() {
         placeholderTextColor={colors.muted}
         style={[styles.search, { color: colors.text, borderColor: colors.border, backgroundColor: colors.surface }]}
       />
-      <FlatList
-        data={cars}
-        keyExtractor={(car) => car.id}
-        renderItem={({ item }) => <CarCard car={item} onToggle={(flag, value) => void toggle(item, flag, value)} />}
-        contentContainerStyle={styles.list}
+      <CarMosaic
+        cars={cars}
+        onSelect={(car) => setSelectedId(car.id)}
         ListEmptyComponent={<Text style={[styles.empty, { color: colors.muted }]}>Nenhum carro encontrado.</Text>}
+      />
+      <CarDetailModal
+        car={selected}
+        onClose={() => setSelectedId(null)}
+        onToggle={(flag, value) => selected && void toggle(selected, flag, value)}
+        onImageChange={() => void refresh()}
       />
     </View>
   );
@@ -60,8 +72,10 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     fontSize: 16,
   },
-  list: {
-    paddingBottom: 32,
+  filterRow: {
+    flexDirection: 'row',
+    paddingHorizontal: 16,
+    paddingVertical: 4,
   },
   empty: {
     textAlign: 'center',

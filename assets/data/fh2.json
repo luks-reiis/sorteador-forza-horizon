@@ -1151,9 +1151,9 @@
       "rarity": null,
       "price": 350000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48366/chevrolet-corvette-grand-sport-coupe-1963-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/chevrolet-corvette-grand-sport-coupe-1963"
     },
     {
       "id": "fh2-2014-chevrolet-corvette-stingray",
@@ -1167,9 +1167,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2018/02/42483/chevrolet-corvette-stingray-concept-1959-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/chevrolet-corvette-stingray-concept-1959"
     },
     {
       "id": "fh2-1967-chevrolet-corvette-stingray-427",
@@ -1327,9 +1327,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/14147/2011-dodge-challenger-rt-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2011-dodge-challenger-rt"
     },
     {
       "id": "fh2-2012-dodge-challenger-srt8-2012",
@@ -1343,9 +1343,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/14174/2010-dodge-challenger-srt-8-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2010-dodge-challenger-srt-8"
     },
     {
       "id": "fh2-2012-dodge-forza-horizon-challenger-srt8-392",
@@ -1375,9 +1375,9 @@
       "rarity": null,
       "price": 450000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/14612/1969-dodge-charger-daytona-race-car-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/1969-dodge-charger-daytona-race-car"
     },
     {
       "id": "fh2-1969-dodge-charger-daytona-hemi",
@@ -1407,9 +1407,9 @@
       "rarity": null,
       "price": 140000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/14621/dodge-charger-rt-1968-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/dodge-charger-rt-1968"
     },
     {
       "id": "fh2-1969-dodge-charger-r-t",
@@ -1439,9 +1439,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/09/49967/dodge-charger-rt-1970-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/dodge-charger-rt-1970"
     },
     {
       "id": "fh2-2015-dodge-charger-r-t-fast-furious-edition-2015",
@@ -1455,9 +1455,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/4160/2012-dodge-charger-rt-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2012-dodge-charger-rt"
     },
     {
       "id": "fh2-2012-dodge-charger-srt8-2012",
@@ -1662,10 +1662,7 @@
       "carClass": "C",
       "rarity": null,
       "price": 1500000,
-      "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "acquisition": null
     },
     {
       "id": "fh2-2002-ferrari-575m-maranello",
@@ -2047,9 +2044,9 @@
       "rarity": null,
       "price": 19000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/11559/2009-ford-fiesta-s-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2009-ford-fiesta-s"
     },
     {
       "id": "fh2-1981-ford-fiesta-xr2",
@@ -2463,9 +2460,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/24069/honda-s2000-2001-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/honda-s2000-2001"
     },
     {
       "id": "fh2-2005-honda-team-forza-nsx-r",
@@ -2702,10 +2699,7 @@
       "carClass": "S2",
       "rarity": null,
       "price": 60000,
-      "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "acquisition": null
     },
     {
       "id": "fh2-1945-willys-mb-jeep",
@@ -2863,9 +2857,9 @@
       "rarity": null,
       "price": 75000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/25502/lamborghini-lm002-1986-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lamborghini-lm002-1986"
     },
     {
       "id": "fh2-1967-lamborghini-miura-p400",
@@ -2927,9 +2921,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/25662/lamborghini-urus-concept-2012-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lamborghini-urus-concept-2012"
     },
     {
       "id": "fh2-2013-lamborghini-veneno",
@@ -3071,9 +3065,9 @@
       "rarity": null,
       "price": 63000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/26164/lexus-gs-350-f-sport-2013-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lexus-gs-350-f-sport-2013"
     },
     {
       "id": "fh2-2010-lexus-lfa",
@@ -3231,9 +3225,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/886/maserati-ghibli-s-q4-neiman-marcus-edition-2014-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/maserati-ghibli-s-q4-neiman-marcus-edition-2014"
     },
     {
       "id": "fh2-2010-maserati-granturismo-s",
@@ -3279,9 +3273,9 @@
       "rarity": null,
       "price": 1540000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48402/maserati-birdcage-tipo-60-1961-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/maserati-birdcage-tipo-60-1961"
     },
     {
       "id": "fh2-1972-mazda-cosmo-110s-series-ii",
@@ -3807,9 +3801,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2025/12/60896/mitsubishi-eclipse-gsx-1995-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/mitsubishi-eclipse-gsx-1995"
     },
     {
       "id": "fh2-1992-mitsubishi-galant-vr-4",
@@ -3951,9 +3945,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/29104/nissan-fairlady-z-1999-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/nissan-fairlady-z-1999"
     },
     {
       "id": "fh2-1994-nissan-fairlady-z-version-s-twin-turbo",
@@ -4015,9 +4009,9 @@
       "rarity": null,
       "price": 37000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/3400/nissan-idx-nismo-concept-2013-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/nissan-idx-nismo-concept-2013"
     },
     {
       "id": "fh2-2014-nissan-juke-nismo-rs",
@@ -4047,9 +4041,9 @@
       "rarity": null,
       "price": 25000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/3370/2014-nissan-juke-nismo-rs-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2014-nissan-juke-nismo-rs"
     },
     {
       "id": "fh2-1971-nissan-skyline-2000gt-r",
@@ -4079,9 +4073,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/5412/nissan-skyline-gt-r-1999-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/nissan-skyline-gt-r-1999"
     },
     {
       "id": "fh2-1993-nissan-skyline-gt-r-v-spec-1993",
@@ -4286,10 +4280,7 @@
       "carClass": "S2",
       "rarity": null,
       "price": 41000,
-      "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "acquisition": null
     },
     {
       "id": "fh2-1977-pontiac-firebird-trans-am-1977",
@@ -4655,9 +4646,9 @@
       "rarity": null,
       "price": 17000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/10/41373/renault-clio-v6-sport-uk-version-2003-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/renault-clio-v6-sport-uk-version-2003"
     },
     {
       "id": "fh2-2013-robby-gordon-7-speed-energy-drink-stadium-super-truck",
@@ -5087,9 +5078,9 @@
       "rarity": null,
       "price": 180000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/17884/1996-toyota-supra-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/1996-toyota-supra"
     },
     {
       "id": "fh2-1998-toyota-supra-fast-furious-edition-1998",
@@ -5103,9 +5094,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/17884/1996-toyota-supra-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/1996-toyota-supra"
     },
     {
       "id": "fh2-1998-toyota-supra-rz",
@@ -5407,9 +5398,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/6658/2013-volvo-s60-polestar-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2013-volvo-s60-polestar"
     }
   ]
 }

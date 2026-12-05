@@ -1,0 +1,196 @@
+id,jogo,ano,marca,modelo,nome_completo,classe,PI,motivo,slug_testado
+fh1-2011-ds-automobiles-ds-3-racing,fh1,2011,DS,Automobiles DS 3 Racing,DS Automobiles DS 3 Racing,D,388,sem correspondência no site,ds-automobiles-ds-3-racing
+fh1-1969-dodge-charger-r-t-se,fh1,1969,Dodge,Charger R/T-SE,Dodge Charger R/T-SE,D,288,sem correspondência no site,dodge-charger-r-t-se
+fh1-2011-ferrari-458-spider,fh1,2011,Ferrari,458 Spider,Ferrari 458 Spider,A,653,sem correspondência no site,ferrari-458-spider
+fh1-1966-ford-2-gt40-mk-ii-le-mans,fh1,1966,Ford,2 GT40 Mk II Le Mans,Ford 2 GT40 Mk II Le Mans,B,582,sem correspondência no site,ford-2-gt40-mk-ii-le-mans
+fh1-2013-ford-mustang-boss-302-pizza-hut-edition,fh1,2013,Ford,Mustang Boss 302: Pizza Hut Edition,Ford Mustang Boss 302: Pizza Hut Edition,B,544,nome com dois-pontos,ford-mustang-boss-302-pizza-hut-edition
+fh1-2013-ford-shelby-gt500-rockstar-energy-edition,fh1,2013,Ford,Shelby GT500 Rockstar Energy Edition,Ford Shelby GT500 Rockstar Energy Edition,A,600,sem correspondência no site,ford-shelby-gt500-rockstar-energy-edition
+fh1-2003-ford-svt-focus,fh1,2003,Ford,SVT Focus,Ford SVT Focus,D,259,sem correspondência no site,ford-svt-focus
+fh1-2012-honda-hpd-fit,fh1,2012,Honda,HPD Fit,Honda HPD Fit,D,199,sem correspondência no site,honda-hpd-fit
+fh1-2013-hyundai-genesis-coupe-3-8-track,fh1,2013,Hyundai,Genesis Coupe 3.8 Track,Hyundai Genesis Coupe 3.8 Track,C,414,sem correspondência no site,hyundai-genesis-coupe-3-8-track
+fh1-2010-joss-jt1,fh1,2010,Joss,JT1,Joss JT1,S1,775,sem correspondência no site,joss-jt1
+fh1-2012-land-rover-range-rover-supercharged-2012,fh1,2012,Land Rover,Range Rover Supercharged (2012),Land Rover Range Rover Supercharged (2012),C,404,nome com (ano),land-rover-range-rover-supercharged
+fh1-2012-lexus-lfa-nurburgring-edition,fh1,2012,Lexus,LFA Nürburgring Edition,Lexus LFA Nürburgring Edition,A,680,sem correspondência no site,lexus-lfa-nurburgring-edition
+fh1-2010-mazda-mx-5-superlight,fh1,2010,Mazda,MX-5 Superlight,Mazda MX-5 Superlight,D,296,sem correspondência no site,mazda-mx-5-superlight
+fh1-2004-peugeot-206-rc,fh1,2004,Peugeot,206 RC,Peugeot 206 RC,D,316,sem correspondência no site,peugeot-206-rc
+fh1-2011-ruf-rgt-8,fh1,2011,RUF,RGT-8,RUF RGT-8,A,654,sem correspondência no site,ruf-rgt-8
+fh1-2011-ruf-rt-12-r,fh1,2011,RUF,Rt 12 R,RUF Rt 12 R,S1,785,sem correspondência no site,ruf-rt-12-r
+fh1-2012-shelby-1000,fh1,2012,Shelby,1000,Shelby 1000,A,643,sem correspondência no site,shelby-1000
+fh1-2010-viper-srt10-acr-x,fh1,2010,Viper,SRT10 ACR-X,Viper SRT10 ACR-X,S2,800,sem correspondência no site,viper-srt10-acr-x
+fh2-2013-audi-team-forza-r8-coupe-v10-plus-5-2-fsi-quattro,fh2,2013,Audi,Team Forza R8 Coupé V10 plus 5.2 FSI quattro,Audi Team Forza R8 Coupé V10 plus 5.2 FSI quattro,S2,852,sem correspondência no site,audi-team-forza-r8-coupe-v10-plus-5-2-fsi-quattro
+fh2-2014-chevrolet-super-sport,fh2,2014,Chevrolet,Super Sport,Chevrolet Super Sport,S1,732,sem correspondência no site,chevrolet-super-sport
+fh2-2015-dodge-challenger-r-t-fast-furious-edition,fh2,2015,Dodge,Challenger R/T Fast & Furious Edition,Dodge Challenger R/T Fast & Furious Edition,S2,800,sem correspondência no site,dodge-challenger-r-t-fast-furious-edition
+fh2-1968-dodge-charger-r-t-fast-furious-edition-1968,fh2,1968,Dodge,Charger R/T Fast & Furious Edition (1968),Dodge Charger R/T Fast & Furious Edition (1968),S2,843,nome com (ano),dodge-charger-r-t-fast-furious-edition
+fh2-1970-dodge-charger-r-t-fast-furious-edition-1970,fh2,1970,Dodge,Charger R/T Fast & Furious Edition (1970),Dodge Charger R/T Fast & Furious Edition (1970),X,900,nome com (ano),dodge-charger-r-t-fast-furious-edition
+fh2-2015-dodge-charger-r-t-fast-furious-edition-2015,fh2,2015,Dodge,Charger R/T Fast & Furious Edition (2015),Dodge Charger R/T Fast & Furious Edition (2015),S2,800,nome com (ano),dodge-charger-r-t-fast-furious-edition
+fh2-1953-ferrari-500-mondial,fh2,1953,Ferrari,500 Mondial,Ferrari 500 Mondial,C,490,sem correspondência no site,ferrari-500-mondial
+fh2-1970-ford-escort-rs1600-fast-furious-edition,fh2,1970,Ford,Escort RS1600 Fast & Furious Edition,Ford Escort RS1600 Fast & Furious Edition,A,692,sem correspondência no site,ford-escort-rs1600-fast-furious-edition
+fh2-2011-ford-f-150-svt-raptor-cheetos-edition,fh2,2011,Ford,F-150 SVT Raptor Cheetos Edition,Ford F-150 SVT Raptor Cheetos Edition,B,514,sem correspondência no site,ford-f-150-svt-raptor-cheetos-edition
+fh2-1966-ford-2-gt40-mk-ii-le-mans,fh2,1966,Ford,2 GT40 Mk II Le Mans,Ford 2 GT40 Mk II Le Mans,S1,769,sem correspondência no site,ford-2-gt40-mk-ii-le-mans
+fh2-2001-honda-s2000-fast-furious-edition,fh2,2001,Honda,S2000 Fast & Furious Edition,Honda S2000 Fast & Furious Edition,S1,749,sem correspondência no site,honda-s2000-fast-furious-edition
+fh2-2013-hyundai-genesis-coupe-3-8-track,fh2,2013,Hyundai,Genesis Coupe 3.8 Track,Hyundai Genesis Coupe 3.8 Track,S1,707,sem correspondência no site,hyundai-genesis-coupe-3-8-track
+fh2-1954-jaguar-xk120-se,fh2,1954,Jaguar,XK120 SE,Jaguar XK120 SE,C,434,sem correspondência no site,jaguar-xk120-se
+fh2-2013-jeep-wrangler-unlimited-fast-furious-edition,fh2,2013,Jeep,Wrangler Unlimited Fast & Furious Edition,Jeep Wrangler Unlimited Fast & Furious Edition,S2,800,sem correspondência no site,jeep-wrangler-unlimited-fast-furious-edition
+fh2-2014-land-rover-range-rover-supercharged-2014,fh2,2014,Land Rover,Range Rover Supercharged (2014),Land Rover Range Rover Supercharged (2014),S1,707,nome com (ano),land-rover-range-rover-supercharged
+fh2-1995-mitsubishi-eclipse-gs-fast-furious-edition,fh2,1995,Mitsubishi,Eclipse GS Fast & Furious Edition,Mitsubishi Eclipse GS Fast & Furious Edition,S1,761,sem correspondência no site,mitsubishi-eclipse-gs-fast-furious-edition
+fh2-2002-nissan-fairlady-z-fast-furious-edition,fh2,2002,Nissan,Fairlady Z Fast & Furious Edition,Nissan Fairlady Z Fast & Furious Edition,S2,828,sem correspondência no site,nissan-fairlady-z-fast-furious-edition
+fh2-1999-nissan-skyline-gt-r-fast-furious-edition,fh2,1999,Nissan,Skyline GT-R Fast & Furious Edition,Nissan Skyline GT-R Fast & Furious Edition,S2,892,sem correspondência no site,nissan-skyline-gt-r-fast-furious-edition
+fh2-1970-plymouth-cuda-fast-furious-edition,fh2,1970,Plymouth,Cuda Fast & Furious Edition,Plymouth Cuda Fast & Furious Edition,S2,800,sem correspondência no site,plymouth-cuda-fast-furious-edition
+fh2-1971-plymouth-gtx-426-hemi,fh2,1971,Plymouth,GTX 426 HEMI,Plymouth GTX 426 HEMI,B,579,sem correspondência no site,plymouth-gtx-426-hemi
+fh2-1970-plymouth-road-runner-fast-furious-edition,fh2,1970,Plymouth,Road Runner Fast & Furious Edition,Plymouth Road Runner Fast & Furious Edition,S2,800,sem correspondência no site,plymouth-road-runner-fast-furious-edition
+fh2-2013-robby-gordon-7-speed-energy-drink-stadium-super-truck,fh2,2013,Robby,Gordon 7 Speed Energy Drink Stadium Super Truck,Robby Gordon 7 Speed Energy Drink Stadium Super Truck,S2,852,sem correspondência no site,robby-gordon-7-speed-energy-drink-stadium-super-truck
+fh2-2013-ford-f-150-svt-raptor-shelby,fh2,2013,Ford,F-150 SVT Raptor Shelby,Ford F-150 SVT Raptor Shelby,A,634,sem correspondência no site,ford-f-150-svt-raptor-shelby
+fh2-1995-toyota-supra-fast-furious-edition-1995,fh2,1995,Toyota,Supra Fast & Furious Edition (1995),Toyota Supra Fast & Furious Edition (1995),X,916,nome com (ano),toyota-supra-fast-furious-edition
+fh2-1998-toyota-supra-fast-furious-edition-1998,fh2,1998,Toyota,Supra Fast & Furious Edition (1998),Toyota Supra Fast & Furious Edition (1998),X,900,nome com (ano),toyota-supra-fast-furious-edition
+fh3-1992-alfa-romeo-milano-quadrifoglio-verde,fh3,1992,Alfa Romeo,Milano Quadrifoglio Verde,Alfa Romeo Milano Quadrifoglio Verde,B,545,sem correspondência no site,alfa-romeo-milano-quadrifoglio-verde
+fh3-2014-audi-45-flying-lizard-motorsports-r8-lms-ultra,fh3,2014,Audi,45 Flying Lizard Motorsports R8 LMS ultra,Audi 45 Flying Lizard Motorsports R8 LMS ultra,X,960,sem correspondência no site,audi-45-flying-lizard-motorsports-r8-lms-ultra
+fh3-2014-bentley-7-m-sport-bentley-continental-gt3,fh3,2014,Bentley,7 M-Sport Bentley Continental GT3,Bentley 7 M-Sport Bentley Continental GT3,X,959,sem correspondência no site,bentley-7-m-sport-bentley-continental-gt3
+fh3-2014-bmw-55-bmw-team-rll-z4-gte,fh3,2014,BMW,55 BMW Team RLL Z4 GTE,BMW 55 BMW Team RLL Z4 GTE,X,952,sem correspondência no site,bmw-55-bmw-team-rll-z4-gte
+fh3-1997-bmw-m3-horizon-edition,fh3,1997,BMW,M3 Horizon Edition,BMW M3 Horizon Edition,S1,775,sem correspondência no site,bmw-m3-horizon-edition
+fh3-1986-bmw-m635-csi,fh3,1986,BMW,M635 CSi,BMW M635 CSi,A,612,sem correspondência no site,bmw-m635-csi
+fh3-2014-chevrolet-3-corvette-racing-corvette-c7-r,fh3,2014,Chevrolet,3 Corvette Racing Corvette C7.R,Chevrolet 3 Corvette Racing Corvette C7.R,X,954,sem correspondência no site,chevrolet-3-corvette-racing-corvette-c7-r
+fh3-2016-chevrolet-camaro-super-sport-2016,fh3,2016,Chevrolet,Camaro Super Sport (2016),Chevrolet Camaro Super Sport (2016),S1,737,nome com (ano),chevrolet-camaro-super-sport
+fh3-1969-chevrolet-camaro-super-sport-coupe-horizon-edition,fh3,1969,Chevrolet,Camaro Super Sport Coupe Horizon Edition,Chevrolet Camaro Super Sport Coupe Horizon Edition,A,612,sem correspondência no site,chevrolet-camaro-super-sport-coupe-horizon-edition
+fh3-1967-chevrolet-chevelle-super-sport-396,fh3,1967,Chevrolet,Chevelle Super Sport 396,Chevrolet Chevelle Super Sport 396,B,534,sem correspondência no site,chevrolet-chevelle-super-sport-396
+fh3-1970-chevrolet-chevelle-super-sport-454-horizon-edition,fh3,1970,Chevrolet,Chevelle Super Sport 454 Horizon Edition,Chevrolet Chevelle Super Sport 454 Horizon Edition,A,604,sem correspondência no site,chevrolet-chevelle-super-sport-454-horizon-edition
+fh3-2014-chevrolet-super-sport,fh3,2014,Chevrolet,Super Sport,Chevrolet Super Sport,S1,722,sem correspondência no site,chevrolet-super-sport
+fh3-2014-dodge-93-srt-motorsports-viper-gts-r,fh3,2014,Dodge,93 SRT Motorsports Viper GTS-R,Dodge 93 SRT Motorsports Viper GTS-R,X,950,sem correspondência no site,dodge-93-srt-motorsports-viper-gts-r
+fh3-1968-dodge-dart-hemi-super-stock-horizon-edition,fh3,1968,Dodge,Dart HEMI Super Stock Horizon Edition,Dodge Dart HEMI Super Stock Horizon Edition,S1,762,sem correspondência no site,dodge-dart-hemi-super-stock-horizon-edition
+fh3-2014-ferrari-51-af-corse-458-italia-gte,fh3,2014,Ferrari,51 AF Corse 458 Italia GTE,Ferrari 51 AF Corse 458 Italia GTE,X,952,sem correspondência no site,ferrari-51-af-corse-458-italia-gte
+fh3-1953-ferrari-500-mondial,fh3,1953,Ferrari,500 Mondial,Ferrari 500 Mondial,B,527,sem correspondência no site,ferrari-500-mondial
+fh3-2015-ford-17-xbox-racing-ford-falcon-fg-x,fh3,2015,Ford,17 Xbox Racing Ford Falcon FG X,Ford 17 Xbox Racing Ford Falcon FG X,X,900,sem correspondência no site,ford-17-xbox-racing-ford-falcon-fg-x
+fh3-2016-ford-55-supercheap-falcon-fg-x,fh3,2016,Ford,55 Supercheap Falcon FG X,Ford 55 Supercheap Falcon FG X,X,900,sem correspondência no site,ford-55-supercheap-falcon-fg-x
+fh3-2016-ford-66-ford-racing-gt-le-mans,fh3,2016,Ford,66 Ford Racing GT Le Mans,Ford 66 Ford Racing GT Le Mans,X,966,sem correspondência no site,ford-66-ford-racing-gt-le-mans
+fh3-2013-ford-f-150-svt-raptor-shelby,fh3,2013,Ford,F-150 SVT Raptor Shelby,Ford F-150 SVT Raptor Shelby,A,666,sem correspondência no site,ford-f-150-svt-raptor-shelby
+fh3-1967-ford-falcon-xr-gt,fh3,1967,Ford,Falcon XR GT,Ford Falcon XR GT,B,503,sem correspondência no site,ford-falcon-xr-gt
+fh3-1971-ford-falcon-xy-gtho-phase-iii,fh3,1971,Ford,Falcon XY GTHO Phase III,Ford Falcon XY GTHO Phase III,B,518,sem correspondência no site,ford-falcon-xy-gtho-phase-iii
+fh3-1966-ford-2-gt40-mk-ii-le-mans,fh3,1966,Ford,2 GT40 Mk II Le Mans,Ford 2 GT40 Mk II Le Mans,S1,773,sem correspondência no site,ford-2-gt40-mk-ii-le-mans
+fh3-2016-ford-gymkhana-9-focus-rs-rx,fh3,2016,Ford,Gymkhana 9 Focus RS RX,Ford Gymkhana 9 Focus RS RX,S2,896,sem correspondência no site,ford-gymkhana-9-focus-rs-rx
+fh3-2016-holden-22-sharkbite-hrt-vf-commodore,fh3,2016,Holden,22 Sharkbite HRT VF Commodore,Holden 22 Sharkbite HRT VF Commodore,X,900,sem correspondência no site,holden-22-sharkbite-hrt-vf-commodore
+fh3-1977-holden-torana-a9x-horizon-edition,fh3,1977,Holden,Torana A9X Horizon Edition,Holden Torana A9X Horizon Edition,B,577,sem correspondência no site,holden-torana-a9x-horizon-edition
+fh3-1988-holden-vl-commodore-group-a-sv,fh3,1988,Holden,VL Commodore Group A SV,Holden VL Commodore Group A SV,B,542,sem correspondência no site,holden-vl-commodore-group-a-sv
+fh3-1979-hoonigan-baldwin-motorsports-loki-k5-blazer,fh3,1979,Hoonigan,"Baldwin Motorsports ""Loki"" K5 Blazer","Hoonigan Baldwin Motorsports ""Loki"" K5 Blazer",S1,747,sem correspondência no site,hoonigan-baldwin-motorsports-loki-k5-blazer
+fh3-2005-hot-wheels-mustang,fh3,2005,Hot,Wheels Mustang,Hot Wheels Mustang,X,900,sem correspondência no site,hot-wheels-mustang
+fh3-2013-hyundai-genesis-coupe-3-8-track,fh3,2013,Hyundai,Genesis Coupe 3.8 Track,Hyundai Genesis Coupe 3.8 Track,A,698,sem correspondência no site,hyundai-genesis-coupe-3-8-track
+fh3-1954-jaguar-xk-120-se,fh3,1954,Jaguar,XK 120 SE,Jaguar XK 120 SE,C,484,sem correspondência no site,jaguar-xk-120-se
+fh3-1988-lamborghini-countach-lp5000-qv-horizon-edition,fh3,1988,Lamborghini,Countach LP5000 QV Horizon Edition,Lamborghini Countach LP5000 QV Horizon Edition,S2,836,sem correspondência no site,lamborghini-countach-lp5000-qv-horizon-edition
+fh3-1985-lancia-delta-s4-group-b,fh3,1985,Lancia,Delta S4 Group B,Lancia Delta S4 Group B,S2,889,sem correspondência no site,lancia-delta-s4-group-b
+fh3-2014-land-rover-range-rover-supercharged-2014,fh3,2014,Land Rover,Range Rover Supercharged (2014),Land Rover Range Rover Supercharged (2014),S1,726,nome com (ano),land-rover-range-rover-supercharged
+fh3-1953-maserati-a6gcs-53-pininfarina-berlinetta,fh3,1953,Maserati,A6GCS/53 Pininfarina Berlinetta,Maserati A6GCS/53 Pininfarina Berlinetta,D,398,sem correspondência no site,maserati-a6gcs-53-pininfarina-berlinetta
+fh3-1972-mercedes-benz-300-sel-6-3,fh3,1972,Mercedes-Benz,300 SEL 6.3,Mercedes-Benz 300 SEL 6.3,B,545,sem correspondência no site,mercedes-benz-300-sel-6-3
+fh3-2012-mini-john-cooper-works-gp-horizon-edition,fh3,2012,MINI,John Cooper Works GP Horizon Edition,MINI John Cooper Works GP Horizon Edition,S1,702,sem correspondência no site,mini-john-cooper-works-gp-horizon-edition
+fh3-2015-nissan-1-nismo-motul-autech-gt-r,fh3,2015,Nissan,1 NISMO MOTUL AUTECH GT-R,Nissan 1 NISMO MOTUL AUTECH GT-R,X,970,sem correspondência no site,nissan-1-nismo-motul-autech-gt-r
+fh3-1979-opel-kadett-c-gt-e,fh3,1979,Opel,Kadett C GT/E,Opel Kadett C GT/E,D,320,sem correspondência no site,opel-kadett-c-gt-e
+fh3-2015-polaris-rzr-xp-1000-eps-horizon-edition,fh3,2015,Polaris,RZR XP 1000 EPS Horizon Edition,Polaris RZR XP 1000 EPS Horizon Edition,B,524,sem correspondência no site,polaris-rzr-xp-1000-eps-horizon-edition
+fh3-2015-polaris-rzr-xp-1000-eps-rockstar-edition,fh3,2015,Polaris,RZR XP 1000 EPS Rockstar Edition,Polaris RZR XP 1000 EPS Rockstar Edition,B,520,sem correspondência no site,polaris-rzr-xp-1000-eps-rockstar-edition
+fh3-2011-porsche-45-flying-lizard-911-gt3-rsr-2011,fh3,2011,Porsche,45 Flying Lizard 911 GT3 RSR (2011),Porsche 45 Flying Lizard 911 GT3 RSR (2011),X,946,nome com (ano),porsche-45-flying-lizard-911-gt3-rsr
+fh3-1960-porsche-718-rs-60,fh3,1960,Porsche,718 RS 60,Porsche 718 RS 60,A,684,sem correspondência no site,porsche-718-rs-60
+fh3-2013-ram-runner-horizon-edition,fh3,2013,Ram,Runner Horizon Edition,Ram Runner Horizon Edition,S1,720,sem correspondência no site,ram-runner-horizon-edition
+fh3-1990-alpine-gta-le-mans,fh3,1990,Alpine,GTA Le Mans,Alpine GTA Le Mans,A,612,sem correspondência no site,alpine-gta-le-mans
+fh3-2016-subaru-75-wrx-sti-vt15r-rally-car,fh3,2016,SUBARU,75 WRX STI VT15R Rally Car,SUBARU 75 WRX STI VT15R Rally Car,S2,800,sem correspondência no site,subaru-75-wrx-sti-vt15r-rally-car
+fh3-1980-subaru-brat-gl-horizon-edition,fh3,1980,SUBARU,BRAT GL Horizon Edition,SUBARU BRAT GL Horizon Edition,B,522,sem correspondência no site,subaru-brat-gl-horizon-edition
+fh3-1998-subaru-impreza-22b-sti-horizon-edition,fh3,1998,SUBARU,Impreza 22B STi Horizon Edition,SUBARU Impreza 22B STi Horizon Edition,S1,760,sem correspondência no site,subaru-impreza-22b-sti-horizon-edition
+fh3-2017-tamo-racemo,fh3,2017,Tamo,Racemo,Tamo Racemo,B,589,sem correspondência no site,tamo-racemo
+fh3-1992-toyota-supra-2-0-gt-twin-turbo,fh3,1992,Toyota,Supra 2.0 GT Twin Turbo,Toyota Supra 2.0 GT Twin Turbo,B,579,sem correspondência no site,toyota-supra-2-0-gt-twin-turbo
+fh3-1998-toyota-supra-rz-horizon-edition,fh3,1998,Toyota,Supra RZ Horizon Edition,Toyota Supra RZ Horizon Edition,S1,779,sem correspondência no site,toyota-supra-rz-horizon-edition
+fh3-1967-volvo-123gt,fh3,1967,Volvo,123GT,Volvo 123GT,D,184,sem correspondência no site,volvo-123gt
+fh4-2017-aston-martin-db11-preorder-car,fh4,2017,Aston Martin,DB11 Preorder Car,Aston Martin DB11 Preorder Car,X,900,sem correspondência no site,aston-martin-db11-preorder-car
+fh4-1931-bentley-4-1-2-liter-supercharged,fh4,1931,Bentley,4-1/2 Liter Supercharged,Bentley 4-1/2 Liter Supercharged,D,200,sem correspondência no site,bentley-4-1-2-liter-supercharged
+fh4-1931-bentley-8-liter,fh4,1931,Bentley,8-Liter,Bentley 8-Liter,D,176,sem correspondência no site,bentley-8-liter
+fh4-2013-bentley-continental-gt-speed-forza-edition,fh4,2013,Bentley,Continental GT Speed Forza Edition,Bentley Continental GT Speed Forza Edition,X,900,sem correspondência no site,bentley-continental-gt-speed-forza-edition
+fh4-2017-chevrolet-camaro-zl1-preorder-car,fh4,2017,Chevrolet,Camaro ZL1 Preorder Car,Chevrolet Camaro ZL1 Preorder Car,X,900,sem correspondência no site,chevrolet-camaro-zl1-preorder-car
+fh4-1967-chevrolet-chevelle-super-sport-396,fh4,1967,Chevrolet,Chevelle Super Sport 396,Chevrolet Chevelle Super Sport 396,B,561,sem correspondência no site,chevrolet-chevelle-super-sport-396
+fh4-1970-chevrolet-chevelle-super-sport-barrett-jackson-edition,fh4,1970,Chevrolet,Chevelle Super Sport Barrett-Jackson Edition,Chevrolet Chevelle Super Sport Barrett-Jackson Edition,S1,757,sem correspondência no site,chevrolet-chevelle-super-sport-barrett-jackson-edition
+fh4-1975-citroen-ds-23,fh4,1975,Citroën,DS 23,Citroën DS 23,D,262,sem correspondência no site,citroen-ds-23
+fh4-2011-ds-automobiles-ds-3-racing,fh4,2011,DS,Automobiles DS 3 Racing,DS Automobiles DS 3 Racing,A,624,sem correspondência no site,ds-automobiles-ds-3-racing
+fh4-1953-ferrari-500-mondial,fh4,1953,Ferrari,500 Mondial,Ferrari 500 Mondial,B,544,sem correspondência no site,ferrari-500-mondial
+fh4-1996-ferrari-f50-gt-welcome-pack,fh4,1996,Ferrari,"F50 GT ""Welcome Pack""","Ferrari F50 GT ""Welcome Pack""",X,998,sem correspondência no site,ferrari-f50-gt-welcome-pack
+fh4-1966-ford-2-gt40-mk-ii-le-mans,fh4,1966,Ford,2 GT40 Mk II Le Mans,Ford 2 GT40 Mk II Le Mans,S1,795,sem correspondência no site,ford-2-gt40-mk-ii-le-mans
+fh4-1977-ford-5-escort-rs1800-mk-ii,fh4,1977,Ford,5 Escort RS1800 MK II,Ford 5 Escort RS1800 MK II,S1,729,sem correspondência no site,ford-5-escort-rs1800-mk-ii
+fh4-1975-ford-bronco-barrett-jackson-edition,fh4,1975,Ford,Bronco Barrett-Jackson Edition,Ford Bronco Barrett-Jackson Edition,A,630,sem correspondência no site,ford-bronco-barrett-jackson-edition
+fh4-1973-ford-capri-rs3100-forza-edition,fh4,1973,Ford,Capri RS3100 Forza Edition,Ford Capri RS3100 Forza Edition,A,613,sem correspondência no site,ford-capri-rs3100-forza-edition
+fh4-1932-ford-custom-double-down,fh4,1932,Ford,"Custom ""Double Down""","Ford Custom ""Double Down""",X,927,sem correspondência no site,ford-custom-double-down
+fh4-2017-ford-focus-rs-preorder-car,fh4,2017,Ford,Focus RS Preorder Car,Ford Focus RS Preorder Car,S2,800,sem correspondência no site,ford-focus-rs-preorder-car
+fh4-2017-ford-gt-welcome-pack,fh4,2017,Ford,"GT ""Welcome Pack""","Ford GT ""Welcome Pack""",X,998,sem correspondência no site,ford-gt-welcome-pack
+fh4-1968-ford-mustang-2-2-fastback,fh4,1968,Ford,Mustang 2+2 Fastback,Ford Mustang 2+2 Fastback,B,505,sem correspondência no site,ford-mustang-2-2-fastback
+fh4-1932-ford-roadster-hula-girl,fh4,1932,Ford,"Roadster ""Hula Girl""","Ford Roadster ""Hula Girl""",B,590,sem correspondência no site,ford-roadster-hula-girl
+fh4-1995-formula-drift-118-nissan-240sx,fh4,1995,Formula,Drift 118 Nissan 240SX,Formula Drift 118 Nissan 240SX,S2,860,sem correspondência no site,formula-drift-118-nissan-240sx
+fh4-1996-formula-drift-232-nissan-240sx,fh4,1996,Formula,Drift 232 Nissan 240SX,Formula Drift 232 Nissan 240SX,S2,859,sem correspondência no site,formula-drift-232-nissan-240sx
+fh4-1988-holden-vl-commodore-group-a-sv,fh4,1988,Holden,VL Commodore Group A SV,Holden VL Commodore Group A SV,B,578,sem correspondência no site,holden-vl-commodore-group-a-sv
+fh4-2016-honda-civic-coupe-grc,fh4,2016,Honda,Civic Coupe GRC,Honda Civic Coupe GRC,S2,878,sem correspondência no site,honda-civic-coupe-grc
+fh4-1974-hoonigan-ford-bronco,fh4,1974,Hoonigan,Ford Bronco,Hoonigan Ford Bronco,S1,721,sem correspondência no site,hoonigan-ford-bronco
+fh4-2015-hoonigan-gymkhana-8-ford-fiesta-st-rx43,fh4,2015,Hoonigan,Gymkhana 8 Ford Fiesta ST RX43,Hoonigan Gymkhana 8 Ford Fiesta ST RX43,S2,886,sem correspondência no site,hoonigan-gymkhana-8-ford-fiesta-st-rx43
+fh4-2017-hoonigan-gymkhana-10-ford-fiesta-st,fh4,2017,Hoonigan,Gymkhana 10 Ford Fiesta ST,Hoonigan Gymkhana 10 Ford Fiesta ST,S2,828,sem correspondência no site,hoonigan-gymkhana-10-ford-fiesta-st
+fh4-1972-hot-wheels-chevrolet-luv,fh4,1972,Hot,Wheels Chevrolet LUV,Hot Wheels Chevrolet LUV,A,663,sem correspondência no site,hot-wheels-chevrolet-luv
+fh4-1969-hot-wheels-international-harvester-loadstar-co-1600,fh4,1969,Hot,Wheels International-Harvester Loadstar CO-1600,Hot Wheels International-Harvester Loadstar CO-1600,B,563,sem correspondência no site,hot-wheels-international-harvester-loadstar-co-1600
+fh4-1957-hot-wheels-studebaker-golden-hawk-dream-roadster,fh4,1957,Hot,Wheels Studebaker Golden Hawk 'Dream Roadster',Hot Wheels Studebaker Golden Hawk 'Dream Roadster',S1,701,sem correspondência no site,hot-wheels-studebaker-golden-hawk-dream-roadster
+fh4-2011-hsv-gts,fh4,2011,HSV,GTS,HSV GTS,S1,713,sem correspondência no site,hsv-gts
+fh4-1954-jaguar-xk120-se,fh4,1954,Jaguar,XK120 SE,Jaguar XK120 SE,C,469,sem correspondência no site,jaguar-xk120-se
+fh4-1974-james-bond-edition-amc-hornet-x-hatchback,fh4,1974,James,Bond Edition AMC Hornet X Hatchback,James Bond Edition AMC Hornet X Hatchback,C,414,marca lida errada (James),james-bond-edition-amc-hornet-x-hatchback
+fh4-1964-james-bond-edition-aston-martin-db5,fh4,1964,James,Bond Edition Aston Martin DB5,James Bond Edition Aston Martin DB5,A,618,marca lida errada (James),james-bond-edition-aston-martin-db5
+fh4-2015-james-bond-edition-aston-martin-db10,fh4,2015,James,Bond Edition Aston Martin DB10,James Bond Edition Aston Martin DB10,S2,814,marca lida errada (James),james-bond-edition-aston-martin-db10
+fh4-1969-james-bond-edition-aston-martin-dbs-1969,fh4,1969,James,Bond Edition Aston Martin DBS (1969),James Bond Edition Aston Martin DBS (1969),A,612,marca lida errada (James),james-bond-edition-aston-martin-dbs
+fh4-2008-james-bond-edition-aston-martin-dbs-2008,fh4,2008,James,Bond Edition Aston Martin DBS (2008),James Bond Edition Aston Martin DBS (2008),S1,779,marca lida errada (James),james-bond-edition-aston-martin-dbs
+fh4-1986-james-bond-edition-aston-martin-v8,fh4,1986,James,Bond Edition Aston Martin V8,James Bond Edition Aston Martin V8,A,620,marca lida errada (James),james-bond-edition-aston-martin-v8
+fh4-1999-james-bond-edition-bmw-z8,fh4,1999,James,Bond Edition BMW Z8,James Bond Edition BMW Z8,S1,720,marca lida errada (James),james-bond-edition-bmw-z8
+fh4-1981-james-bond-edition-citroen-2cv6,fh4,1981,James,Bond Edition Citroën 2CV6,James Bond Edition Citroën 2CV6,D,100,marca lida errada (James),james-bond-edition-citroen-2cv6
+fh4-2010-james-bond-edition-jaguar-c-x75,fh4,2010,James,Bond Edition Jaguar C-X75,James Bond Edition Jaguar C-X75,X,900,marca lida errada (James),james-bond-edition-jaguar-c-x75
+fh4-1977-james-bond-edition-lotus-esprit-s1,fh4,1977,James,Bond Edition Lotus Esprit S1,James Bond Edition Lotus Esprit S1,B,541,marca lida errada (James),james-bond-edition-lotus-esprit-s1
+fh4-1976-jeep-cj5-renegade-welcome-pack,fh4,1976,Jeep,"CJ5 Renegade ""Welcome Pack""","Jeep CJ5 Renegade ""Welcome Pack""",S1,700,sem correspondência no site,jeep-cj5-renegade-welcome-pack
+fh4-2012-lamborghini-aventador-lp700-4-welcome-pack,fh4,2012,Lamborghini,"Aventador LP700-4 ""Welcome Pack""","Lamborghini Aventador LP700-4 ""Welcome Pack""",X,900,sem correspondência no site,lamborghini-aventador-lp700-4-welcome-pack
+fh4-2012-lamborghini-aventador-lp700-4-forza-edition,fh4,2012,Lamborghini,Aventador LP700-4 Forza Edition,Lamborghini Aventador LP700-4 Forza Edition,X,997,sem correspondência no site,lamborghini-aventador-lp700-4-forza-edition
+fh4-1972-lamborghini-jarama-s,fh4,1972,Lamborghini,Jarama S,Lamborghini Jarama S,B,559,sem correspondência no site,lamborghini-jarama-s
+fh4-2019-lego-speed-champions-bugatti-chiron,fh4,2019,LEGO,Speed Champions Bugatti Chiron,LEGO Speed Champions Bugatti Chiron,X,937,sem correspondência no site,lego-speed-champions-bugatti-chiron
+fh4-1987-lego-speed-champions-ferrari-f40-competizione,fh4,1987,LEGO,Speed Champions Ferrari F40 Competizione,LEGO Speed Champions Ferrari F40 Competizione,X,973,sem correspondência no site,lego-speed-champions-ferrari-f40-competizione
+fh4-2019-lego-speed-champions-mclaren-senna,fh4,2019,LEGO,Speed Champions McLaren Senna,LEGO Speed Champions McLaren Senna,X,978,sem correspondência no site,lego-speed-champions-mclaren-senna
+fh4-1967-lego-speed-champions-mini-cooper-s-rally,fh4,1967,LEGO,Speed Champions Mini Cooper S Rally,LEGO Speed Champions Mini Cooper S Rally,S2,831,sem correspondência no site,lego-speed-champions-mini-cooper-s-rally
+fh4-1974-lego-speed-champions-porsche-911-turbo-3-0,fh4,1974,LEGO,Speed Champions Porsche 911 Turbo 3.0,LEGO Speed Champions Porsche 911 Turbo 3.0,S2,898,sem correspondência no site,lego-speed-champions-porsche-911-turbo-3-0
+fh4-1953-maserati-a6gcs-53-pininfarina-berlinetta,fh4,1953,Maserati,A6GCS/53 Pininfarina Berlinetta,Maserati A6GCS/53 Pininfarina Berlinetta,C,486,sem correspondência no site,maserati-a6gcs-53-pininfarina-berlinetta
+fh4-2018-mclaren-720s-coupe-preorder-car,fh4,2018,McLaren,720S Coupe Preorder Car,McLaren 720S Coupe Preorder Car,X,998,sem correspondência no site,mclaren-720s-coupe-preorder-car
+fh4-2013-mclaren-p1-owen-s-edition,fh4,2013,McLaren,P1 'Owen's Edition',McLaren P1 'Owen's Edition',X,957,sem correspondência no site,mclaren-p1-owen-s-edition
+fh4-2017-mercedes-amg-gt-r-preorder-car,fh4,2017,Mercedes-AMG,GT R Preorder Car,Mercedes-AMG GT R Preorder Car,X,900,sem correspondência no site,mercedes-amg-gt-r-preorder-car
+fh4-2017-mercedes-benz-e-350-d-4matic-terrain-project-e-at,fh4,2017,Mercedes-Benz,"E 350 D 4MATIC Terrain ""Project E-AT""","Mercedes-Benz E 350 D 4MATIC Terrain ""Project E-AT""",B,578,sem correspondência no site,mercedes-benz-e-350-d-4matic-terrain-project-e-at
+fh4-1958-mg-mga-twin-cam,fh4,1958,MG,MGA Twin-Cam,MG MGA Twin-Cam,D,222,sem correspondência no site,mg-mga-twin-cam
+fh4-2018-mini-john-cooper-works-convertible,fh4,2018,MINI,John Cooper Works Convertible,MINI John Cooper Works Convertible,A,639,sem correspondência no site,mini-john-cooper-works-convertible
+fh4-2017-nissan-gt-r-preorder-car,fh4,2017,Nissan,GT-R Preorder Car,Nissan GT-R Preorder Car,X,900,sem correspondência no site,nissan-gt-r-preorder-car
+fh4-1958-plymouth-atomic-punk-bubbletop,fh4,1958,Plymouth,Atomic Punk Bubbletop,Plymouth Atomic Punk Bubbletop,S1,717,sem correspondência no site,plymouth-atomic-punk-bubbletop
+fh4-1970-plymouth-hemi-cuda-convertible-barrett-jackson-edition,fh4,1970,Plymouth,Hemi Cuda Convertible Barrett-Jackson Edition,Plymouth Hemi Cuda Convertible Barrett-Jackson Edition,A,689,sem correspondência no site,plymouth-hemi-cuda-convertible-barrett-jackson-edition
+fh4-1960-porsche-718-rs-60,fh4,1960,Porsche,718 RS 60,Porsche 718 RS 60,S1,716,sem correspondência no site,porsche-718-rs-60
+fh4-1960-porsche-718-rs-60-2,fh4,1960,Porsche,718 RS 60,Porsche 718 RS 60,S2,800,sem correspondência no site,porsche-718-rs-60
+fh4-2058-quadra-turbo-r-v-tech,fh4,2058,Quadra,Turbo-R V-Tech,Quadra Turbo-R V-Tech,S2,890,sem correspondência no site,quadra-turbo-r-v-tech
+fh4-723-quartz-regalia-type-d,fh4,723,Quartz,Regalia Type-D,Quartz Regalia Type-D,B,597,sem correspondência no site,quartz-regalia-type-d
+fh4-1980-renault-5-turbo-forza-edition,fh4,1980,Renault,5 Turbo Forza Edition,Renault 5 Turbo Forza Edition,X,900,sem correspondência no site,renault-5-turbo-forza-edition
+fh4-2010-renault-clio-r-s-forza-edition,fh4,2010,Renault,Clio R.S. Forza Edition,Renault Clio R.S. Forza Edition,S1,701,sem correspondência no site,renault-clio-r-s-forza-edition
+fh4-2007-renault-clio-rs-197,fh4,2007,Renault,Clio RS 197,Renault Clio RS 197,B,592,sem correspondência no site,renault-clio-rs-197
+fh4-2012-shelby-1000,fh4,2012,Shelby,1000,Shelby 1000,S1,782,sem correspondência no site,shelby-1000
+fh4-1963-shelby-monaco-king-cobra,fh4,1963,Shelby,Monaco King Cobra,Shelby Monaco King Cobra,S2,837,sem correspondência no site,shelby-monaco-king-cobra
+fh4-2016-subaru-199-wrx-sti-vt15r-rally-car-welcome-pack,fh4,2016,SUBARU,"199 WRX STI VT15R Rally Car ""Welcome Pack""","SUBARU 199 WRX STI VT15R Rally Car ""Welcome Pack""",S2,800,sem correspondência no site,subaru-199-wrx-sti-vt15r-rally-car-welcome-pack
+fh4-2017-tamo-racemo,fh4,2017,Tamo,Racemo,Tamo Racemo,B,577,sem correspondência no site,tamo-racemo
+fh4-2018-volkswagen-94-volkswagen-motorsport-i-d-r-pikes-peak,fh4,2018,Volkswagen,94 Volkswagen Motorsport I.D R Pikes Peak,Volkswagen 94 Volkswagen Motorsport I.D R Pikes Peak,X,998,sem correspondência no site,volkswagen-94-volkswagen-motorsport-i-d-r-pikes-peak
+fh4-2014-volkswagen-global-rallycross-beetle,fh4,2014,Volkswagen,Global RallyCross Beetle,Volkswagen Global RallyCross Beetle,S2,846,sem correspondência no site,volkswagen-global-rallycross-beetle
+fh4-1963-volkswagen-type-2-de-luxe-forza-edition,fh4,1963,Volkswagen,Type 2 De Luxe Forza Edition,Volkswagen Type 2 De Luxe Forza Edition,S2,897,sem correspondência no site,volkswagen-type-2-de-luxe-forza-edition
+fh4-1967-volkswagen-type-3-1600-l,fh4,1967,Volkswagen,Type 3 1600 L,Volkswagen Type 3 1600 L,D,153,sem correspondência no site,volkswagen-type-3-1600-l
+fh4-2016-volvo-iron-knight,fh4,2016,Volvo,Iron Knight,Volvo Iron Knight,S1,797,sem correspondência no site,volvo-iron-knight
+fh5-1931-bentley-blower-4-1-2-litre-supercharged,fh5,1931,Bentley,Blower 4-1/2 Litre Supercharged,Bentley Blower 4-1/2 Litre Supercharged,D,207,sem correspondência no site,bentley-blower-4-1-2-litre-supercharged
+fh5-2018-bmw-1-m-motorsport-m8-gte,fh5,2018,BMW,#1 M Motorsport M8 GTE,BMW #1 M Motorsport M8 GTE,X,910,sem correspondência no site,bmw-1-m-motorsport-m8-gte
+fh5-2019-bmw-z4,fh5,2019,BMW,Z4,BMW Z4,S1,751,sem correspondência no site,bmw-z4
+fh5-2015-cadillac-3-cadillac-racing-ats-v-r,fh5,2015,Cadillac,#3 Cadillac Racing ATS-V.R,Cadillac #3 Cadillac Racing ATS-V.R,S2,890,sem correspondência no site,cadillac-3-cadillac-racing-ats-v-r
+fh5-2020-chevrolet-3-corvette-racing-c8-r,fh5,2020,Chevrolet,#3 Corvette Racing C8.R,Chevrolet #3 Corvette Racing C8.R,X,910,sem correspondência no site,chevrolet-3-corvette-racing-c8-r
+fh5-2022-fast-and-furious-dodge-charger-srt-hellcat-redeye-widebody-fast-x,fh5,2022,Fast,and Furious Dodge Charger SRT Hellcat Redeye Widebody 'Fast X',Fast and Furious Dodge Charger SRT Hellcat Redeye Widebody 'Fast X',S2,831,sem correspondência no site,fast-and-furious-dodge-charger-srt-hellcat-redeye-widebody-fast-x
+fh5-2022-fast-and-furious-flip-car-2-0-fast-x,fh5,2022,Fast,and Furious Flip Car 2.0 'Fast X',Fast and Furious Flip Car 2.0 'Fast X',S2,815,sem correspondência no site,fast-and-furious-flip-car-2-0-fast-x
+fh5-1966-ford-2-gt40-mk-ii-le-mans,fh5,1966,Ford,#2 GT40 Mk II Le Mans,Ford #2 GT40 Mk II Le Mans,S1,771,sem correspondência no site,ford-2-gt40-mk-ii-le-mans
+fh5-2016-ford-66-gtlm-le-mans,fh5,2016,Ford,#66 GTLM Le Mans,Ford #66 GTLM Le Mans,X,910,sem correspondência no site,ford-66-gtlm-le-mans
+fh5-2020-ford-2069-ford-bronco-r,fh5,2020,Ford,#2069 Ford Bronco R,Ford #2069 Ford Bronco R,S2,800,sem correspondência no site,ford-2069-ford-bronco-r
+fh5-2017-ford-gt-opi-edition,fh5,2017,Ford,GT 'OPI Edition',Ford GT 'OPI Edition',X,900,sem correspondência no site,ford-gt-opi-edition
+fh5-1973-hoonigan-volkswagen-baja-beetle-class-5-1600-scumbug,fh5,1973,Hoonigan,Volkswagen Baja Beetle Class 5/1600 'Scumbug',Hoonigan Volkswagen Baja Beetle Class 5/1600 'Scumbug',B,524,sem correspondência no site,hoonigan-volkswagen-baja-beetle-class-5-1600-scumbug
+fh5-2022-lynk-co-02-hatchback,fh5,2022,Lynk,& Co 02 Hatchback,Lynk & Co 02 Hatchback,A,637,sem correspondência no site,lynk-co-02-hatchback
+fh5-2004-nissan-donut-media-350z-hi-car,fh5,2004,Nissan,Donut Media 350Z 'Hi Car',Nissan Donut Media 350Z 'Hi Car',S1,792,sem correspondência no site,nissan-donut-media-350z-hi-car
+fh5-2017-porsche-92-gt-team-911-rsr,fh5,2017,Porsche,#92 GT Team 911 RSR,Porsche #92 GT Team 911 RSR,X,910,sem correspondência no site,porsche-92-gt-team-911-rsr
+fh5-1982-universal-studios-k-i-t-t,fh5,1982,Universal,Studios K.I.T.T.,Universal Studios K.I.T.T.,S1,743,sem correspondência no site,universal-studios-k-i-t-t
+fh5-2020-alejandra-s-flatbed-truck-low-car,fh5,2020,Alejandra's,Flatbed Truck (Low Car),Alejandra's Flatbed Truck (Low Car),A,632,sem correspondência no site,alejandra-s-flatbed-truck-low-car
+fh6-2019-hennessey-ford-f-150-velociraptor-6x6,fh6,2019,Hennessey,Ford F-150 VelociRaptor 6x6,Hennessey Ford F-150 VelociRaptor 6x6,B,520,sem correspondência no site,hennessey-ford-f-150-velociraptor-6x6
+fh6-2018-lotus-scura-motorsports-exige-wtac,fh6,2018,Lotus,Scura Motorsports Exige WTAC,Lotus Scura Motorsports Exige WTAC,X,998,sem correspondência no site,lotus-scura-motorsports-exige-wtac
+fh6-1993-mazda-trmnl-racing-rx-7,fh6,1993,Mazda,TRMNL Racing RX-7,Mazda TRMNL Racing RX-7,S1,795,sem correspondência no site,mazda-trmnl-racing-rx-7
+fh6-1991-mazda-55-mazda-787b,fh6,1991,Mazda,#55 Mazda 787B,Mazda #55 Mazda 787B,X,988,sem correspondência no site,mazda-55-mazda-787b
+fh6-1986-mazda-trmnl-racing-rx-7,fh6,1986,Mazda,TRMNL Racing RX-7,Mazda TRMNL Racing RX-7,A,624,sem correspondência no site,mazda-trmnl-racing-rx-7
+fh6-2025-gr-gr-gt-prototype-initial-drive,fh6,2025,GR,GR GT (Prototype) (Initial Drive),GR GR GT (Prototype) (Initial Drive),S1,771,sem correspondência no site,gr-gr-gt-prototype-initial-drive

@@ -287,9 +287,9 @@
       "rarity": "Rare",
       "price": 80000,
       "acquisition": "Car Pass",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2020/05/46814/alfa-romeo-stelvio-quadrifoglio-2020-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/alfa-romeo-stelvio-quadrifoglio-2020"
     },
     {
       "id": "fh4-2017-alpine-a110",
@@ -527,9 +527,9 @@
       "rarity": "Epic",
       "price": 300000,
       "acquisition": "po",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2016/03/36931/aston-martin-db11-2017-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/aston-martin-db11-2017"
     },
     {
       "id": "fh4-1958-aston-martin-dbr1",
@@ -1023,9 +1023,9 @@
       "rarity": "Legendary",
       "price": 250000,
       "acquisition": "Horizon Life",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48317/austin-seven-chummy-1924-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/austin-seven-chummy-1924"
     },
     {
       "id": "fh4-1965-austin-healey-3000-mkiii",
@@ -1167,9 +1167,9 @@
       "rarity": "Forza Edition",
       "price": 492000,
       "acquisition": "Wheelspin",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/8563/bentley-continental-gt-speed-2013-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/bentley-continental-gt-speed-2013"
     },
     {
       "id": "fh4-2017-bentley-continental-supersports-2017",
@@ -1871,9 +1871,9 @@
       "rarity": "Rare",
       "price": 60000,
       "acquisition": "Car Pass",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/21312/cadillac-eldorado-biarritz-convertible-1959-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/cadillac-eldorado-biarritz-convertible-1959"
     },
     {
       "id": "fh4-2012-cadillac-escalade-esv",
@@ -2095,9 +2095,9 @@
       "rarity": "Rare",
       "price": 60000,
       "acquisition": "po",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2016/03/37077/chevrolet-camaro-zl1-2017-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/chevrolet-camaro-zl1-2017"
     },
     {
       "id": "fh4-2018-chevrolet-camaro-zl1-1le",
@@ -3022,10 +3022,7 @@
       "carClass": "B",
       "rarity": "Legendary",
       "price": 1000000,
-      "acquisition": "Autoshow",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "acquisition": "Autoshow"
     },
     {
       "id": "fh4-1970-ferrari-512-s",
@@ -3295,9 +3292,9 @@
       "rarity": "Legendary",
       "price": 1200000,
       "acquisition": "welcome pack",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2016/11/39095/ferrari-f50-1996-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/ferrari-f50-1996"
     },
     {
       "id": "fh4-1994-ferrari-f355-berlinetta",
@@ -3599,9 +3596,9 @@
       "rarity": "Epic",
       "price": 105000,
       "acquisition": "jackson",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/986/ford-bronco-1975-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/ford-bronco-1975"
     },
     {
       "id": "fh4-1973-ford-capri-rs3100",
@@ -3631,9 +3628,9 @@
       "rarity": "Forza Edition",
       "price": 305000,
       "acquisition": "star",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2023/11/55836/ford-capri-rs-3100-1973-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/ford-capri-rs-3100-1973"
     },
     {
       "id": "fh4-2010-ford-crown-victoria-police-interceptor",
@@ -3967,9 +3964,9 @@
       "rarity": "Rare",
       "price": 59000,
       "acquisition": "po",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/617/2016-ford-focus-rs-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2016-ford-focus-rs"
     },
     {
       "id": "fh4-2014-ford-fpv-limited-edition-pursuit-ute",
@@ -4031,9 +4028,9 @@
       "rarity": "Legendary",
       "price": 400000,
       "acquisition": "welcome pack",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/90/2017-ford-gt-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2017-ford-gt"
     },
     {
       "id": "fh4-1964-ford-gt40-mk-i",
@@ -4047,9 +4044,9 @@
       "rarity": "Legendary",
       "price": 9000000,
       "acquisition": "Barn Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48383/ford-gt40-mki-1966-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/ford-gt40-mki-1966"
     },
     {
       "id": "fh4-1970-ford-gt70",
@@ -5631,9 +5628,9 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/23797/hummer-h1-alpha-2006-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/hummer-h1-alpha-2006"
     },
     {
       "id": "fh4-2019-hyundai-veloster-n",
@@ -6159,9 +6156,9 @@
       "rarity": "Legendary",
       "price": 60000,
       "acquisition": "welcome pack",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2024/06/57664/jeep-cj-5-renegade-1973-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/jeep-cj-5-renegade-1973"
     },
     {
       "id": "fh4-2020-jeep-gladiator-rubicon",
@@ -6479,9 +6476,9 @@
       "rarity": "Legendary",
       "price": 310000,
       "acquisition": "welcome pack",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/25650/lamborghini-aventador-lp700-4-2012-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lamborghini-aventador-lp700-4-2012"
     },
     {
       "id": "fh4-2012-lamborghini-aventador-lp700-4-forza-edition",
@@ -6495,9 +6492,9 @@
       "rarity": "Forza Edition",
       "price": 560000,
       "acquisition": "Wheelspin",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/25650/lamborghini-aventador-lp700-4-2012-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lamborghini-aventador-lp700-4-2012"
     },
     {
       "id": "fh4-2016-lamborghini-aventador-superveloce",
@@ -6783,9 +6780,9 @@
       "rarity": "Epic",
       "price": 230000,
       "acquisition": "Autoshow",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/25662/lamborghini-urus-concept-2012-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lamborghini-urus-concept-2012"
     },
     {
       "id": "fh4-2013-lamborghini-veneno",
@@ -7231,9 +7228,9 @@
       "rarity": "Common",
       "price": 45000,
       "acquisition": "Wheelspin",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/26317/lotus-elise-111s-2005-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/lotus-elise-111s-2005"
     },
     {
       "id": "fh4-1999-lotus-elise-series-1-sport-190",
@@ -7471,9 +7468,9 @@
       "rarity": "Legendary",
       "price": 2400000,
       "acquisition": "Autoshow",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48402/maserati-birdcage-tipo-60-1961-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/maserati-birdcage-tipo-60-1961"
     },
     {
       "id": "fh4-2005-mazda-mazdaspeed-mx-5",
@@ -7951,9 +7948,9 @@
       "rarity": "Epic",
       "price": 295000,
       "acquisition": "po",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2016/06/37732/mercedes-amg-gt-r-2017-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/mercedes-amg-gt-r-2017"
     },
     {
       "id": "fh4-2015-mercedes-amg-gt-s",
@@ -8319,9 +8316,9 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Horizon Life",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/907/mercury-cougar-eliminator-1970-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/mercury-cougar-eliminator-1970"
     },
     {
       "id": "fh4-1949-mercury-coupe",
@@ -8735,9 +8732,9 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Autoshow",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2026/04/61705/morris-minor-1000-saloon-1958-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/morris-minor-1000-saloon-1958"
     },
     {
       "id": "fh4-1953-morris-minor-series-ii-traveler",
@@ -8895,9 +8892,9 @@
       "rarity": "Epic",
       "price": 132000,
       "acquisition": "po",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/3414/2015-nissan-gt-r-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/2015-nissan-gt-r"
     },
     {
       "id": "fh4-2012-nissan-gt-r-black-edition-r35",
@@ -9743,9 +9740,9 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2019/06/44971/porsche-356-rsr-by-emory-motorsports-1960-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/porsche-356-rsr-by-emory-motorsports-1960"
     },
     {
       "id": "fh4-1955-porsche-550a-spyder",
@@ -9775,9 +9772,9 @@
       "rarity": "Legendary",
       "price": 1000000,
       "acquisition": "Autoshow",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48415/porsche-rs-60-1960-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/porsche-rs-60-1960"
     },
     {
       "id": "fh4-1960-porsche-718-rs-60-2",
@@ -9791,9 +9788,9 @@
       "rarity": "Legendary",
       "price": 1000000,
       "acquisition": "welcome pack",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2021/01/48415/porsche-rs-60-1960-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/porsche-rs-60-1960"
     },
     {
       "id": "fh4-2018-porsche-718-cayman-gts",
@@ -10383,9 +10380,9 @@
       "rarity": "Rare",
       "price": 100000,
       "acquisition": "fortune",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/04/40165/ram-1500-rebel-blue-streak-2017-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/ram-1500-rebel-blue-streak-2017"
     },
     {
       "id": "fh4-2017-ram-2500-power-wagon",
@@ -10447,9 +10444,9 @@
       "rarity": "Forza Edition",
       "price": 316000,
       "acquisition": "Wheelspin",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/32104/1979-renault-5-turbo-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/1979-renault-5-turbo"
     },
     {
       "id": "fh4-1973-alpine-a110-1600s",
@@ -10623,9 +10620,9 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/10/41373/renault-clio-v6-sport-uk-version-2003-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/renault-clio-v6-sport-uk-version-2003"
     },
     {
       "id": "fh4-2019-rimac-concept-two",
@@ -10687,9 +10684,9 @@
       "rarity": "Rare",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/09/41144/rover-sd1-vitesse-1984-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/rover-sd1-vitesse-1984"
     },
     {
       "id": "fh4-2018-saleen-s1",
@@ -11311,9 +11308,9 @@
       "rarity": "Rare",
       "price": 20000,
       "acquisition": "Barn Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/06/40518/triumph-spitfire-1973-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/triumph-spitfire-1973"
     },
     {
       "id": "fh4-1962-triumph-tr3b",
@@ -11343,9 +11340,9 @@
       "rarity": "Common",
       "price": 25000,
       "acquisition": "Car Pass",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2017/10/41377/triumph-tr6-1970-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/triumph-tr6-1970"
     },
     {
       "id": "fh4-1979-triumph-tr7-roadster",
@@ -11359,9 +11356,9 @@
       "rarity": "Epic",
       "price": 250000,
       "acquisition": "Horizon Life",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2026/04/61852/triumph-tr7-roadster-1981-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/triumph-tr7-roadster-1981"
     },
     {
       "id": "fh4-1998-tvr-cerbera-speed-12",
@@ -11519,9 +11516,9 @@
       "rarity": "Common",
       "price": 42000,
       "acquisition": "Car Pass",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/17387/vauxhall-insignia-vxr-2010-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/vauxhall-insignia-vxr-2010"
     },
     {
       "id": "fh4-1990-vauxhall-lotus-carlton",
@@ -11567,9 +11564,9 @@
       "rarity": "Common",
       "price": 20000,
       "acquisition": "Car Pass",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/17433/vauxhall-vx220-turbo-2004-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/vauxhall-vx220-turbo-2004"
     },
     {
       "id": "fh4-2017-volkswagen-34-volkswagen-andretti-rallycross-beetle",
@@ -11807,9 +11804,9 @@
       "rarity": "Common",
       "price": 250000,
       "acquisition": "Hard-to-Find",
-      "imageUrl": null,
-      "imageCredit": null,
-      "imagePage": null
+      "imageUrl": "https://cdn.planetcarsz.com/carros/2015/01/17128/volkswagen-karmann-ghia-1969-capa.jpg",
+      "imageCredit": "Imagem: Planet Carz (uso autorizado pelo proprietário do site)",
+      "imagePage": "https://www.planetcarsz.com/carros/volkswagen-karmann-ghia-1969"
     },
     {
       "id": "fh4-2011-volkswagen-scirocco-r",

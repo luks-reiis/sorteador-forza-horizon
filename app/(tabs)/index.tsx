@@ -122,7 +122,13 @@ export default function RoletaScreen() {
       </Pressable>
 
       {message ? <Text style={[styles.message, { color: colors.muted }]}>{message}</Text> : null}
-      {result ? <CarCard car={result} onToggle={(flag, value) => void toggleResultFlag(flag, value)} /> : null}
+      {result ? (
+        <CarCard
+          car={result}
+          onToggle={(flag, value) => void toggleResultFlag(flag, value)}
+          onImageChange={(imageLocal) => setResult({ ...result, imageLocal })}
+        />
+      ) : null}
     </ScrollView>
   );
 }

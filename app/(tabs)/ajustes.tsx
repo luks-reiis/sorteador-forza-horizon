@@ -1,93 +1,33 @@
-import { useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
-import { useDatabase } from '@/database/DatabaseProvider';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useThemeColors } from '@/hooks/useThemeColors';
-import {
-  downloadCarImages,
-  getImageStatus,
-  type ImageCredit,
-  type ImageDownloadProgress,
-  type ImageStatus,
-  listImageCredits,
-} from '@/services/carImageSync';
+import { getImageStatus, type ImageCredit, type ImageStatus, listImageCredits } from '@/services/carImages';
 
 const SOURCE_LINKS = [
   { label: 'Forza Wiki', url: 'https://forza.fandom.com' },
   { label: 'ForzaLabs', url: 'https://forza.labsgg.com' },
+  { label: 'Planet Carz', url: 'https://www.planetcarsz.com' },
 ];
 
 export default function AjustesScreen() {
   const colors = useThemeColors();
-  const db = useDatabase();
-  const { data: status, refresh } = useDatabaseData<ImageStatus>(
-    { withImage: 0, offline: 0 },
-    getImageStatus,
-    [],
-  );
+  const { data: status } = useDatabaseData<ImageStatus>({ bundled: 0, uploaded: 0 }, getImageStatus, []);
   const { data: credits } = useDatabaseData<ImageCredit[]>([], listImageCredits, []);
-  const [progress, setProgress] = useState<ImageDownloadProgress | null>(null);
-  const [message, setMessage] = useState<string | null>(null);
-  const [running, setRunning] = useState(false);
-
-  async function handleDownload() {
-    setRunning(true);
-    setMessage(null);
-    try {
-      const failed = await downloadCarImages(db, setProgress);
-      setMessage(
-        failed > 0
-          ? `${failed} imagem(ns) não baixaram. Toque de novo para tentar outra vez.`
-          : 'Todas as imagens estão no aparelho.',
-      );
-    } catch (error) {
-      setMessage(error instanceof Error ? error.message : 'Falha no download das imagens.');
-    } finally {
-      setRunning(false);
-      setProgress(null);
-      await refresh();
-    }
-  }
-
-  const pendingCount = status.withImage - status.offline;
 
   return (
     <ScrollView style={{ flex: 1, backgroundColor: colors.background }} contentContainerStyle={styles.content}>
       <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-        <Text style={[styles.title, { color: colors.text }]}>Imagens offline</Text>
+        <Text style={[styles.title, { color: colors.text }]}>Imagens</Text>
         <Text style={{ color: colors.muted, fontSize: 14 }}>
-          {status.offline} de {status.withImage} imagens no aparelho
-          {pendingCount > 0 ? ` · ${pendingCount} para baixar` : ''}
+          {status.bundled} imagens incluídas no app para uso offline
         </Text>
-        {progress ? (
-          <>
-            <View style={[styles.bar, { backgroundColor: colors.border }]}>
-              <View
-                style={[
-                  styles.barFill,
-                  { width: `${Math.round((progress.done / progress.total) * 100)}%`, backgroundColor: colors.tint },
-                ]}
-              />
-            </View>
-            <Text style={{ color: colors.muted, fontSize: 13 }}>
-              Baixando {progress.done} de {progress.total}
-              {progress.failed > 0 ? ` · ${progress.failed} com falha` : ''}
-            </Text>
-          </>
-        ) : null}
-        <Pressable
-          onPress={handleDownload}
-          disabled={running || pendingCount === 0}
-          style={({ pressed }) => [
-            styles.button,
-            { backgroundColor: colors.tint, opacity: running || pendingCount === 0 || pressed ? 0.6 : 1 },
-          ]}>
-          <Text style={styles.buttonText}>
-            {pendingCount === 0 ? 'Imagens já baixadas' : running ? 'Baixando…' : 'Baixar imagens para uso offline'}
-          </Text>
-        </Pressable>
-        {message ? <Text style={{ color: colors.muted, fontSize: 13 }}>{message}</Text> : null}
+        <Text style={{ color: colors.muted, fontSize: 14 }}>
+          {status.uploaded} fotos enviadas por você
+        </Text>
+        <Text style={{ color: colors.muted, fontSize: 13 }}>
+          Para trocar a foto de um carro, toque na miniatura dele na garagem, na lista de compras ou no sorteio.
+        </Text>
       </View>
 
       <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
@@ -142,24 +82,5 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: '600',
     marginTop: 8,
-  },
-  bar: {
-    height: 8,
-    borderRadius: 4,
-    overflow: 'hidden',
-  },
-  barFill: {
-    height: '100%',
-  },
-  button: {
-    paddingVertical: 12,
-    paddingHorizontal: 16,
-    borderRadius: 10,
-    alignItems: 'center',
-  },
-  buttonText: {
-    color: '#fff',
-    fontSize: 15,
-    fontWeight: '600',
   },
 });

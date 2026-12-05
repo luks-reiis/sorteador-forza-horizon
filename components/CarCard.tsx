@@ -1,33 +1,43 @@
-import { Image } from 'expo-image';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Image } from 'expo-image';
 import { Car, Check, Plus, Minus, Star } from 'lucide-react-native';
 
 import { formatPrice } from '@/lib/format';
 import type { CarFlag } from '@/database/carRepository';
 import type { ForzaCar } from '@/database/types';
+import { useCarImageActions } from '@/hooks/useCarImageActions';
 import { useThemeColors } from '@/hooks/useThemeColors';
+import { type CarImageSource, carImageSource } from '@/services/carImages';
 
 interface CarCardProps {
   car: ForzaCar;
   onToggle: (flag: CarFlag, value: boolean) => void;
+  onImageChange?: (imageLocal: string | null) => void;
 }
 
-export function CarCard({ car, onToggle }: CarCardProps) {
+export function CarCard({ car, onToggle, onImageChange }: CarCardProps) {
   const colors = useThemeColors();
+  const { canChangeImage, openImageOptions } = useCarImageActions(car, onImageChange);
 
   return (
     <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-      <View style={styles.header}>
-        <CarImage uri={car.imageLocal ?? car.imageUrl} />
-        <View style={styles.info}>
-          <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
-            {car.fullName}
-          </Text>
-          <Text style={{ color: colors.muted, fontSize: 13 }}>
-            {car.year} · PI {car.pi} · Classe {car.carClass}
-            {car.price !== null ? ` · ${formatPrice(car.price)} cr` : ' · preço indisponível'}
-          </Text>
-        </View>
+      <View style={styles.info}>
+        <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
+          {car.fullName}
+        </Text>
+        <Text style={{ color: colors.muted, fontSize: 13 }}>
+          {car.year} · PI {car.pi} · Classe {car.carClass}
+          {car.price !== null ? ` · ${formatPrice(car.price)} cr` : ' · preço indisponível'}
+        </Text>
+      </View>
+      <View style={styles.imageWrapper}>
+        {canChangeImage ? (
+          <Pressable onPress={openImageOptions} accessibilityRole="button" accessibilityLabel="Trocar foto do carro">
+            <CarImage source={carImageSource(car)} />
+          </Pressable>
+        ) : (
+          <CarImage source={carImageSource(car)} />
+        )}
       </View>
       <View style={styles.actions}>
         <ActionButton
@@ -55,14 +65,14 @@ export function CarCard({ car, onToggle }: CarCardProps) {
 }
 
 interface CarImageProps {
-  uri: string | null;
+  source: CarImageSource | undefined;
 }
 
 /** Miniatura do carro; sem imagem, mostra um placeholder do mesmo tamanho. */
-function CarImage({ uri }: CarImageProps) {
+export function CarImage({ source }: CarImageProps) {
   const colors = useThemeColors();
 
-  if (!uri) {
+  if (!source) {
     return (
       <View style={[styles.image, styles.placeholder, { backgroundColor: colors.border }]}>
         <Car size={28} color={colors.muted} />
@@ -72,9 +82,9 @@ function CarImage({ uri }: CarImageProps) {
 
   return (
     <Image
-      source={{ uri }}
+      source={source}
       style={[styles.image, { backgroundColor: colors.border }]}
-      contentFit="cover"
+      contentFit="contain"
       cachePolicy="memory-disk"
       transition={150}
       accessibilityLabel="Imagem do carro"
@@ -90,7 +100,7 @@ interface ActionButtonProps {
   iconOnly?: boolean;
 }
 
-function ActionButton({ label, active, onPress, icon: Icon, iconOnly }: ActionButtonProps) {
+export function ActionButton({ label, active, onPress, icon: Icon, iconOnly }: ActionButtonProps) {
   const colors = useThemeColors();
   const tint = active ? colors.tint : colors.muted;
 
@@ -115,23 +125,21 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     borderWidth: 1,
   },
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 12,
+  info: {
+    marginBottom: 10,
+  },
+  imageWrapper: {
+    width: '100%',
     marginBottom: 10,
   },
   image: {
-    width: 112,
-    height: 70,
-    borderRadius: 8,
+    width: '100%',
+    aspectRatio: 16 / 10,
+    borderRadius: 10,
   },
   placeholder: {
     alignItems: 'center',
     justifyContent: 'center',
-  },
-  info: {
-    flex: 1,
   },
   name: {
     fontSize: 16,

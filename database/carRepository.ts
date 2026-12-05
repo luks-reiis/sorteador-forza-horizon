@@ -5,9 +5,11 @@ import type { CarClass, ForzaCar, GameId } from './types';
 export type Pool = 'all' | 'owned' | 'missing';
 
 export interface CarFilter {
-  gameId: GameId;
+  /** `null` considera todos os jogos. */
+  gameId: GameId | null;
   pool?: Pool;
   wishlistOnly?: boolean;
+  favoriteOnly?: boolean;
   carClasses?: CarClass[];
   make?: string;
   rarity?: string;
@@ -83,12 +85,18 @@ function toCar(row: CarRow): ForzaCar {
 }
 
 function buildWhere(filter: CarFilter): { where: string; params: (string | number)[] } {
-  const clauses = ['game_id = ?'];
-  const params: (string | number)[] = [filter.gameId];
+  const clauses: string[] = [];
+  const params: (string | number)[] = [];
+
+  if (filter.gameId) {
+    clauses.push('game_id = ?');
+    params.push(filter.gameId);
+  }
 
   if (filter.pool === 'owned') clauses.push('is_owned = 1');
   if (filter.pool === 'missing') clauses.push('is_owned = 0');
   if (filter.wishlistOnly) clauses.push('is_wishlist = 1');
+  if (filter.favoriteOnly) clauses.push('is_favorite = 1');
   if (filter.carClasses?.length) {
     clauses.push(`car_class IN (${filter.carClasses.map(() => '?').join(', ')})`);
     params.push(...filter.carClasses);
@@ -110,7 +118,7 @@ function buildWhere(filter: CarFilter): { where: string; params: (string | numbe
     params.push(`%${filter.search.trim()}%`);
   }
 
-  return { where: clauses.join(' AND '), params };
+  return { where: clauses.join(' AND ') || '1 = 1', params };
 }
 
 export async function listCars(db: SQLiteDatabase, filter: CarFilter): Promise<ForzaCar[]> {
@@ -131,10 +139,10 @@ export async function pickRandomCar(db: SQLiteDatabase, filter: CarFilter): Prom
   return row ? toCar(row) : null;
 }
 
-export async function listMakes(db: SQLiteDatabase, gameId: GameId): Promise<string[]> {
+export async function listMakes(db: SQLiteDatabase, gameId: GameId | null): Promise<string[]> {
   const rows = await db.getAllAsync<{ make: string }>(
-    'SELECT DISTINCT make FROM cars WHERE game_id = ? ORDER BY make',
-    [gameId],
+    'SELECT DISTINCT make FROM cars WHERE (? IS NULL OR game_id = ?) ORDER BY make',
+    [gameId, gameId],
   );
   return rows.map((row) => row.make);
 }
@@ -160,7 +168,7 @@ export async function recordRoll(db: SQLiteDatabase, carId: string): Promise<voi
 }
 
 /** Progresso de coleção e custo da lista de compras (só carros marcados e ainda não possuídos). */
-export async function getGameProgress(db: SQLiteDatabase, gameId: GameId): Promise<GameProgress> {
+export async function getGameProgress(db: SQLiteDatabase, gameId: GameId | null): Promise<GameProgress> {
   const row = await db.getFirstAsync<{
     total: number;
     owned: number;
@@ -175,8 +183,8 @@ export async function getGameProgress(db: SQLiteDatabase, gameId: GameId): Promi
        COALESCE(SUM(CASE WHEN is_wishlist = 1 AND is_owned = 0 THEN price END), 0) AS wishlist_cost,
        COALESCE(SUM(CASE WHEN is_wishlist = 1 AND is_owned = 0 AND price IS NULL THEN 1 ELSE 0 END), 0)
          AS wishlist_without_price
-     FROM cars WHERE game_id = ?`,
-    [gameId],
+     FROM cars WHERE (? IS NULL OR game_id = ?)`,
+    [gameId, gameId],
   );
 
   return {
