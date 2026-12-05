@@ -11,6 +11,10 @@ export const GAMES: { id: GameId; label: string }[] = [
   { id: 'fh6', label: 'Forza Horizon 6' },
 ];
 
+export function gameLabel(id: GameId): string {
+  return GAMES.find((game) => game.id === id)?.label ?? id.toUpperCase();
+}
+
 export interface ForzaCar {
   id: string;
   gameId: GameId;

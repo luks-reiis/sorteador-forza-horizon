@@ -1,6 +1,7 @@
 import * as Haptics from 'expo-haptics';
+import { Image } from 'expo-image';
 import { Dices } from 'lucide-react-native';
-import { type ReactNode, useState } from 'react';
+import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 
 import { CarCard } from '@/components/CarCard';
@@ -12,6 +13,7 @@ import {
   type CarFilter,
   type CarFlag,
   type Pool,
+  listCars,
   listMakes,
   pickRandomCar,
   recordRoll,
@@ -22,10 +24,17 @@ import { useDatabase } from '@/database/DatabaseProvider';
 import { type CarClass, type ForzaCar } from '@/database/types';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useThemeColors } from '@/hooks/useThemeColors';
+import { carImageSource } from '@/services/carImages';
 
 const CLASSES: CarClass[] = ['X', 'S2', 'S1', 'A', 'B', 'C', 'D'];
+const FRAME_COUNT = 16;
+const FIRST_FRAME_MS = 70;
+const SLOWDOWN = 1.12;
+const LANDING_MS = 600;
 
-export default function RoletaScreen() {
+const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+export default function SorteioScreen() {
   const db = useDatabase();
   const { gameId } = useSelectedGame();
   const colors = useThemeColors();
@@ -35,7 +44,14 @@ export default function RoletaScreen() {
   const [wishlistOnly, setWishlistOnly] = useState(false);
   const [result, setResult] = useState<ForzaCar | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [rolling, setRolling] = useState(false);
+  const [preview, setPreview] = useState<ForzaCar | null>(null);
+  const rollIdRef = useRef(0);
   const { data: makes } = useDatabaseData<string[]>([], (database) => listMakes(database, gameId), [gameId]);
+
+  useEffect(() => () => {
+    rollIdRef.current += 1;
+  }, [gameId]);
 
   const [lastGameId, setLastGameId] = useState(gameId);
   if (lastGameId !== gameId) {
@@ -43,6 +59,8 @@ export default function RoletaScreen() {
     setMake(null);
     setResult(null);
     setMessage(null);
+    setRolling(false);
+    setPreview(null);
   }
 
   const filter: CarFilter = {
@@ -60,15 +78,37 @@ export default function RoletaScreen() {
   };
 
   const sortear = async () => {
-    const car = await pickRandomCar(db, filter);
-    if (!car) {
+    const rollId = rollIdRef.current + 1;
+    rollIdRef.current = rollId;
+
+    const candidates = await listCars(db, filter);
+    const winner = await pickRandomCar(db, filter);
+    if (!winner || candidates.length === 0) {
       setResult(null);
       setMessage('Nenhum carro com esses filtros.');
       return;
     }
-    await recordRoll(db, car.id);
+
     setMessage(null);
-    setResult({ ...car, timesRolled: car.timesRolled + 1 });
+    setResult(null);
+    setRolling(true);
+
+    let delay = FIRST_FRAME_MS;
+    for (let frame = 0; frame < FRAME_COUNT; frame++) {
+      if (rollIdRef.current !== rollId) return;
+      setPreview(candidates[Math.floor(Math.random() * candidates.length)]);
+      await sleep(delay);
+      delay *= SLOWDOWN;
+    }
+    if (rollIdRef.current !== rollId) return;
+    setPreview(winner);
+    await sleep(LANDING_MS);
+    if (rollIdRef.current !== rollId) return;
+
+    await recordRoll(db, winner.id);
+    setPreview(null);
+    setRolling(false);
+    setResult({ ...winner, timesRolled: winner.timesRolled + 1 });
     if (Platform.OS !== 'web') void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
   };
 
@@ -115,13 +155,15 @@ export default function RoletaScreen() {
 
       <Pressable
         onPress={() => void sortear()}
+        disabled={rolling}
         accessibilityRole="button"
-        style={[styles.rollButton, { backgroundColor: colors.tint }]}>
+        style={[styles.rollButton, { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 }]}>
         <Dices size={22} color={colors.onTint} />
         <Text style={{ color: colors.onTint, fontSize: 18, fontWeight: '700', marginLeft: 8 }}>Sortear</Text>
       </Pressable>
 
       {message ? <Text style={[styles.message, { color: colors.muted }]}>{message}</Text> : null}
+      {rolling && preview ? <RollPreview car={preview} /> : null}
       {result ? (
         <CarCard
           car={result}
@@ -130,6 +172,19 @@ export default function RoletaScreen() {
         />
       ) : null}
     </ScrollView>
+  );
+}
+
+function RollPreview({ car }: { car: ForzaCar }) {
+  const colors = useThemeColors();
+
+  return (
+    <View style={[styles.preview, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+      <Image source={carImageSource(car)} style={styles.previewImage} contentFit="contain" cachePolicy="memory-disk" />
+      <Text style={[styles.previewName, { color: colors.text }]} numberOfLines={2}>
+        {car.fullName}
+      </Text>
+    </View>
   );
 }
 
@@ -180,5 +235,23 @@ const styles = StyleSheet.create({
   message: {
     textAlign: 'center',
     marginTop: 16,
+  },
+  preview: {
+    marginHorizontal: 16,
+    marginTop: 16,
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    alignItems: 'center',
+  },
+  previewImage: {
+    width: '100%',
+    aspectRatio: 16 / 10,
+  },
+  previewName: {
+    marginTop: 8,
+    fontSize: 16,
+    fontWeight: '700',
+    textAlign: 'center',
   },
 });

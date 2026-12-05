@@ -20,7 +20,7 @@ export default function TabLayout() {
         <Tabs.Screen
           name="index"
           options={{
-            title: 'Roleta',
+            title: 'Sorteio',
             tabBarIcon: ({ color, size }) => <Dices color={color} size={size} />,
           }}
         />

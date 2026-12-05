@@ -9,7 +9,7 @@ export default function NotFoundScreen() {
         <Text style={styles.title}>Esta tela não existe.</Text>
 
         <Link href="/" style={styles.link}>
-          <Text style={styles.linkText}>Ir para a roleta</Text>
+          <Text style={styles.linkText}>Ir para o sorteio</Text>
         </Link>
       </View>
     </>

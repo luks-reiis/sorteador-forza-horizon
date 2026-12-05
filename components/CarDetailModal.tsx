@@ -4,7 +4,7 @@ import { Check, Minus, Plus, Star, X } from 'lucide-react-native';
 
 import { ActionButton } from '@/components/CarCard';
 import type { CarFlag } from '@/database/carRepository';
-import type { ForzaCar } from '@/database/types';
+import { type ForzaCar, gameLabel } from '@/database/types';
 import { useCarImageActions } from '@/hooks/useCarImageActions';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { formatPrice } from '@/lib/format';
@@ -62,7 +62,7 @@ function CarDetail({ car, onToggle, onImageChange }: CarDetailProps) {
       )}
       <Text style={[styles.name, { color: colors.text }]}>{car.fullName}</Text>
       <Text style={[styles.meta, { color: colors.muted }]}>
-        {car.year} · PI {car.pi} · Classe {car.carClass}
+        {gameLabel(car.gameId)} · {car.year} · PI {car.pi} · Classe {car.carClass}
       </Text>
       <Text style={[styles.meta, { color: colors.muted }]}>
         {car.price !== null ? `${formatPrice(car.price)} créditos` : 'Preço indisponível'}
