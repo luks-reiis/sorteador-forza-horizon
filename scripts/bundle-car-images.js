@@ -17,25 +17,36 @@ function loadCars() {
   });
 }
 
-function extensionOf(url) {
-  return /\.(png|jpe?g|webp)(?=\/|\?|$)/i.exec(url)?.[1].toLowerCase().replace('jpeg', 'jpg') ?? 'jpg';
+// A extensão vem do conteúdo, não da URL: o Android (AAPT2) rejeita arquivos cuja extensão não bate com o formato real.
+const EXTENSIONS = ['png', 'jpg', 'webp'];
+
+function extensionFrom(buffer) {
+  if (buffer.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'png';
+  if (buffer.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff]))) return 'jpg';
+  if (buffer.subarray(0, 4).toString('ascii') === 'RIFF' && buffer.subarray(8, 12).toString('ascii') === 'WEBP') {
+    return 'webp';
+  }
+  return null;
 }
 
-function fileNameFor(car) {
-  return `${car.id}.${extensionOf(car.imageUrl)}`;
+function findExisting(car) {
+  return EXTENSIONS.map((ext) => `${car.id}.${ext}`).find((name) => fs.existsSync(path.join(OUT_DIR, name)));
 }
 
-async function download(url, target) {
-  const response = await fetch(url);
+async function download(car) {
+  const response = await fetch(car.imageUrl);
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  fs.writeFileSync(target, Buffer.from(await response.arrayBuffer()));
+  const buffer = Buffer.from(await response.arrayBuffer());
+  const ext = extensionFrom(buffer);
+  if (!ext) throw new Error('formato de imagem não suportado');
+  fs.writeFileSync(path.join(OUT_DIR, `${car.id}.${ext}`), buffer);
 }
 
 async function main() {
   const cars = loadCars().filter((car) => car.imageUrl);
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
-  const pending = cars.filter((car) => !fs.existsSync(path.join(OUT_DIR, fileNameFor(car))));
+  const pending = cars.filter((car) => !findExisting(car));
   console.log(`[bundle] ${cars.length} carros com imagem, ${pending.length} para baixar`);
 
   let next = 0;
@@ -46,7 +57,7 @@ async function main() {
       const car = pending[next];
       next += 1;
       try {
-        await download(car.imageUrl, path.join(OUT_DIR, fileNameFor(car)));
+        await download(car);
       } catch (error) {
         failed.push(`${car.id}: ${error.message}`);
       }
@@ -58,9 +69,9 @@ async function main() {
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-  const bundled = cars.filter((car) => fs.existsSync(path.join(OUT_DIR, fileNameFor(car))));
+  const bundled = cars.filter((car) => findExisting(car));
   const lines = bundled
-    .map((car) => `  ${JSON.stringify(car.id)}: require('./${fileNameFor(car)}'),`)
+    .map((car) => `  ${JSON.stringify(car.id)}: require('./${findExisting(car)}'),`)
     .join('\n');
   fs.writeFileSync(
     path.join(OUT_DIR, 'index.ts'),
