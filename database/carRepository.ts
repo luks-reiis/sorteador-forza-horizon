@@ -133,6 +133,13 @@ export async function listMakes(db: SQLiteDatabase, gameId: GameId): Promise<str
   return rows.map((row) => row.make);
 }
 
+/** Reflete uma alteração de flag no objeto em memória, sem nova consulta ao banco. */
+export function withFlag(car: ForzaCar, flag: CarFlag, value: boolean): ForzaCar {
+  if (flag === 'owned') return { ...car, isOwned: value };
+  if (flag === 'wishlist') return { ...car, isWishlist: value };
+  return { ...car, isFavorite: value };
+}
+
 export async function setCarFlag(
   db: SQLiteDatabase,
   carId: string,

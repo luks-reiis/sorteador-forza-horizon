@@ -1,70 +1,51 @@
-import { SymbolView } from 'expo-symbols';
-import { Link, Tabs } from 'expo-router';
-import { Platform, Pressable } from 'react-native';
+import { Tabs } from 'expo-router';
+import { ChartColumn, Dices, ShoppingCart, Warehouse } from 'lucide-react-native';
 
-import Colors from '@/constants/Colors';
-import { useColorScheme } from '@/components/useColorScheme';
-import { useClientOnlyValue } from '@/components/useClientOnlyValue';
+import { GameProvider } from '@/context/GameContext';
+import { useThemeColors } from '@/hooks/useThemeColors';
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
+  const colors = useThemeColors();
 
   return (
-    <Tabs
-      screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme].tint,
-        // Disable the static render of the header on web
-        // to prevent a hydration error in React Navigation v6.
-        headerShown: useClientOnlyValue(false, true),
-      }}>
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: 'Tab One',
-          tabBarIcon: ({ color }) => (
-            <SymbolView
-              name={{
-                ios: 'chevron.left.forwardslash.chevron.right',
-                android: 'code',
-                web: 'code',
-              }}
-              tintColor={color}
-              size={28}
-            />
-          ),
-          headerRight: () => (
-            <Link href="/modal" asChild>
-              <Pressable style={{ marginRight: 15 }}>
-                {({ pressed }) => (
-                  <SymbolView
-                    name={{ ios: 'info.circle', android: 'info', web: 'info' }}
-                    size={25}
-                    tintColor={Colors[colorScheme].text}
-                    style={{ opacity: pressed ? 0.5 : 1 }}
-                  />
-                )}
-              </Pressable>
-            </Link>
-          ),
-        }}
-      />
-      <Tabs.Screen
-        name="two"
-        options={{
-          title: 'Tab Two',
-          tabBarIcon: ({ color }) => (
-            <SymbolView
-              name={{
-                ios: 'chevron.left.forwardslash.chevron.right',
-                android: 'code',
-                web: 'code',
-              }}
-              tintColor={color}
-              size={28}
-            />
-          ),
-        }}
-      />
-    </Tabs>
+    <GameProvider>
+      <Tabs
+        screenOptions={{
+          tabBarActiveTintColor: colors.tint,
+          tabBarInactiveTintColor: colors.tabIconDefault,
+          tabBarStyle: { backgroundColor: colors.surface },
+          headerStyle: { backgroundColor: colors.surface },
+          headerTitleStyle: { color: colors.text },
+        }}>
+        <Tabs.Screen
+          name="index"
+          options={{
+            title: 'Roleta',
+            tabBarIcon: ({ color, size }) => <Dices color={color} size={size} />,
+          }}
+        />
+        <Tabs.Screen
+          name="garagem"
+          options={{
+            title: 'Garagem',
+            tabBarIcon: ({ color, size }) => <Warehouse color={color} size={size} />,
+          }}
+        />
+        <Tabs.Screen
+          name="compras"
+          options={{
+            title: 'Compras',
+            tabBarIcon: ({ color, size }) => <ShoppingCart color={color} size={size} />,
+          }}
+        />
+        <Tabs.Screen
+          name="progresso"
+          options={{
+            title: 'Progresso',
+            tabBarIcon: ({ color, size }) => <ChartColumn color={color} size={size} />,
+          }}
+        />
+      </Tabs>
+    </GameProvider>
   );
 }
