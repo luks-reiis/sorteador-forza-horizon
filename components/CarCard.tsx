@@ -18,7 +18,7 @@ export function CarCard({ car, onToggle }: CarCardProps) {
   return (
     <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
       <View style={styles.header}>
-        <CarImage uri={car.imageUrl} />
+        <CarImage uri={car.imageLocal ?? car.imageUrl} />
         <View style={styles.info}>
           <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
             {car.fullName}

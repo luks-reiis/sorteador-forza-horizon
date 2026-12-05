@@ -2,7 +2,7 @@ import { openDatabaseAsync, type SQLiteDatabase } from 'expo-sqlite';
 import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { createSchema, SCHEMA_VERSION } from './schema';
+import { createSchema, SCHEMA_VERSION, upgradeSchema } from './schema';
 import { seedSnapshots } from './seed';
 
 const DATABASE_NAME = 'forza-companion.db';
@@ -17,9 +17,11 @@ async function initializeDatabase(): Promise<SQLiteDatabase> {
   await db.execAsync('PRAGMA journal_mode = WAL');
 
   const version = await db.getFirstAsync<{ user_version: number }>('PRAGMA user_version');
-  if ((version?.user_version ?? 0) < SCHEMA_VERSION) {
+  const installed = version?.user_version ?? 0;
+  if (installed < SCHEMA_VERSION) {
     await db.withTransactionAsync(async () => {
-      await createSchema(db);
+      if (installed === 0) await createSchema(db);
+      else await upgradeSchema(db);
       await seedSnapshots(db, (done, total) => progressListener?.(done / total));
       await db.execAsync(`PRAGMA user_version = ${SCHEMA_VERSION}`);
     });

@@ -1,6 +1,34 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { parseCarLine, classFromPi, matchCarImages } = require('./fetch-games-data.js');
+const { carSlug, applyCreditsAndReuse } = require('./fetch-labsgg-car-images.js');
+
+test('car slug ignores the "(year)" suffix used in some model names', () => {
+  assert.equal(carSlug({ year: 2013, make: 'Audi', model: 'RS 4 Avant (2013)' }), carSlug({ year: 2013, make: 'Audi', model: 'RS 4 Avant' }));
+});
+
+test('image is reused across games for the same year, make and model', () => {
+  const car = (overrides) => ({ id: 'x', year: 2010, make: 'Abarth', model: '500', imageUrl: null, imageCredit: null, imagePage: null, ...overrides });
+  const games = [
+    { file: 'fh1.json', data: { cars: [car({ id: 'fh1-a', imageUrl: 'https://img/a.png', imageCredit: 'ForzaLabs (x)', imagePage: 'https://page/a' })] } },
+    { file: 'fh2.json', data: { cars: [car({ id: 'fh2-a' }), car({ id: 'fh2-b', year: 2011 })] } },
+  ];
+  const changed = applyCreditsAndReuse(games);
+  assert.deepEqual([...changed].sort(), ['fh2.json']);
+  assert.equal(games[1].data.cars[0].imageUrl, 'https://img/a.png');
+  assert.equal(games[1].data.cars[0].imagePage, 'https://page/a');
+  assert.equal(games[1].data.cars[1].imageUrl, 'https://img/a.png');
+});
+
+test('same-model image from another year is used, preferring the closest year', () => {
+  const car = (overrides) => ({ id: 'x', year: 2010, make: 'Audi', model: 'R8', imageUrl: null, imageCredit: null, imagePage: null, ...overrides });
+  const games = [
+    { file: 'fh1.json', data: { cars: [car({ id: 'a', year: 2007, imageUrl: 'https://img/2007' }), car({ id: 'b', year: 2012, imageUrl: 'https://img/2012' })] } },
+    { file: 'fh2.json', data: { cars: [car({ id: 'c', year: 2010 })] } },
+  ];
+  applyCreditsAndReuse(games);
+  assert.equal(games[1].data.cars[0].imageUrl, 'https://img/2012');
+});
 
 test('FH4 named args do not shift positional fields', () => {
   const car = parseCarLine(

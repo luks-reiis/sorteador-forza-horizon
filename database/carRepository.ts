@@ -25,7 +25,7 @@ const FLAG_COLUMNS: Record<CarFlag, string> = {
 
 const CAR_COLUMNS = `
   id, game_id, year, make, model, full_name, pi, car_class, rarity, price,
-  acquisition, image_url, is_owned, is_wishlist, is_favorite, times_rolled
+  acquisition, image_url, image_credit, image_page, image_local, is_owned, is_wishlist, is_favorite, times_rolled
 `;
 
 interface CarRow {
@@ -41,6 +41,9 @@ interface CarRow {
   price: number | null;
   acquisition: string | null;
   image_url: string | null;
+  image_credit: string | null;
+  image_page: string | null;
+  image_local: string | null;
   is_owned: number;
   is_wishlist: number;
   is_favorite: number;
@@ -69,6 +72,9 @@ function toCar(row: CarRow): ForzaCar {
     price: row.price,
     acquisition: row.acquisition,
     imageUrl: row.image_url,
+    imageCredit: row.image_credit,
+    imagePage: row.image_page,
+    imageLocal: row.image_local,
     isOwned: row.is_owned === 1,
     isWishlist: row.is_wishlist === 1,
     isFavorite: row.is_favorite === 1,

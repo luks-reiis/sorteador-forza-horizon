@@ -320,7 +320,15 @@ async function main() {
   }
 }
 
-module.exports = { parseCarsFromWikitext, parseCarLine, splitTemplate, classFromPi, splitMakeModel, matchCarImages };
+module.exports = {
+  parseCarsFromWikitext,
+  parseCarLine,
+  splitTemplate,
+  classFromPi,
+  splitMakeModel,
+  matchCarImages,
+  normalizeName,
+};
 
 if (require.main === module) {
   main().catch((error) => {

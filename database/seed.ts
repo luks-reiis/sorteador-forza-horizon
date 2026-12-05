@@ -12,9 +12,14 @@ const SNAPSHOTS = [fh1, fh2, fh3, fh4, fh5, fh6] as GameSnapshot[];
 
 const INSERT_CAR_SQL = `
   INSERT INTO cars
-    (id, game_id, year, make, model, full_name, pi, car_class, rarity, price, acquisition, image_url)
-  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-  ON CONFLICT(id) DO UPDATE SET image_url = excluded.image_url
+    (id, game_id, year, make, model, full_name, pi, car_class, rarity, price, acquisition,
+     image_url, image_credit, image_page)
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  ON CONFLICT(id) DO UPDATE SET
+    image_url = excluded.image_url,
+    image_credit = excluded.image_credit,
+    image_local = CASE WHEN cars.image_url IS excluded.image_url THEN cars.image_local ELSE NULL END,
+    image_page = excluded.image_page
 `;
 
 const PROGRESS_STEP = 50;
@@ -46,6 +51,8 @@ export async function seedSnapshots(
           car.price,
           car.acquisition,
           car.imageUrl,
+          car.imageCredit,
+          car.imagePage,
         ]);
         done += 1;
         if (done % PROGRESS_STEP === 0) onProgress?.(done, total);

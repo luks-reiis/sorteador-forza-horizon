@@ -15,7 +15,9 @@
       "rarity": null,
       "price": 15000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1968_Abarth_595_esseesse.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1968-abarth-595-esseesse"
     },
     {
       "id": "fh2-2010-abarth-500-esseesse",
@@ -29,7 +31,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9f/FH2_Abarth_500_esseesse.png/revision/latest/scale-to-width-down/400?cb=20261022021400"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9f/FH2_Abarth_500_esseesse.png/revision/latest/scale-to-width-down/400?cb=20261022021400",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1980-abarth-fiat-131",
@@ -43,7 +47,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7b/FH2_Abarth_Fiat_131.png/revision/latest/scale-to-width-down/400?cb=20261024100800"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7b/FH2_Abarth_Fiat_131.png/revision/latest/scale-to-width-down/400?cb=20261024100800",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-abarth-punto-supersport",
@@ -57,7 +63,9 @@
       "rarity": null,
       "price": 41000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b9/FH2_Abarth_Punto_SuperSport.png/revision/latest/scale-to-width-down/400?cb=20260804181715"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b9/FH2_Abarth_Punto_SuperSport.png/revision/latest/scale-to-width-down/400?cb=20260804181715",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2001-acura-integra-type-r",
@@ -71,7 +79,9 @@
       "rarity": null,
       "price": 19000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4b/FH2_Acura_Integra_Type-R.png/revision/latest/scale-to-width-down/400?cb=20261024100816"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4b/FH2_Acura_Integra_Type-R.png/revision/latest/scale-to-width-down/400?cb=20261024100816",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2002-acura-rsx-type-s",
@@ -85,7 +95,9 @@
       "rarity": null,
       "price": 10000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a3/FH2_Acura_RSX_Type_S.png/revision/latest/scale-to-width-down/400?cb=20260904044447"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a3/FH2_Acura_RSX_Type_S.png/revision/latest/scale-to-width-down/400?cb=20260904044447",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1968-alfa-romeo-33-stradale",
@@ -99,7 +111,9 @@
       "rarity": null,
       "price": 1580000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1968_Alfa_Romeo_33_Stradale.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1968-alfa-romeo-33-stradale"
     },
     {
       "id": "fh2-2014-alfa-romeo-4c",
@@ -113,7 +127,9 @@
       "rarity": null,
       "price": 75000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2014_Alfa_Romeo_4C.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2014-alfa-romeo-4c"
     },
     {
       "id": "fh2-2007-alfa-romeo-8c-competizione",
@@ -127,7 +143,9 @@
       "rarity": null,
       "price": 224000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2007_Alfa_Romeo_8C_Competizione.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2007-alfa-romeo-8c-competizione"
     },
     {
       "id": "fh2-2011-alfa-romeo-giulietta-quadrifoglio-verde",
@@ -141,7 +159,9 @@
       "rarity": null,
       "price": 36000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8b/FH2_Alfa_Romeo_Giulietta_Quadrifoglio_Verde.png/revision/latest/scale-to-width-down/400?cb=20260804180733"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8b/FH2_Alfa_Romeo_Giulietta_Quadrifoglio_Verde.png/revision/latest/scale-to-width-down/400?cb=20260804180733",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1965-alfa-romeo-giulia-tz2",
@@ -155,7 +175,9 @@
       "rarity": null,
       "price": 650000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1965_Alfa_Romeo_Giulia_TZ2.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1965-alfa-romeo-giulia-tz2"
     },
     {
       "id": "fh2-1986-alfa-romeo-spider-quadrifoglio-verde",
@@ -169,7 +191,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/ba/FH2_Alfa_Romeo_Spider_Quadrifoglio_Verde.png/revision/latest/scale-to-width-down/400?cb=20260802223652"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/ba/FH2_Alfa_Romeo_Spider_Quadrifoglio_Verde.png/revision/latest/scale-to-width-down/400?cb=20260802223652",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1971-amc-javelin-amx",
@@ -183,7 +207,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/AMC/1971%20AMC%20JAVELIN%20AMX/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1971-amc-javelin-amx"
     },
     {
       "id": "fh2-1970-amc-rebel-the-machine",
@@ -197,7 +223,9 @@
       "rarity": null,
       "price": 42000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/AMC/1970%20AMC%20REBEL%20%22THE%20MACHINE%22/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1970-amc-rebel-the-machine"
     },
     {
       "id": "fh2-2013-ariel-atom-500-v8",
@@ -211,7 +239,9 @@
       "rarity": null,
       "price": 160000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2013_Ariel_Atom_500_V8.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2013-ariel-atom-500-v8"
     },
     {
       "id": "fh2-2013-aston-martin-v12-vantage-s",
@@ -225,7 +255,9 @@
       "rarity": null,
       "price": 185000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/75/FH2_Aston_Martin_V12_Vantage_S.png/revision/latest/scale-to-width-down/400?cb=20261024100942"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/75/FH2_Aston_Martin_V12_Vantage_S.png/revision/latest/scale-to-width-down/400?cb=20261024100942",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-aston-martin-v12-zagato-villa-d-este",
@@ -239,7 +271,9 @@
       "rarity": null,
       "price": 360000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8d/FH2_Aston_Martin_V12_Zagato_Villa_d%27Este.png/revision/latest/scale-to-width-down/400?cb=20260923211530"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8d/FH2_Aston_Martin_V12_Zagato_Villa_d%27Este.png/revision/latest/scale-to-width-down/400?cb=20260923211530",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1964-aston-martin-db5",
@@ -253,7 +287,9 @@
       "rarity": null,
       "price": 310000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/ASTON%20MARTIN/1964%20ASTON%20MARTIN%20DB5/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1964-aston-martin-db5"
     },
     {
       "id": "fh2-1958-aston-martin-dbr1",
@@ -267,7 +303,9 @@
       "rarity": null,
       "price": 5000000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/ASTON%20MARTIN/1958%20ASTON%20MARTIN%20DBR1/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1958-aston-martin-dbr1"
     },
     {
       "id": "fh2-2010-aston-martin-one-77",
@@ -281,7 +319,9 @@
       "rarity": null,
       "price": 960000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/ASTON%20MARTIN/2010%20ASTON%20MARTIN%20ONE-77/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2010-aston-martin-one-77"
     },
     {
       "id": "fh2-2008-aston-martin-team-forza-dbs",
@@ -295,7 +335,9 @@
       "rarity": null,
       "price": 270000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/ff/FH2_Aston_Martin_Team_Forza_DBS.png/revision/latest/scale-to-width-down/400?cb=20260923215632"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/ff/FH2_Aston_Martin_Team_Forza_DBS.png/revision/latest/scale-to-width-down/400?cb=20260923215632",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-aston-martin-vanquish",
@@ -309,7 +351,9 @@
       "rarity": null,
       "price": 250000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3d/FH2_Aston_Martin_Vanquish.png/revision/latest/scale-to-width-down/400?cb=20261024100957"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3d/FH2_Aston_Martin_Vanquish.png/revision/latest/scale-to-width-down/400?cb=20261024100957",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-audi-r8-coupe-v10-plus-5-2-fsi-quattro",
@@ -323,7 +367,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/50/FH4_Audi_R8_Coupe_V10_Plus_5-2_FSI_Quattro_front.jpg/revision/latest/scale-to-width-down/400?cb=20181004223710",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-audi-rs-2-avant",
@@ -337,7 +383,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/55/FH2_Audi_RS_2_Avant.png/revision/latest/scale-to-width-down/400?cb=20261022222458"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/55/FH2_Audi_RS_2_Avant.png/revision/latest/scale-to-width-down/400?cb=20261022222458",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-audi-rs-3-sportback",
@@ -351,7 +399,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH2_Audi_RS_3_Sportback.png/revision/latest/scale-to-width-down/400?cb=20261024115938"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH2_Audi_RS_3_Sportback.png/revision/latest/scale-to-width-down/400?cb=20261024115938",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2006-audi-rs-4",
@@ -365,7 +415,9 @@
       "rarity": null,
       "price": 42000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2006_Audi_RS_4.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2006-audi-rs-4"
     },
     {
       "id": "fh2-2001-audi-rs-4-avant-2001",
@@ -379,7 +431,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2001_Audi_RS_4_Avant.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2001-audi-rs-4-avant"
     },
     {
       "id": "fh2-2013-audi-rs-4-avant-2013",
@@ -393,7 +447,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH2_Audi_RS_4_Avant_2013.png/revision/latest/scale-to-width-down/400?cb=20261024120009"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH2_Audi_RS_4_Avant_2013.png/revision/latest/scale-to-width-down/400?cb=20261024120009",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-audi-rs-5-coupe-2011",
@@ -407,7 +463,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e0/FH2_Audi_RS_5_Coupe_2011.png/revision/latest/scale-to-width-down/400?cb=20261022165420"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e0/FH2_Audi_RS_5_Coupe_2011.png/revision/latest/scale-to-width-down/400?cb=20261022165420",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-audi-rs-6-avant-2015",
@@ -421,7 +479,9 @@
       "rarity": null,
       "price": 130000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2015_Audi_RS_6_Avant.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2015-audi-rs-6-avant"
     },
     {
       "id": "fh2-2015-audi-s1",
@@ -435,7 +495,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_Audi_S1.jpg/revision/latest/scale-to-width-down/400?cb=20170516193613"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_Audi_S1.jpg/revision/latest/scale-to-width-down/400?cb=20170516193613",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-audi-s4-2013",
@@ -449,7 +511,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5c/FH2_Audi_S4_2013.png/revision/latest/scale-to-width-down/400?cb=20260521143540"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5c/FH2_Audi_S4_2013.png/revision/latest/scale-to-width-down/400?cb=20260521143540",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1983-audi-sport-quattro",
@@ -463,7 +527,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1983_Audi_Sport_quattro.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1983-audi-sport-quattro"
     },
     {
       "id": "fh2-2013-audi-team-forza-r8-coupe-v10-plus-5-2-fsi-quattro",
@@ -477,7 +543,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-audi-team-forza-rs-7-sportback",
@@ -491,7 +559,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/56/FH2_Audi_Team_Forza_RS_7_Sportback.png/revision/latest/scale-to-width-down/400?cb=20260923215906"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/56/FH2_Audi_Team_Forza_RS_7_Sportback.png/revision/latest/scale-to-width-down/400?cb=20260923215906",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-audi-tt-rs-coupe-2010",
@@ -505,7 +575,9 @@
       "rarity": null,
       "price": 48000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2010_Audi_TT_RS_Coup%C3%A9.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2010-audi-tt-rs-coupe"
     },
     {
       "id": "fh2-2015-audi-tts-coupe",
@@ -519,7 +591,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/43/FH2_Audi_TTS_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261024120221"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/43/FH2_Audi_TTS_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261024120221",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-bentley-continental-gt-speed",
@@ -533,7 +607,9 @@
       "rarity": null,
       "price": 200000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/21/FH2_Bentley_Continental_GT_Speed.png/revision/latest/scale-to-width-down/400?cb=20261130170331"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/21/FH2_Bentley_Continental_GT_Speed.png/revision/latest/scale-to-width-down/400?cb=20261130170331",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-bmw-1-series-m-coupe",
@@ -547,7 +623,9 @@
       "rarity": null,
       "price": 43000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/05/FH2_BMW_1_Series_M_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261130170330"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/05/FH2_BMW_1_Series_M_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261130170330",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1973-bmw-2002-turbo",
@@ -561,7 +639,9 @@
       "rarity": null,
       "price": 28000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b2/FH2_BMW_2002_Turbo.jpg/revision/latest/scale-to-width-down/400?cb=20180109020849"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b2/FH2_BMW_2002_Turbo.jpg/revision/latest/scale-to-width-down/400?cb=20180109020849",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-bmw-850csi",
@@ -575,7 +655,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3b/FH2_BMW_850CSi.png/revision/latest/scale-to-width-down/400?cb=20260903042208"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3b/FH2_BMW_850CSi.png/revision/latest/scale-to-width-down/400?cb=20260903042208",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1981-bmw-m1",
@@ -589,7 +671,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/52/FH2_BMW_M1.jpg/revision/latest/scale-to-width-down/400?cb=20170723153440"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/52/FH2_BMW_M1.jpg/revision/latest/scale-to-width-down/400?cb=20170723153440",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-bmw-m235i",
@@ -603,7 +687,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/da/FH2_BMW_M235i.jpg/revision/latest/scale-to-width-down/400?cb=20180106125615"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/da/FH2_BMW_M235i.jpg/revision/latest/scale-to-width-down/400?cb=20180106125615",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1991-bmw-m3-1991",
@@ -617,7 +703,9 @@
       "rarity": null,
       "price": 16000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a0/FH2_BMW_M3_1991.png/revision/latest/scale-to-width-down/400?cb=20261022234754"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a0/FH2_BMW_M3_1991.png/revision/latest/scale-to-width-down/400?cb=20261022234754",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1997-bmw-m3-1997",
@@ -631,7 +719,9 @@
       "rarity": null,
       "price": 10000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ea/FH2_BMW_M3_1997.png/revision/latest/scale-to-width-down/400?cb=20261022034257"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ea/FH2_BMW_M3_1997.png/revision/latest/scale-to-width-down/400?cb=20261022034257",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2008-bmw-m3-2008",
@@ -645,7 +735,9 @@
       "rarity": null,
       "price": 57000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0e/FH2_BMW_M3_2008.png/revision/latest/scale-to-width-down/400?cb=20260904044448"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0e/FH2_BMW_M3_2008.png/revision/latest/scale-to-width-down/400?cb=20260904044448",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-bmw-m4-coupe",
@@ -659,7 +751,9 @@
       "rarity": null,
       "price": 85000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d5/FH2_BMW_M4_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261130170331"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d5/FH2_BMW_M4_Coupe.png/revision/latest/scale-to-width-down/400?cb=20261130170331",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1988-bmw-m5-1988",
@@ -673,7 +767,9 @@
       "rarity": null,
       "price": 19000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c1/FH2_BMW_M5_1988.png/revision/latest/scale-to-width-down/400?cb=20261022231609"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c1/FH2_BMW_M5_1988.png/revision/latest/scale-to-width-down/400?cb=20261022231609",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-bmw-m5-1995",
@@ -687,7 +783,9 @@
       "rarity": null,
       "price": 14000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1b/FH2_BMW_M5_1995.png/revision/latest/scale-to-width-down/400?cb=20261130170330"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1b/FH2_BMW_M5_1995.png/revision/latest/scale-to-width-down/400?cb=20261130170330",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-bmw-m5-2012",
@@ -701,7 +799,9 @@
       "rarity": null,
       "price": 90000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/04/FH2_BMW_M5_2012.png/revision/latest/scale-to-width-down/400?cb=20261022183810"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/04/FH2_BMW_M5_2012.png/revision/latest/scale-to-width-down/400?cb=20261022183810",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-bmw-m6-coupe-2013",
@@ -715,7 +815,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d0/FH2_BMW_M6_Coupe_2013.png/revision/latest/scale-to-width-down/400?cb=20261130170330"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d0/FH2_BMW_M6_Coupe_2013.png/revision/latest/scale-to-width-down/400?cb=20261130170330",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-bmw-team-forza-m5",
@@ -729,7 +831,9 @@
       "rarity": null,
       "price": 98000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH2_BMW_Team_Forza_M5.png/revision/latest/scale-to-width-down/400?cb=20260923220019"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH2_BMW_Team_Forza_M5.png/revision/latest/scale-to-width-down/400?cb=20260923220019",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-bmw-x5-m",
@@ -743,7 +847,9 @@
       "rarity": null,
       "price": 82000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_BMW_X5_M.jpg/revision/latest/scale-to-width-down/400?cb=20180209165919"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_BMW_X5_M.jpg/revision/latest/scale-to-width-down/400?cb=20180209165919",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-bmw-z4-sdrive35is",
@@ -757,7 +863,9 @@
       "rarity": null,
       "price": 57000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1f/FH2_BMW_Z4_sDrive35is.png/revision/latest/scale-to-width-down/400?cb=20261130170330"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1f/FH2_BMW_Z4_sDrive35is.png/revision/latest/scale-to-width-down/400?cb=20261130170330",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-bowler-exr-s",
@@ -771,7 +879,9 @@
       "rarity": null,
       "price": 196000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/45/FH2_Bowler_EXR_S.jpg/revision/latest/scale-to-width-down/400?cb=20180318120628"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/45/FH2_Bowler_EXR_S.jpg/revision/latest/scale-to-width-down/400?cb=20180318120628",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-bugatti-veyron-super-sport",
@@ -785,7 +895,9 @@
       "rarity": null,
       "price": 1080000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_Bugatti_Veyron_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20260925012658"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_Bugatti_Veyron_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20260925012658",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1992-bugatti-eb110-super-sport",
@@ -799,7 +911,9 @@
       "rarity": null,
       "price": 400000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Bugatti_EB110_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20261022215914"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Bugatti_EB110_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20261022215914",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1987-buick-regal-gnx",
@@ -813,7 +927,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7d/FH2_Buick_Regal_GNX.jpg/revision/latest/scale-to-width-down/400?cb=20170901124913"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7d/FH2_Buick_Regal_GNX.jpg/revision/latest/scale-to-width-down/400?cb=20170901124913",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-buick-gsx",
@@ -827,7 +943,9 @@
       "rarity": null,
       "price": 77000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Buick_GSX.jpg/revision/latest/scale-to-width-down/400?cb=20180106123603"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Buick_GSX.jpg/revision/latest/scale-to-width-down/400?cb=20180106123603",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-cadillac-escalade-esv",
@@ -841,7 +959,9 @@
       "rarity": null,
       "price": 90000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Cadillac_Escalade_ESV.png/revision/latest/scale-to-width-down/400?cb=20261201193720"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Cadillac_Escalade_ESV.png/revision/latest/scale-to-width-down/400?cb=20261201193720",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-caterham-superlight-r500",
@@ -855,7 +975,9 @@
       "rarity": null,
       "price": 82000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b3/FH2_Caterham_Superlight_R500.png/revision/latest/scale-to-width-down/400?cb=20261120002133"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b3/FH2_Caterham_Superlight_R500.png/revision/latest/scale-to-width-down/400?cb=20261120002133",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1957-chevrolet-bel-air",
@@ -869,7 +991,9 @@
       "rarity": null,
       "price": 87000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/31/FH2_Chevrolet_Bel_Air.jpg/revision/latest/scale-to-width-down/400?cb=20190115094205"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/31/FH2_Chevrolet_Bel_Air.jpg/revision/latest/scale-to-width-down/400?cb=20190115094205",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1990-chevrolet-camaro-iroc-z",
@@ -883,7 +1007,9 @@
       "rarity": null,
       "price": 9000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/15/FH2_Chevrolet_Camaro_IROC-Z.png/revision/latest/scale-to-width-down/400?cb=20261201193719"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/15/FH2_Chevrolet_Camaro_IROC-Z.png/revision/latest/scale-to-width-down/400?cb=20261201193719",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-chevrolet-camaro-super-sport-coupe",
@@ -897,7 +1023,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/CHEVROLET/1969%20CHEVROLET%20CAMARO%20SUPER%20SPORT%20COUPE/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1969-chevrolet-camaro-super-sport-coupe"
     },
     {
       "id": "fh2-2015-chevrolet-camaro-z-28-2015",
@@ -911,7 +1039,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/00/FH2_Chevrolet_Camaro_Z28_2015.png/revision/latest/scale-to-width-down/400?cb=20261022175849"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/00/FH2_Chevrolet_Camaro_Z28_2015.png/revision/latest/scale-to-width-down/400?cb=20261022175849",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-chevrolet-camaro-z28-1970",
@@ -925,7 +1055,9 @@
       "rarity": null,
       "price": 41000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cc/FH2_Chevrolet_Camaro_Z28_1970.png/revision/latest/scale-to-width-down/400?cb=20260925013139"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cc/FH2_Chevrolet_Camaro_Z28_1970.png/revision/latest/scale-to-width-down/400?cb=20260925013139",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1979-chevrolet-camaro-z28-1979",
@@ -939,7 +1071,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Chevrolet_Camaro_Z28_1979.png/revision/latest/scale-to-width-down/400?cb=20261201194305"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Chevrolet_Camaro_Z28_1979.png/revision/latest/scale-to-width-down/400?cb=20261201194305",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-chevrolet-camaro-zl1-2012",
@@ -953,7 +1087,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Chevrolet_Camaro_ZL1_2012.png/revision/latest/scale-to-width-down/400?cb=20260923210937"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Chevrolet_Camaro_ZL1_2012.png/revision/latest/scale-to-width-down/400?cb=20260923210937",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-chevrolet-chevelle-super-sport-454",
@@ -967,7 +1103,9 @@
       "rarity": null,
       "price": 48000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1970_Chevrolet_Chevelle_Super_Sport_454.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1970-chevrolet-chevelle-super-sport-454"
     },
     {
       "id": "fh2-1953-chevrolet-corvette-1953",
@@ -981,7 +1119,9 @@
       "rarity": null,
       "price": 210000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1953_Chevrolet_Corvette.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1953-chevrolet-corvette"
     },
     {
       "id": "fh2-1960-chevrolet-corvette-1960",
@@ -995,7 +1135,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/40/FH2_Chevrolet_Corvette_1960.png/revision/latest/scale-to-width-down/400?cb=20261201193719"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/40/FH2_Chevrolet_Corvette_1960.png/revision/latest/scale-to-width-down/400?cb=20261201193719",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1963-chevrolet-corvette-grand-sport-c2-fast-furious-edition",
@@ -1009,7 +1151,9 @@
       "rarity": null,
       "price": 350000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2014-chevrolet-corvette-stingray",
@@ -1023,7 +1167,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1967-chevrolet-corvette-stingray-427",
@@ -1037,7 +1183,9 @@
       "rarity": null,
       "price": 90000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e0/FH2_Chevrolet_Corvette_Stingray_427.png/revision/latest/scale-to-width-down/400?cb=20261201193719"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e0/FH2_Chevrolet_Corvette_Stingray_427.png/revision/latest/scale-to-width-down/400?cb=20261201193719",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-chevrolet-corvette-z06-2015",
@@ -1051,7 +1199,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2015_Chevrolet_Corvette_Z06.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2015-chevrolet-corvette-z06"
     },
     {
       "id": "fh2-2009-chevrolet-corvette-zr1-2009",
@@ -1065,7 +1215,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Chevrolet_Corvette_ZR1_2009.png/revision/latest/scale-to-width-down/400?cb=20261022200116"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Chevrolet_Corvette_ZR1_2009.png/revision/latest/scale-to-width-down/400?cb=20261022200116",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-chevrolet-corvette-zr-1-1970",
@@ -1079,7 +1231,9 @@
       "rarity": null,
       "price": 85000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/44/FH2_Chevrolet_Corvette_ZR-1_1970.png/revision/latest/scale-to-width-down/400?cb=20261011191151"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/44/FH2_Chevrolet_Corvette_ZR-1_1970.png/revision/latest/scale-to-width-down/400?cb=20261011191151",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-chevrolet-corvette-zr-1-1995",
@@ -1093,7 +1247,9 @@
       "rarity": null,
       "price": 37000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/77/FH2_Chevrolet_Corvette_ZR-1_1995.png/revision/latest/scale-to-width-down/400?cb=20261022233136"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/77/FH2_Chevrolet_Corvette_ZR-1_1995.png/revision/latest/scale-to-width-down/400?cb=20261022233136",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1964-chevrolet-impala-super-sport-409",
@@ -1107,7 +1263,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1964_Chevrolet_Impala_Super_Sport_409.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1964-chevrolet-impala-super-sport-409"
     },
     {
       "id": "fh2-1988-chevrolet-monte-carlo-super-sport",
@@ -1121,7 +1279,9 @@
       "rarity": null,
       "price": 10000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Chevrolet_Monte_Carlo_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20261201193720"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Chevrolet_Monte_Carlo_Super_Sport.png/revision/latest/scale-to-width-down/400?cb=20261201193720",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-chevrolet-super-sport",
@@ -1135,7 +1295,9 @@
       "rarity": null,
       "price": 50000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1970-dodge-challenger-r-t",
@@ -1149,7 +1311,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ac/FH2_Dodge_Challenger_RT.png/revision/latest/scale-to-width-down/400?cb=20261022043808"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ac/FH2_Dodge_Challenger_RT.png/revision/latest/scale-to-width-down/400?cb=20261022043808",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-dodge-challenger-r-t-fast-furious-edition",
@@ -1163,7 +1327,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2012-dodge-challenger-srt8-2012",
@@ -1177,7 +1343,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2012-dodge-forza-horizon-challenger-srt8-392",
@@ -1191,7 +1359,9 @@
       "rarity": null,
       "price": 44000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/aa/FH2_Dodge_Forza_Horizon_Challenger_SRT8_392.png/revision/latest/scale-to-width-down/400?cb=20260923212845"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/aa/FH2_Dodge_Forza_Horizon_Challenger_SRT8_392.png/revision/latest/scale-to-width-down/400?cb=20260923212845",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-dodge-charger-daytona-fast-furious-edition",
@@ -1205,7 +1375,9 @@
       "rarity": null,
       "price": 450000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1969-dodge-charger-daytona-hemi",
@@ -1219,7 +1391,9 @@
       "rarity": null,
       "price": 250000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6c/FH2_Dodge_Charger_Daytona_HEMI.png/revision/latest/scale-to-width-down/400?cb=20261201193719"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6c/FH2_Dodge_Charger_Daytona_HEMI.png/revision/latest/scale-to-width-down/400?cb=20261201193719",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1968-dodge-charger-r-t-fast-furious-edition-1968",
@@ -1233,7 +1407,9 @@
       "rarity": null,
       "price": 140000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1969-dodge-charger-r-t",
@@ -1247,7 +1423,9 @@
       "rarity": null,
       "price": 64000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c8/FH2_Dodge_Charger_RT.png/revision/latest/scale-to-width-down/400?cb=20261001233620"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c8/FH2_Dodge_Charger_RT.png/revision/latest/scale-to-width-down/400?cb=20261001233620",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-dodge-charger-r-t-fast-furious-edition-1970",
@@ -1261,7 +1439,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2015-dodge-charger-r-t-fast-furious-edition-2015",
@@ -1275,7 +1455,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2012-dodge-charger-srt8-2012",
@@ -1289,7 +1471,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e1/FH2_Dodge_Charger_SRT8_2012.png/revision/latest/scale-to-width-down/400?cb=20260923211043"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e1/FH2_Dodge_Charger_SRT8_2012.png/revision/latest/scale-to-width-down/400?cb=20260923211043",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1968-dodge-dart-hemi-super-stock",
@@ -1303,7 +1487,9 @@
       "rarity": null,
       "price": 250000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Dodge_Dart_HEMI_Super_Stock.png/revision/latest/scale-to-width-down/400?cb=20260812235308"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Dodge_Dart_HEMI_Super_Stock.png/revision/latest/scale-to-width-down/400?cb=20260812235308",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-donkervoort-d8-gto",
@@ -1317,7 +1503,9 @@
       "rarity": null,
       "price": 175000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d8/FH2_Donkervoort_D8_GTO.png/revision/latest/scale-to-width-down/400?cb=20261022040450"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d8/FH2_Donkervoort_D8_GTO.png/revision/latest/scale-to-width-down/400?cb=20261022040450",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1957-ferrari-250-california",
@@ -1331,7 +1519,9 @@
       "rarity": null,
       "price": 1440000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b6/FH2_Ferrari_250_California.png/revision/latest/scale-to-width-down/400?cb=20261014192118"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b6/FH2_Ferrari_250_California.png/revision/latest/scale-to-width-down/400?cb=20261014192118",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1962-ferrari-250-gt-berlinetta-lusso",
@@ -1345,7 +1535,9 @@
       "rarity": null,
       "price": 540000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d5/FH2_Ferrari_250_GT_Berlinetta_Lusso.png/revision/latest/scale-to-width-down/400?cb=20261202172334"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d5/FH2_Ferrari_250_GT_Berlinetta_Lusso.png/revision/latest/scale-to-width-down/400?cb=20261202172334",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1962-ferrari-250-gto-1962",
@@ -1359,7 +1551,9 @@
       "rarity": null,
       "price": 6500000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/22/FH2_Ferrari_250_GTO_1962.png/revision/latest/scale-to-width-down/400?cb=20261202172332"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/22/FH2_Ferrari_250_GTO_1962.png/revision/latest/scale-to-width-down/400?cb=20261202172332",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1964-ferrari-250-gto-1964",
@@ -1373,7 +1567,9 @@
       "rarity": null,
       "price": 6500000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1962_Ferrari_250_GTO.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1962-ferrari-250-gto"
     },
     {
       "id": "fh2-1957-ferrari-250-testa-rossa",
@@ -1387,7 +1583,9 @@
       "rarity": null,
       "price": 4500000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d2/FH2_Ferrari_250_Testa_Rossa.png/revision/latest/scale-to-width-down/400?cb=20261202172334"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d2/FH2_Ferrari_250_Testa_Rossa.png/revision/latest/scale-to-width-down/400?cb=20261202172334",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1967-ferrari-330-p4",
@@ -1401,7 +1599,9 @@
       "rarity": null,
       "price": 2300000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/38/FH2_Ferrari_330P4.jpeg/revision/latest/scale-to-width-down/400?cb=20180428150302"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/38/FH2_Ferrari_330P4.jpeg/revision/latest/scale-to-width-down/400?cb=20180428150302",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2007-ferrari-430-scuderia",
@@ -1415,7 +1615,9 @@
       "rarity": null,
       "price": 210000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Ferrari_430Scuderia.jpeg/revision/latest/scale-to-width-down/400?cb=20180325170836"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Ferrari_430Scuderia.jpeg/revision/latest/scale-to-width-down/400?cb=20180325170836",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-ferrari-458-italia",
@@ -1429,7 +1631,9 @@
       "rarity": null,
       "price": 238000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/28/FH2_Ferrari_458_Italia.png/revision/latest/scale-to-width-down/400?cb=20260904045756"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/28/FH2_Ferrari_458_Italia.png/revision/latest/scale-to-width-down/400?cb=20260904045756",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-ferrari-458-speciale",
@@ -1443,7 +1647,9 @@
       "rarity": null,
       "price": 300000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a0/FH3_Ferrari_458Speciale.png/revision/latest/scale-to-width-down/400?cb=20170219065731",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1953-ferrari-500-mondial",
@@ -1457,7 +1663,9 @@
       "rarity": null,
       "price": 1500000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2002-ferrari-575m-maranello",
@@ -1471,7 +1679,9 @@
       "rarity": null,
       "price": 130000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/FERRARI/2002%20FERRARI%20575M%20MARANELLO/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2002-ferrari-575m-maranello"
     },
     {
       "id": "fh2-2008-ferrari-california",
@@ -1485,7 +1695,9 @@
       "rarity": null,
       "price": 189000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/65/FH2_Ferrari_California.jpg/revision/latest/scale-to-width-down/400?cb=20170921155931"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/65/FH2_Ferrari_California.jpg/revision/latest/scale-to-width-down/400?cb=20170921155931",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2003-ferrari-challenge-stradale",
@@ -1499,7 +1711,9 @@
       "rarity": null,
       "price": 160000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b4/FH2_Ferrari_Challenge_Stradale.png/revision/latest/scale-to-width-down/400?cb=20261202172334"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b4/FH2_Ferrari_Challenge_Stradale.png/revision/latest/scale-to-width-down/400?cb=20261202172334",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-ferrari-dino-246-gt",
@@ -1513,7 +1727,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9b/FH2_Ferrari_Dino_246_GT.png/revision/latest/scale-to-width-down/400?cb=20261202172334"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9b/FH2_Ferrari_Dino_246_GT.png/revision/latest/scale-to-width-down/400?cb=20261202172334",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2002-ferrari-enzo-ferrari",
@@ -1527,7 +1743,9 @@
       "rarity": null,
       "price": 760000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2002_Ferrari_Enzo_Ferrari.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2002-ferrari-enzo-ferrari"
     },
     {
       "id": "fh2-2012-ferrari-f12berlinetta",
@@ -1541,7 +1759,9 @@
       "rarity": null,
       "price": 245000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0c/FH2_Ferrari_F12berlinetta.png/revision/latest/scale-to-width-down/400?cb=20260903042210"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0c/FH2_Ferrari_F12berlinetta.png/revision/latest/scale-to-width-down/400?cb=20260903042210",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1994-ferrari-f355-berlinetta",
@@ -1555,7 +1775,9 @@
       "rarity": null,
       "price": 58000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5d/FH2_Ferrari_F355_Berlinetta.png/revision/latest/scale-to-width-down/400?cb=20261022040912"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5d/FH2_Ferrari_F355_Berlinetta.png/revision/latest/scale-to-width-down/400?cb=20261022040912",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1987-ferrari-f40",
@@ -1569,7 +1791,9 @@
       "rarity": null,
       "price": 266000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ferrari_F40.jpeg/revision/latest/scale-to-width-down/400?cb=20180324171443"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ferrari_F40.jpeg/revision/latest/scale-to-width-down/400?cb=20180324171443",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-ferrari-f50",
@@ -1583,7 +1807,9 @@
       "rarity": null,
       "price": 300000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/94/FH2_Ferrari_F50.jpg/revision/latest/scale-to-width-down/400?cb=20141024063000"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/94/FH2_Ferrari_F50.jpg/revision/latest/scale-to-width-down/400?cb=20141024063000",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1984-ferrari-gto",
@@ -1597,7 +1823,9 @@
       "rarity": null,
       "price": 320000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH2_Ferrari_GTO.jpg/revision/latest/scale-to-width-down/400?cb=20170723111222"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b5/FH2_Ferrari_GTO.jpg/revision/latest/scale-to-width-down/400?cb=20170723111222",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-ferrari-laferrari",
@@ -1611,7 +1839,9 @@
       "rarity": null,
       "price": 800000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2013_Ferrari_LaFerrari.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2013-ferrari-laferrari"
     },
     {
       "id": "fh2-2009-ferrari-team-forza-458-italia",
@@ -1625,7 +1855,9 @@
       "rarity": null,
       "price": 238000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f1/FH2_Ferrari_Team_Forza_458_Italia.png/revision/latest/scale-to-width-down/400?cb=20260904044449"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f1/FH2_Ferrari_Team_Forza_458_Italia.png/revision/latest/scale-to-width-down/400?cb=20260904044449",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1952-fiat-8v-supersonic",
@@ -1639,7 +1871,9 @@
       "rarity": null,
       "price": 1000000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c0/FH2_Fiat_8V_Supersonic.png/revision/latest/scale-to-width-down/400?cb=20261202172334"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c0/FH2_Fiat_8V_Supersonic.png/revision/latest/scale-to-width-down/400?cb=20261202172334",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1975-ford-bronco-1975",
@@ -1653,7 +1887,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/93/FH2_Ford_Bronco_1975.png/revision/latest/scale-to-width-down/400?cb=20261202173844"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/93/FH2_Ford_Bronco_1975.png/revision/latest/scale-to-width-down/400?cb=20261202173844",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1973-ford-capri-rs3100",
@@ -1667,7 +1903,9 @@
       "rarity": null,
       "price": 32000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5e/FH2_Ford_Capri_RS3100.png/revision/latest/scale-to-width-down/400?cb=20260904044450"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5e/FH2_Ford_Capri_RS3100.png/revision/latest/scale-to-width-down/400?cb=20260904044450",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-ford-escort-rs1600-fast-furious-edition",
@@ -1681,7 +1919,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1977-ford-escort-rs1800",
@@ -1695,7 +1935,9 @@
       "rarity": null,
       "price": 59000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ab/FH2_Ford_Escort_RS1800.jpg/revision/latest/scale-to-width-down/400?cb=20170831160554"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/ab/FH2_Ford_Escort_RS1800.jpg/revision/latest/scale-to-width-down/400?cb=20170831160554",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1992-ford-escort-rs-cosworth",
@@ -1709,7 +1951,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3d/FH2_Ford_Escort_RS_Cosworth.png/revision/latest/scale-to-width-down/400?cb=20260904044451"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3d/FH2_Ford_Escort_RS_Cosworth.png/revision/latest/scale-to-width-down/400?cb=20260904044451",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1956-ford-f-100",
@@ -1723,7 +1967,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f0/FH2_Ford_F-100.jpg/revision/latest/scale-to-width-down/400?cb=20170831131841"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f0/FH2_Ford_F-100.jpg/revision/latest/scale-to-width-down/400?cb=20170831131841",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-ford-f-150-svt-raptor",
@@ -1737,7 +1983,9 @@
       "rarity": null,
       "price": 42000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/65/FH2_Ford_F-150_SVT_Raptor.png/revision/latest/scale-to-width-down/400?cb=20261202173844"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/65/FH2_Ford_F-150_SVT_Raptor.png/revision/latest/scale-to-width-down/400?cb=20261202173844",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-ford-f-150-svt-raptor-cheetos-edition",
@@ -1751,7 +1999,9 @@
       "rarity": null,
       "price": 46000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2014-ford-fiesta-st-2014",
@@ -1765,7 +2015,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/FORD/2014%20FORD%20FIESTA%20ST/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2014-ford-fiesta-st"
     },
     {
       "id": "fh2-2014-ford-forza-horizon-fiesta-st",
@@ -1779,7 +2031,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH2_Ford_Forza_Horizon_Fiesta_ST.png/revision/latest/scale-to-width-down/400?cb=20260923212741"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH2_Ford_Forza_Horizon_Fiesta_ST.png/revision/latest/scale-to-width-down/400?cb=20260923212741",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-ford-fiesta-zetec-s",
@@ -1793,7 +2047,9 @@
       "rarity": null,
       "price": 19000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1981-ford-fiesta-xr2",
@@ -1807,7 +2063,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ford_Fiesta_XR2.png/revision/latest/scale-to-width-down/400?cb=20261014183330"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ford_Fiesta_XR2.png/revision/latest/scale-to-width-down/400?cb=20261014183330",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2003-ford-focus-rs-2003",
@@ -1821,7 +2079,9 @@
       "rarity": null,
       "price": 15000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/45/FH2_Ford_Focus_RS_2003.jpg/revision/latest/scale-to-width-down/400?cb=20170822134340"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/45/FH2_Ford_Focus_RS_2003.jpg/revision/latest/scale-to-width-down/400?cb=20170822134340",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-ford-focus-rs-2009",
@@ -1835,7 +2095,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2c/FH2_Ford_Focus_RS_2009.jpg/revision/latest/scale-to-width-down/400?cb=20170822143228"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2c/FH2_Ford_Focus_RS_2009.jpg/revision/latest/scale-to-width-down/400?cb=20170822143228",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-ford-focus-st-2013",
@@ -1849,7 +2111,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH2_Ford_Focus_ST_2013.png/revision/latest/scale-to-width-down/400?cb=20260925042548"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH2_Ford_Focus_ST_2013.png/revision/latest/scale-to-width-down/400?cb=20260925042548",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2005-ford-gt-2005",
@@ -1863,7 +2127,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7c/FH2_Ford_GT_2005.png/revision/latest/scale-to-width-down/400?cb=20261022182733"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7c/FH2_Ford_GT_2005.png/revision/latest/scale-to-width-down/400?cb=20261022182733",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1966-ford-2-gt40-mk-ii-le-mans",
@@ -1877,7 +2143,9 @@
       "rarity": null,
       "price": 920000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1966-ford-lotus-cortina",
@@ -1891,7 +2159,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/FORD/1966%20FORD%20LOTUS%20CORTINA/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1966-ford-lotus-cortina"
     },
     {
       "id": "fh2-1969-ford-mustang-boss-302",
@@ -1905,7 +2175,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/71/FH2_Ford_Mustang_Boss_302.png/revision/latest/scale-to-width-down/400?cb=20261202173843"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/71/FH2_Ford_Mustang_Boss_302.png/revision/latest/scale-to-width-down/400?cb=20261202173843",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-ford-mustang-gt-2015",
@@ -1919,7 +2191,9 @@
       "rarity": null,
       "price": 50000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH2_Ford_Mustang_GT_2015.png/revision/latest/scale-to-width-down/400?cb=20260923212546"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH2_Ford_Mustang_GT_2015.png/revision/latest/scale-to-width-down/400?cb=20260923212546",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1978-ford-mustang-ii-king-cobra",
@@ -1933,7 +2207,9 @@
       "rarity": null,
       "price": 5000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/30/FH2_Ford_Mustang_II_King_Cobra.png/revision/latest/scale-to-width-down/400?cb=20261202173842"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/30/FH2_Ford_Mustang_II_King_Cobra.png/revision/latest/scale-to-width-down/400?cb=20261202173842",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-ford-ranger-t6-rally-raid",
@@ -1947,7 +2223,9 @@
       "rarity": null,
       "price": 875000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH2_Ford_Ranger_T6_Rally_Raid.png/revision/latest/scale-to-width-down/400?cb=20260924193133"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH2_Ford_Ranger_T6_Rally_Raid.png/revision/latest/scale-to-width-down/400?cb=20260924193133",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1985-ford-rs200-evolution",
@@ -1961,7 +2239,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_Ford_RS200_Evolution.png/revision/latest/scale-to-width-down/400?cb=20261202173843"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f7/FH2_Ford_RS200_Evolution.png/revision/latest/scale-to-width-down/400?cb=20261202173843",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1987-ford-sierra-cosworth-rs500",
@@ -1975,7 +2255,9 @@
       "rarity": null,
       "price": 52000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/99/FH2_Ford_Sierra_Cosworth_RS500.png/revision/latest/scale-to-width-down/400?cb=20261014191255"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/99/FH2_Ford_Sierra_Cosworth_RS500.png/revision/latest/scale-to-width-down/400?cb=20261014191255",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-ford-shelby-gt500-2013",
@@ -1989,7 +2271,9 @@
       "rarity": null,
       "price": 55000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/FORD/2013%20FORD%20SHELBY%20GT500/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2013-ford-shelby-gt500"
     },
     {
       "id": "fh2-1993-ford-svt-cobra-r-1993",
@@ -2003,7 +2287,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/FORD/1993%20FORD%20SVT%20COBRA%20R/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1993-ford-svt-cobra-r"
     },
     {
       "id": "fh2-2000-ford-svt-cobra-r-2000",
@@ -2017,7 +2303,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/27/FH2_Ford_SVT_Cobra_R_2000.png/revision/latest/scale-to-width-down/400?cb=20261202173840"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/27/FH2_Ford_SVT_Cobra_R_2000.png/revision/latest/scale-to-width-down/400?cb=20261202173840",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-ford-transit-supersportvan",
@@ -2031,7 +2319,9 @@
       "rarity": null,
       "price": 31000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3e/FH2_Ford_Transit_SuperSportVan.png/revision/latest/scale-to-width-down/400?cb=20261202173843"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3e/FH2_Ford_Transit_SuperSportVan.png/revision/latest/scale-to-width-down/400?cb=20261202173843",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-hennessey-venom-gt",
@@ -2045,7 +2335,9 @@
       "rarity": null,
       "price": 380000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2012_Hennessey_Venom_GT.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2012-hennessey-venom-gt"
     },
     {
       "id": "fh2-1984-honda-civic-crx-mugen",
@@ -2059,7 +2351,9 @@
       "rarity": null,
       "price": 55000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/HONDA/1984%20HONDA%20CIVIC%20CRX%20MUGEN/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1984-honda-civic-crx-mugen"
     },
     {
       "id": "fh2-1986-honda-civic-si-1986",
@@ -2073,7 +2367,9 @@
       "rarity": null,
       "price": 5000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1986_Honda_Civic_Si.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1986-honda-civic-si"
     },
     {
       "id": "fh2-1997-honda-civic-type-r-1997",
@@ -2087,7 +2383,9 @@
       "rarity": null,
       "price": 9000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/05/FH2_Honda_Civic_Type_R_1997.png/revision/latest/scale-to-width-down/400?cb=20260904044453"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/05/FH2_Honda_Civic_Type_R_1997.png/revision/latest/scale-to-width-down/400?cb=20260904044453",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2004-honda-civic-type-r-2004",
@@ -2101,7 +2399,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2004_Honda_Civic_Type_R.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2004-honda-civic-type-r"
     },
     {
       "id": "fh2-1991-honda-cr-x-sir",
@@ -2115,7 +2415,9 @@
       "rarity": null,
       "price": 5000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/08/FH2_Honda_CR-X_SiR.png/revision/latest/scale-to-width-down/400?cb=20261006204733"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/08/FH2_Honda_CR-X_SiR.png/revision/latest/scale-to-width-down/400?cb=20261006204733",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1992-honda-nsx-r-1992",
@@ -2129,7 +2431,9 @@
       "rarity": null,
       "price": 90000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/59/FH2_Honda_NSXR_1992.jpg/revision/latest/scale-to-width-down/400?cb=20170904200930"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/59/FH2_Honda_NSXR_1992.jpg/revision/latest/scale-to-width-down/400?cb=20170904200930",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-honda-s2000-cr",
@@ -2143,7 +2447,9 @@
       "rarity": null,
       "price": 28000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c5/FH2_Honda_S2000_CR.jpg/revision/latest/scale-to-width-down/400?cb=20170904213647"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c5/FH2_Honda_S2000_CR.jpg/revision/latest/scale-to-width-down/400?cb=20170904213647",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2001-honda-s2000-fast-furious-edition",
@@ -2157,7 +2463,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2005-honda-team-forza-nsx-r",
@@ -2171,7 +2479,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ef/FH2_Honda_Team_Forza_NSX-R.png/revision/latest/scale-to-width-down/400?cb=20260923220148"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/ef/FH2_Honda_Team_Forza_NSX-R.png/revision/latest/scale-to-width-down/400?cb=20260923220148",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2006-hummer-h1-alpha",
@@ -2185,7 +2495,9 @@
       "rarity": null,
       "price": 130000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/88/FH2_Hummer_H1_Alpha.png/revision/latest/scale-to-width-down/400?cb=20261014194124"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/88/FH2_Hummer_H1_Alpha.png/revision/latest/scale-to-width-down/400?cb=20261014194124",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-hyundai-genesis-coupe-3-8-track",
@@ -2199,7 +2511,9 @@
       "rarity": null,
       "price": 32000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-hyundai-veloster-turbo-2013",
@@ -2213,7 +2527,9 @@
       "rarity": null,
       "price": 22000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7e/FH2_Hyundai_Veloster_Turbo_2013.png/revision/latest/scale-to-width-down/400?cb=20260923211218"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7e/FH2_Hyundai_Veloster_Turbo_2013.png/revision/latest/scale-to-width-down/400?cb=20260923211218",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1956-jaguar-d-type",
@@ -2227,7 +2543,9 @@
       "rarity": null,
       "price": 1470000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/54/FH2_Jaguar_DType.jpg/revision/latest/scale-to-width-down/400?cb=20170724112411"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/54/FH2_Jaguar_DType.jpg/revision/latest/scale-to-width-down/400?cb=20170724112411",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1961-jaguar-e-type-s1",
@@ -2241,7 +2559,9 @@
       "rarity": null,
       "price": 75000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8e/FH4_Jaguar_E-type_S1_front.jpg/revision/latest/scale-to-width-down/400?cb=20180926002420",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-jaguar-f-type-r-coupe",
@@ -2255,7 +2575,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/bc/FH2_JaguarF-TypeRCoup%C3%A9.png/revision/latest/scale-to-width-down/400?cb=20160916002132"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/bc/FH2_JaguarF-TypeRCoup%C3%A9.png/revision/latest/scale-to-width-down/400?cb=20160916002132",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-jaguar-xfr-s",
@@ -2269,7 +2591,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/JAGUAR/2015%20JAGUAR%20XFR-S/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2015-jaguar-xfr-s"
     },
     {
       "id": "fh2-1993-jaguar-xj220",
@@ -2283,7 +2607,9 @@
       "rarity": null,
       "price": 200000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH2_Jaguar_XJ220.jpg/revision/latest/scale-to-width-down/400?cb=20170702155955"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/34/FH2_Jaguar_XJ220.jpg/revision/latest/scale-to-width-down/400?cb=20170702155955",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-jaguar-xkr-s-2012",
@@ -2297,7 +2623,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/JAGUAR/2012%20JAGUAR%20XKR-S/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2012-jaguar-xkr-s"
     },
     {
       "id": "fh2-1954-jaguar-xk120-se",
@@ -2311,7 +2639,9 @@
       "rarity": null,
       "price": 140000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2014-jeep-grand-cherokee-srt",
@@ -2325,7 +2655,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/JEEP/2014%20JEEP%20GRAND%20CHEROKEE%20SRT/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2014-jeep-grand-cherokee-srt"
     },
     {
       "id": "fh2-1991-jeep-grand-wagoneer",
@@ -2339,7 +2671,9 @@
       "rarity": null,
       "price": 7500,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f0/FH2_Jeep_GrandWagoneer.jpg/revision/latest/scale-to-width-down/400?cb=20180106140854"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f0/FH2_Jeep_GrandWagoneer.jpg/revision/latest/scale-to-width-down/400?cb=20180106140854",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-jeep-wrangler-rubicon",
@@ -2353,7 +2687,9 @@
       "rarity": null,
       "price": 29000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2012_Jeep_Wrangler_Rubicon.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2012-jeep-wrangler-rubicon"
     },
     {
       "id": "fh2-2013-jeep-wrangler-unlimited-fast-furious-edition",
@@ -2367,7 +2703,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1945-willys-mb-jeep",
@@ -2381,7 +2719,9 @@
       "rarity": null,
       "price": 15000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/WILLYS/1945%20WILLYS%20MB%20JEEP/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1945-willys-mb-jeep"
     },
     {
       "id": "fh2-2011-koenigsegg-agera",
@@ -2395,7 +2735,9 @@
       "rarity": null,
       "price": 830000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cf/FH2_Koenigsegg_Agera.jpg/revision/latest/scale-to-width-down/400?cb=20180124050131"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cf/FH2_Koenigsegg_Agera.jpg/revision/latest/scale-to-width-down/400?cb=20180124050131",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-ktm-x-bow-r",
@@ -2409,7 +2751,9 @@
       "rarity": null,
       "price": 93000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_KTM_X-Bow_R.png/revision/latest/scale-to-width-down/400?cb=20261112170214"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_KTM_X-Bow_R.png/revision/latest/scale-to-width-down/400?cb=20261112170214",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-lamborghini-aventador-lp700-4",
@@ -2423,7 +2767,9 @@
       "rarity": null,
       "price": 280000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/10/FH2_Lamborghini_Aventador_LP700-4.jpg/revision/latest/scale-to-width-down/400?cb=20170903175812"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/10/FH2_Lamborghini_Aventador_LP700-4.jpg/revision/latest/scale-to-width-down/400?cb=20170903175812",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1988-lamborghini-countach-lp5000-qv",
@@ -2437,7 +2783,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c9/FH2_Lamborghini_Countach_LP5000_QV.png/revision/latest/scale-to-width-down/400?cb=20261022172916"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c9/FH2_Lamborghini_Countach_LP5000_QV.png/revision/latest/scale-to-width-down/400?cb=20261022172916",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1997-lamborghini-diablo-sv",
@@ -2451,7 +2799,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Lamborghini_Diablo_SV.png/revision/latest/scale-to-width-down/400?cb=20261022232145"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Lamborghini_Diablo_SV.png/revision/latest/scale-to-width-down/400?cb=20261022232145",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-lamborghini-gallardo-lp-570-4-superleggera",
@@ -2465,7 +2815,9 @@
       "rarity": null,
       "price": 220000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/LAMBORGHINI/2011%20LAMBORGHINI%20GALLARDO%20LP%20570-4%20SUPERLEGGERA/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2011-lamborghini-gallardo-lp-570-4-superleggera"
     },
     {
       "id": "fh2-2014-lamborghini-huracan-lp-610-4",
@@ -2479,7 +2831,9 @@
       "rarity": null,
       "price": 300000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/LAMBORGHINI/2014%20LAMBORGHINI%20HURACAN%20LP%20610-4/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2014-lamborghini-huracan-lp-610-4"
     },
     {
       "id": "fh2-1988-lamborghini-jalpa",
@@ -2493,7 +2847,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a8/FH2_Lamborghini_Jalpa.jpg/revision/latest/scale-to-width-down/400?cb=20180106122534"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a8/FH2_Lamborghini_Jalpa.jpg/revision/latest/scale-to-width-down/400?cb=20180106122534",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1986-lamborghini-lm002",
@@ -2507,7 +2863,9 @@
       "rarity": null,
       "price": 75000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1967-lamborghini-miura-p400",
@@ -2521,7 +2879,9 @@
       "rarity": null,
       "price": 400000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b4/FH2_Lamborghini_Miura_P400.png/revision/latest/scale-to-width-down/400?cb=20261001230530"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b4/FH2_Lamborghini_Miura_P400.png/revision/latest/scale-to-width-down/400?cb=20261001230530",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-lamborghini-murcielago-lp-670-4-sv",
@@ -2535,7 +2895,9 @@
       "rarity": null,
       "price": 320000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2010_Lamborghini_Murci%C3%A9lago_LP_670-4_SV.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2010-lamborghini-murcielago-lp-670-4-sv"
     },
     {
       "id": "fh2-2014-lamborghini-team-forza-huracan-lp-610-4",
@@ -2549,7 +2911,9 @@
       "rarity": null,
       "price": 300000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/58/FH2_Lamborghini_Team_Forza_Hurac%C3%A1n_LP_610-4.png/revision/latest/scale-to-width-down/400?cb=20260923220254"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/58/FH2_Lamborghini_Team_Forza_Hurac%C3%A1n_LP_610-4.png/revision/latest/scale-to-width-down/400?cb=20260923220254",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-lamborghini-urus-concept",
@@ -2563,7 +2927,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-lamborghini-veneno",
@@ -2577,7 +2943,9 @@
       "rarity": null,
       "price": 1220000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2013_Lamborghini_Veneno.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2013-lamborghini-veneno"
     },
     {
       "id": "fh2-1982-lancia-037-stradale",
@@ -2591,7 +2959,9 @@
       "rarity": null,
       "price": 196000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1982_Lancia_037_Stradale.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1982-lancia-037-stradale"
     },
     {
       "id": "fh2-1992-lancia-delta-hf-integrale-evo",
@@ -2605,7 +2975,9 @@
       "rarity": null,
       "price": 22000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6e/FH2_Lancia_Delta_HF_Integrale_Evo.png/revision/latest/scale-to-width-down/400?cb=20261022023404"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6e/FH2_Lancia_Delta_HF_Integrale_Evo.png/revision/latest/scale-to-width-down/400?cb=20261022023404",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1986-lancia-delta-s4",
@@ -2619,7 +2991,9 @@
       "rarity": null,
       "price": 160000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH2_Lancia_Delta_S4.png/revision/latest/scale-to-width-down/400?cb=20260802033540"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/26/FH2_Lancia_Delta_S4.png/revision/latest/scale-to-width-down/400?cb=20260802033540",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1968-lancia-fulvia-coupe-rallye-1-6-hf",
@@ -2633,7 +3007,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH5_Lancia_Fulvia_Coupe_Rallye_1.6_HF.png/revision/latest/scale-to-width-down/400?cb=20240229201535",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1974-lancia-stratos-hf-stradale",
@@ -2647,7 +3023,9 @@
       "rarity": null,
       "price": 55000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/67/FH2_Lancia_Stratos_HF_Stradale.jpg/revision/latest/scale-to-width-down/400?cb=20170831164505"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/67/FH2_Lancia_Stratos_HF_Stradale.jpg/revision/latest/scale-to-width-down/400?cb=20170831164505",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1997-land-rover-defender-90",
@@ -2661,7 +3039,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/20/FH2_Land_Rover_Defender_90.png/revision/latest/scale-to-width-down/400?cb=20261023000142"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/20/FH2_Land_Rover_Defender_90.png/revision/latest/scale-to-width-down/400?cb=20261023000142",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-land-rover-range-rover-supercharged-2014",
@@ -2675,7 +3055,9 @@
       "rarity": null,
       "price": 85000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-lexus-gs350-f-sport",
@@ -2689,7 +3071,9 @@
       "rarity": null,
       "price": 63000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2010-lexus-lfa",
@@ -2703,7 +3087,9 @@
       "rarity": null,
       "price": 260000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Lexus_LFA.jpg/revision/latest/scale-to-width-down/400?cb=20180506141108"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Lexus_LFA.jpg/revision/latest/scale-to-width-down/400?cb=20180506141108",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-lexus-rc-f",
@@ -2717,7 +3103,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Lexus_RCF.jpg/revision/latest/scale-to-width-down/400?cb=20180106125937"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Lexus_RCF.jpg/revision/latest/scale-to-width-down/400?cb=20180106125937",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-local-motors-rally-fighter",
@@ -2731,7 +3119,9 @@
       "rarity": null,
       "price": 75000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/LOCAL%20MOTORS/2014%20LOCAL%20MOTORS%20RALLY%20FIGHTER/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2014-local-motors-rally-fighter"
     },
     {
       "id": "fh2-2009-lotus-2-eleven",
@@ -2745,7 +3135,9 @@
       "rarity": null,
       "price": 70000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e5/FH2_Lotus_2Eleven.jpg/revision/latest/scale-to-width-down/400?cb=20170527124858"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e5/FH2_Lotus_2Eleven.jpg/revision/latest/scale-to-width-down/400?cb=20170527124858",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1956-lotus-eleven",
@@ -2759,7 +3151,9 @@
       "rarity": null,
       "price": 140000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7c/FH2_Lotus_Eleven.jpg/revision/latest/scale-to-width-down/400?cb=20171102195313"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/7c/FH2_Lotus_Eleven.jpg/revision/latest/scale-to-width-down/400?cb=20171102195313",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2002-lotus-esprit-v8",
@@ -2773,7 +3167,9 @@
       "rarity": null,
       "price": 48000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_Lotus_Esprit_V8.png/revision/latest/scale-to-width-down/400?cb=20260908223213"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_Lotus_Esprit_V8.png/revision/latest/scale-to-width-down/400?cb=20260908223213",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-lotus-exige-s",
@@ -2787,7 +3183,9 @@
       "rarity": null,
       "price": 85000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Lotus_Exige_S.jpg/revision/latest/scale-to-width-down/400?cb=20171223131111"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Lotus_Exige_S.jpg/revision/latest/scale-to-width-down/400?cb=20171223131111",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-lotus-evora-s",
@@ -2801,7 +3199,9 @@
       "rarity": null,
       "price": 50000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/ba/FH3_Lotus_Evora_S.jpg/revision/latest/scale-to-width-down/400?cb=20190219222421",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1957-maserati-300-s",
@@ -2815,7 +3215,9 @@
       "rarity": null,
       "price": 1000000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH2_Maserati_300S.jpg/revision/latest/scale-to-width-down/400?cb=20170812132511"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH2_Maserati_300S.jpg/revision/latest/scale-to-width-down/400?cb=20170812132511",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-maserati-ghibli-s-fast-furious-edition",
@@ -2829,7 +3231,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2010-maserati-granturismo-s",
@@ -2843,7 +3247,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cf/FH2_Maserati_GranTurismo_S.jpg/revision/latest/scale-to-width-down/400?cb=20171006192756"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/cf/FH2_Maserati_GranTurismo_S.jpg/revision/latest/scale-to-width-down/400?cb=20171006192756",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2004-maserati-mc12",
@@ -2857,7 +3263,9 @@
       "rarity": null,
       "price": 400000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5c/FH2_Maserati_MC12.jpg/revision/latest/scale-to-width-down/400?cb=20170903213753"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5c/FH2_Maserati_MC12.jpg/revision/latest/scale-to-width-down/400?cb=20170903213753",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1961-maserati-tipo-61-birdcage",
@@ -2871,7 +3279,9 @@
       "rarity": null,
       "price": 1540000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1972-mazda-cosmo-110s-series-ii",
@@ -2885,7 +3295,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1972_Mazda_Cosmo_110S_Series_II.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1972-mazda-cosmo-110s-series-ii"
     },
     {
       "id": "fh2-2010-mazda-mazdaspeed-3-2010",
@@ -2899,7 +3311,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2010_Mazda_Mazdaspeed_3.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2010-mazda-mazdaspeed-3"
     },
     {
       "id": "fh2-2005-mazda-mazdaspeed-mx-5",
@@ -2913,7 +3327,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2005_Mazda_Mazdaspeed_MX-5.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2005-mazda-mazdaspeed-mx-5"
     },
     {
       "id": "fh2-2013-mazda-mx-5-2013",
@@ -2927,7 +3343,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2013_Mazda_MX-5.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2013-mazda-mx-5"
     },
     {
       "id": "fh2-1990-mazda-mx-5-miata-1990",
@@ -2941,7 +3359,9 @@
       "rarity": null,
       "price": 5000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fd/FH2_Mazda_MX-5_Miata_1990.png/revision/latest/scale-to-width-down/400?cb=20260923213050"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/fd/FH2_Mazda_MX-5_Miata_1990.png/revision/latest/scale-to-width-down/400?cb=20260923213050",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1994-mazda-mx-5-miata-1994",
@@ -2955,7 +3375,9 @@
       "rarity": null,
       "price": 7000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1994_Mazda_MX-5_Miata.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1994-mazda-mx-5-miata"
     },
     {
       "id": "fh2-2016-mazda-mx-5-2016",
@@ -2969,7 +3391,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2016_Mazda_MX-5.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2016-mazda-mx-5"
     },
     {
       "id": "fh2-2010-mazda-mx-5-super20",
@@ -2983,7 +3407,9 @@
       "rarity": null,
       "price": 30000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH2_Mazda_MX-5_Super20.png/revision/latest/scale-to-width-down/400?cb=20260923213158"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e4/FH2_Mazda_MX-5_Super20.png/revision/latest/scale-to-width-down/400?cb=20260923213158",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1997-mazda-rx-7",
@@ -2997,7 +3423,9 @@
       "rarity": null,
       "price": 18000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/03/FH2_Mazda_RX-7.png/revision/latest/scale-to-width-down/400?cb=20261022223108"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/03/FH2_Mazda_RX-7.png/revision/latest/scale-to-width-down/400?cb=20261022223108",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-mazda-rx-8-r3",
@@ -3011,7 +3439,9 @@
       "rarity": null,
       "price": 27000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/42/FH2_Mazda_RX-8_R3.png/revision/latest/scale-to-width-down/400?cb=20260929164946"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/42/FH2_Mazda_RX-8_R3.png/revision/latest/scale-to-width-down/400?cb=20260929164946",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-mclaren-12c-coupe",
@@ -3025,7 +3455,9 @@
       "rarity": null,
       "price": 192500,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2011_McLaren_12C_Coup%C3%A9.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2011-mclaren-12c-coupe"
     },
     {
       "id": "fh2-2015-mclaren-650s-coupe",
@@ -3039,7 +3471,9 @@
       "rarity": null,
       "price": 265000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/MCLAREN/2015%20MCLAREN%20650S%20COUPE/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2015-mclaren-650s-coupe"
     },
     {
       "id": "fh2-1993-mclaren-f1",
@@ -3053,7 +3487,9 @@
       "rarity": null,
       "price": 1500000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_McLaren_F1.jpg/revision/latest/scale-to-width-down/400?cb=20170724063109"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_McLaren_F1.jpg/revision/latest/scale-to-width-down/400?cb=20170724063109",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1997-mclaren-f1-gt",
@@ -3067,7 +3503,9 @@
       "rarity": null,
       "price": 1700000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1e/FH2_McLaren_F1_GT.jpg/revision/latest/scale-to-width-down/400?cb=20240909002052"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1e/FH2_McLaren_F1_GT.jpg/revision/latest/scale-to-width-down/400?cb=20240909002052",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mclaren-p1",
@@ -3081,7 +3519,9 @@
       "rarity": null,
       "price": 780000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/68/FH2_McLaren_P1.jpg/revision/latest/scale-to-width-down/400?cb=20170724064302"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/68/FH2_McLaren_P1.jpg/revision/latest/scale-to-width-down/400?cb=20170724064302",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mclaren-team-forza-p1",
@@ -3095,7 +3535,9 @@
       "rarity": null,
       "price": 780000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH2_McLaren_Team_Forza_P1.png/revision/latest/scale-to-width-down/400?cb=20260923220404"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/eb/FH2_McLaren_Team_Forza_P1.png/revision/latest/scale-to-width-down/400?cb=20260923220404",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1990-mercedes-benz-190e-2-5-16-evolution-ii",
@@ -3109,7 +3551,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/97/FH5_Mercedes-Benz_190E_2.5-16_Evolution_II.png/revision/latest/scale-to-width-down/400?cb=20250711071414",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1954-mercedes-benz-300-sl-coupe",
@@ -3123,7 +3567,9 @@
       "rarity": null,
       "price": 270000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Mercedes-Benz_300_SL_Coupe.png/revision/latest/scale-to-width-down/400?cb=20260910234354"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2f/FH2_Mercedes-Benz_300_SL_Coupe.png/revision/latest/scale-to-width-down/400?cb=20260910234354",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mercedes-benz-a-45-amg",
@@ -3137,7 +3583,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2013_Mercedes-Benz_A_45_AMG.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2013-mercedes-benz-a-45-amg"
     },
     {
       "id": "fh2-2013-mercedes-benz-forza-horizon-a-45-amg",
@@ -3151,7 +3599,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_Mercedes-Benz_Forza_Horizon_A_45_AMG.png/revision/latest/scale-to-width-down/400?cb=20260923212944"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/4a/FH2_Mercedes-Benz_Forza_Horizon_A_45_AMG.png/revision/latest/scale-to-width-down/400?cb=20260923212944",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-mercedes-benz-c-63-amg-coupe-black-series",
@@ -3165,7 +3615,9 @@
       "rarity": null,
       "price": 189000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Mercedes-Benz_C_63_AMG_Coupe_Black_Series.png/revision/latest/scale-to-width-down/400?cb=20261022180411"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Mercedes-Benz_C_63_AMG_Coupe_Black_Series.png/revision/latest/scale-to-width-down/400?cb=20261022180411",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mercedes-benz-e-63-amg-2013",
@@ -3179,7 +3631,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH2_Mercedes-Benz_E_63_AMG_2013.png/revision/latest/scale-to-width-down/400?cb=20261022184658"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/23/FH2_Mercedes-Benz_E_63_AMG_2013.png/revision/latest/scale-to-width-down/400?cb=20261022184658",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mercedes-benz-g-65-amg",
@@ -3193,7 +3647,9 @@
       "rarity": null,
       "price": 245000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/89/FH2_Mercedes-Benz_G_65_AMG.png/revision/latest/scale-to-width-down/400?cb=20261120000631"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/89/FH2_Mercedes-Benz_G_65_AMG.png/revision/latest/scale-to-width-down/400?cb=20261120000631",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-mercedes-benz-sl-65-amg-black-series",
@@ -3207,7 +3663,9 @@
       "rarity": null,
       "price": 195000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2009_Mercedes-Benz_SL_65_AMG_Black_Series.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2009-mercedes-benz-sl-65-amg-black-series"
     },
     {
       "id": "fh2-2012-mercedes-benz-slk-55-amg-2012",
@@ -3221,7 +3679,9 @@
       "rarity": null,
       "price": 70000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/MERCEDES-BENZ/2012%20MERCEDES-BENZ%20SLK%2055%20AMG/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2012-mercedes-benz-slk-55-amg"
     },
     {
       "id": "fh2-2005-mercedes-benz-slr",
@@ -3235,7 +3695,9 @@
       "rarity": null,
       "price": 240000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f5/FH1_Mercedes-Benz_SLR.png/revision/latest/scale-to-width-down/400?cb=20260924213423",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-mercedes-benz-sls-amg",
@@ -3249,7 +3711,9 @@
       "rarity": null,
       "price": 196000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/MERCEDES-BENZ/2011%20MERCEDES-BENZ%20SLS%20AMG/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2011-mercedes-benz-sls-amg"
     },
     {
       "id": "fh2-1949-mercury-coupe",
@@ -3263,7 +3727,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f2/FH3_Mercury_Coupe_Front.jpg/revision/latest/scale-to-width-down/400?cb=20170831105802",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1984-mg-metro-6r4",
@@ -3277,7 +3743,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/81/FH3_MG_Metro_6R4.png/revision/latest/scale-to-width-down/400?cb=20260925222534",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1965-mini-cooper-s-1965",
@@ -3291,7 +3759,9 @@
       "rarity": null,
       "price": 28000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_MINI_Cooper_S_1965.png/revision/latest/scale-to-width-down/400?cb=20260904044455"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_MINI_Cooper_S_1965.png/revision/latest/scale-to-width-down/400?cb=20260904044455",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-mini-john-cooper-works-gp-2012",
@@ -3305,7 +3775,9 @@
       "rarity": null,
       "price": 44000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_MINI_John_Cooper_Works_GP_2012.png/revision/latest/scale-to-width-down/400?cb=20261006191814"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_MINI_John_Cooper_Works_GP_2012.png/revision/latest/scale-to-width-down/400?cb=20261006191814",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-mini-x-raid-all4-racing-countryman",
@@ -3319,7 +3791,9 @@
       "rarity": null,
       "price": 875000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH2_MINI_X-Raid_All4_Racing_Countryman.png/revision/latest/scale-to-width-down/400?cb=20260909002946"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e3/FH2_MINI_X-Raid_All4_Racing_Countryman.png/revision/latest/scale-to-width-down/400?cb=20260909002946",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-mitsubishi-eclipse-gs-fast-furious-edition",
@@ -3333,7 +3807,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1992-mitsubishi-galant-vr-4",
@@ -3347,7 +3823,9 @@
       "rarity": null,
       "price": 19000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Mitsubishi_Galant_VR-4.png/revision/latest/scale-to-width-down/400?cb=20261014183313"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/33/FH2_Mitsubishi_Galant_VR-4.png/revision/latest/scale-to-width-down/400?cb=20261014183313",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1999-mitsubishi-lancer-evolution-vi-gsr",
@@ -3361,7 +3839,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Mitsubishi_Lancer_Evolution_VI_GSR.png/revision/latest/scale-to-width-down/400?cb=20261022031500"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Mitsubishi_Lancer_Evolution_VI_GSR.png/revision/latest/scale-to-width-down/400?cb=20261022031500",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2004-mitsubishi-lancer-evolution-viii-mr",
@@ -3375,7 +3855,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2004_Mitsubishi_Lancer_Evolution_VIII_MR.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2004-mitsubishi-lancer-evolution-viii-mr"
     },
     {
       "id": "fh2-2008-mitsubishi-lancer-evolution-x-gsr",
@@ -3389,7 +3871,9 @@
       "rarity": null,
       "price": 29000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/db/FH2_Mitsubishi_Lancer_Evolution_X_GSR.png/revision/latest/scale-to-width-down/400?cb=20260904044456"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/db/FH2_Mitsubishi_Lancer_Evolution_X_GSR.png/revision/latest/scale-to-width-down/400?cb=20260904044456",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1993-nissan-240sx-se",
@@ -3403,7 +3887,9 @@
       "rarity": null,
       "price": 7000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/NISSAN/1993%20NISSAN%20240SX%20SE/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1993-nissan-240sx-se"
     },
     {
       "id": "fh2-2010-nissan-370z",
@@ -3417,7 +3903,9 @@
       "rarity": null,
       "price": 34000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_Nissan_370Z.jpg/revision/latest/scale-to-width-down/400?cb=20150812030908"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_Nissan_370Z.jpg/revision/latest/scale-to-width-down/400?cb=20150812030908",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-nissan-datsun-510",
@@ -3431,7 +3919,9 @@
       "rarity": null,
       "price": 8000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b0/FH2_Nissan_Datsun_510.jpg/revision/latest/scale-to-width-down/400?cb=20170901141513"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b0/FH2_Nissan_Datsun_510.jpg/revision/latest/scale-to-width-down/400?cb=20170901141513",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-nissan-fairlady-z-432",
@@ -3445,7 +3935,9 @@
       "rarity": null,
       "price": 59000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Nissan_Fairlady_Z_432.png/revision/latest/scale-to-width-down/400?cb=20260827012536"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Nissan_Fairlady_Z_432.png/revision/latest/scale-to-width-down/400?cb=20260827012536",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2002-nissan-fairlady-z-fast-furious-edition",
@@ -3459,7 +3951,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1994-nissan-fairlady-z-version-s-twin-turbo",
@@ -3473,7 +3967,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/87/FH2_Nissan_Fairlady_Z_Version_S_Twin_Turbo.png/revision/latest/scale-to-width-down/400?cb=20260926011515"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/87/FH2_Nissan_Fairlady_Z_Version_S_Twin_Turbo.png/revision/latest/scale-to-width-down/400?cb=20260926011515",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-nissan-g-shock-370z",
@@ -3487,7 +3983,9 @@
       "rarity": null,
       "price": 34000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0e/FH2_Nissan_G-Shock_370Z.png/revision/latest/scale-to-width-down/400?cb=20260923213336"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/0e/FH2_Nissan_G-Shock_370Z.png/revision/latest/scale-to-width-down/400?cb=20260923213336",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-nissan-gt-r-black-edition-r35",
@@ -3501,7 +3999,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1b/FH2_Nissan_GT-R_Black_Edition_R35.png/revision/latest/scale-to-width-down/400?cb=20260904044457"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1b/FH2_Nissan_GT-R_Black_Edition_R35.png/revision/latest/scale-to-width-down/400?cb=20260904044457",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-nissan-idx-nismo",
@@ -3515,7 +4015,9 @@
       "rarity": null,
       "price": 37000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2014-nissan-juke-nismo-rs",
@@ -3529,7 +4031,9 @@
       "rarity": null,
       "price": 25000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b6/FH2_Nissan_Juke_Nismo_RS.png/revision/latest/scale-to-width-down/400?cb=20260802181847"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b6/FH2_Nissan_Juke_Nismo_RS.png/revision/latest/scale-to-width-down/400?cb=20260802181847",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-nissan-juke-nismo-rs-pringles-edition",
@@ -3543,7 +4047,9 @@
       "rarity": null,
       "price": 25000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1971-nissan-skyline-2000gt-r",
@@ -3557,7 +4063,9 @@
       "rarity": null,
       "price": 28000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a4/FH2_Nissan_Skyline-2000GTR.jpg/revision/latest/scale-to-width-down/400?cb=20170425165532"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a4/FH2_Nissan_Skyline-2000GTR.jpg/revision/latest/scale-to-width-down/400?cb=20170425165532",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1999-nissan-skyline-gt-r-fast-furious-edition",
@@ -3571,7 +4079,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1993-nissan-skyline-gt-r-v-spec-1993",
@@ -3585,7 +4095,9 @@
       "rarity": null,
       "price": 13000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/NISSAN/1993%20NISSAN%20SKYLINE%20GT-R%20V-SPEC/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1993-nissan-skyline-gt-r-v-spec"
     },
     {
       "id": "fh2-2002-nissan-skyline-gt-r-v-spec-ii",
@@ -3599,7 +4111,9 @@
       "rarity": null,
       "price": 52000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/NISSAN/2002%20NISSAN%20SKYLINE%20GT-R%20V-SPEC%20II/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2002-nissan-skyline-gt-r-v-spec-ii"
     },
     {
       "id": "fh2-1992-nissan-silvia-club-k-s",
@@ -3613,7 +4127,9 @@
       "rarity": null,
       "price": 16000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6e/FH4_Nissan_Silvia_Club_Ks_front.jpg/revision/latest/scale-to-width-down/400?cb=20180925213820",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2000-nissan-silvia-spec-r",
@@ -3627,7 +4143,9 @@
       "rarity": null,
       "price": 16000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Nissan_Silvia-SpecR.jpg/revision/latest/scale-to-width-down/400?cb=20170323224629"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c7/FH2_Nissan_Silvia-SpecR.jpg/revision/latest/scale-to-width-down/400?cb=20170323224629",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2003-nissan-team-forza-fairlady-z",
@@ -3641,7 +4159,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Nissan_Team_Forza_Fairlady_Z.png/revision/latest/scale-to-width-down/400?cb=20260923220511"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Nissan_Team_Forza_Fairlady_Z.png/revision/latest/scale-to-width-down/400?cb=20260923220511",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-noble-m600",
@@ -3655,7 +4175,9 @@
       "rarity": null,
       "price": 245000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Noble_M600.png/revision/latest/scale-to-width-down/400?cb=20260911035516"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1c/FH2_Noble_M600.png/revision/latest/scale-to-width-down/400?cb=20260911035516",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1968-oldsmobile-hurst-olds-442",
@@ -3669,7 +4191,9 @@
       "rarity": null,
       "price": 40000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f1/FH4_Oldsmobile_Hurst_Olds_442_front.jpg/revision/latest/scale-to-width-down/400?cb=20181003200247",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-pagani-huayra-coupe",
@@ -3683,7 +4207,9 @@
       "rarity": null,
       "price": 1000000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/41/FH2_Pagani_Huayra_Coupe.png/revision/latest/scale-to-width-down/400?cb=20260925042102"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/4/41/FH2_Pagani_Huayra_Coupe.png/revision/latest/scale-to-width-down/400?cb=20260925042102",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2009-pagani-zonda-cinque-roadster",
@@ -3697,7 +4223,9 @@
       "rarity": null,
       "price": 940000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5f/FH2_Pagani_Zonda_Cinque_Roadster.png/revision/latest/scale-to-width-down/400?cb=20260925014039"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5f/FH2_Pagani_Zonda_Cinque_Roadster.png/revision/latest/scale-to-width-down/400?cb=20260925014039",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1971-plymouth-cuda-426-hemi",
@@ -3711,7 +4239,9 @@
       "rarity": null,
       "price": 120000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_Plymouth_Cuda_426_HEMI.png/revision/latest/scale-to-width-down/400?cb=20261015220316"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/83/FH2_Plymouth_Cuda_426_HEMI.png/revision/latest/scale-to-width-down/400?cb=20261015220316",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-plymouth-cuda-fast-furious-edition",
@@ -3725,7 +4255,9 @@
       "rarity": null,
       "price": 200000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1971-plymouth-gtx-426-hemi",
@@ -3739,7 +4271,9 @@
       "rarity": null,
       "price": 125000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1970-plymouth-road-runner-fast-furious-edition",
@@ -3753,7 +4287,9 @@
       "rarity": null,
       "price": 41000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1977-pontiac-firebird-trans-am-1977",
@@ -3767,7 +4303,9 @@
       "rarity": null,
       "price": 22000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1977_Pontiac_Firebird_Trans_Am.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1977-pontiac-firebird-trans-am"
     },
     {
       "id": "fh2-1987-pontiac-firebird-trans-am-gta",
@@ -3781,7 +4319,9 @@
       "rarity": null,
       "price": 7000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1987_Pontiac_Firebird_Trans_Am_GTA.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1987-pontiac-firebird-trans-am-gta"
     },
     {
       "id": "fh2-1973-pontiac-firebird-trans-am-sd-455",
@@ -3795,7 +4335,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/84/FH2_Pontiac_Firebird_Trans_Am_SD-455.png/revision/latest/scale-to-width-down/400?cb=20260924210228"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/84/FH2_Pontiac_Firebird_Trans_Am_SD-455.png/revision/latest/scale-to-width-down/400?cb=20260924210228",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-pontiac-gto-judge",
@@ -3809,7 +4351,9 @@
       "rarity": null,
       "price": 44000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/PONTIAC/1969%20PONTIAC%20GTO%20JUDGE/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1969-pontiac-gto-judge"
     },
     {
       "id": "fh2-2012-porsche-911-gt2-rs-2012",
@@ -3823,7 +4367,9 @@
       "rarity": null,
       "price": 240000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/35/FH2_Porsche_911_GT2_RS_2012.png/revision/latest/scale-to-width-down/400?cb=20261112165653"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/35/FH2_Porsche_911_GT2_RS_2012.png/revision/latest/scale-to-width-down/400?cb=20261112165653",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-porsche-911-gt3-rs-4-0",
@@ -3837,7 +4383,9 @@
       "rarity": null,
       "price": 200000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/28/FH5_Porsche_911_GT3_RS_4.0.png/revision/latest/scale-to-width-down/400?cb=20250720042111",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1982-porsche-911-turbo-3-3",
@@ -3851,7 +4399,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/76/FH2_Porsche_911-Turbo33.jpg/revision/latest/scale-to-width-down/400?cb=20170418141249"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/76/FH2_Porsche_911-Turbo33.jpg/revision/latest/scale-to-width-down/400?cb=20170418141249",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-porsche-911-turbo-s-2014",
@@ -3865,7 +4415,9 @@
       "rarity": null,
       "price": 150000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/PORSCHE/2014%20PORSCHE%20911%20TURBO%20S/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2014-porsche-911-turbo-s"
     },
     {
       "id": "fh2-1970-porsche-914-6",
@@ -3879,7 +4431,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/71/FH3_Porsche_914-6.jpg/revision/latest/scale-to-width-down/400?cb=20170823031658",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-porsche-918-spyder",
@@ -3893,7 +4447,9 @@
       "rarity": null,
       "price": 850000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a9/FH2_Porsche_918_Spyder.jpg/revision/latest/scale-to-width-down/400?cb=20180118191812"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/a9/FH2_Porsche_918_Spyder.jpg/revision/latest/scale-to-width-down/400?cb=20180118191812",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1989-porsche-944-turbo",
@@ -3907,7 +4463,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1989_Porsche_944_Turbo.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1989-porsche-944-turbo"
     },
     {
       "id": "fh2-1987-porsche-959",
@@ -3921,7 +4479,9 @@
       "rarity": null,
       "price": 400000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1987_Porsche_959.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1987-porsche-959"
     },
     {
       "id": "fh2-2003-porsche-carrera-gt",
@@ -3935,7 +4495,9 @@
       "rarity": null,
       "price": 400000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2003_Porsche_Carrera_GT.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2003-porsche-carrera-gt"
     },
     {
       "id": "fh2-2012-porsche-cayenne-turbo-2012",
@@ -3949,7 +4511,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2018_Porsche_Cayenne_Turbo.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2018-porsche-cayenne-turbo"
     },
     {
       "id": "fh2-2015-porsche-cayman-gts",
@@ -3963,7 +4527,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/PORSCHE/2015%20PORSCHE%20CAYMAN%20GTS/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2015-porsche-cayman-gts"
     },
     {
       "id": "fh2-2015-porsche-macan-turbo-2015",
@@ -3977,7 +4543,9 @@
       "rarity": null,
       "price": 105000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/PORSCHE/2019%20PORSCHE%20MACAN%20TURBO/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2019-porsche-macan-turbo"
     },
     {
       "id": "fh2-2013-ram-runner",
@@ -3991,7 +4559,9 @@
       "rarity": null,
       "price": 76000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ram_Runner.jpg/revision/latest/scale-to-width-down/400?cb=20241019215033"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/80/FH2_Ram_Runner.jpg/revision/latest/scale-to-width-down/400?cb=20241019215033",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1980-renault-5-turbo",
@@ -4005,7 +4575,9 @@
       "rarity": null,
       "price": 41000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9e/FH2_Renault_5_Turbo.jpg/revision/latest/scale-to-width-down/400?cb=20180521095140"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9e/FH2_Renault_5_Turbo.jpg/revision/latest/scale-to-width-down/400?cb=20180521095140",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1973-alpine-a110-1600s",
@@ -4019,7 +4591,9 @@
       "rarity": null,
       "price": 60000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/ALPINE/1973%20ALPINE%20A110%201600S/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1973-alpine-a110-1600s"
     },
     {
       "id": "fh2-2013-renault-clio-rs-200",
@@ -4033,7 +4607,9 @@
       "rarity": null,
       "price": 26000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH3_Renault_ClioRS200.png/revision/latest/scale-to-width-down/400?cb=20170217030845",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1993-renault-clio-williams",
@@ -4047,7 +4623,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_Renault_Clio_Williams.jpg/revision/latest/scale-to-width-down/400?cb=20180106111103"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/07/FH2_Renault_Clio_Williams.jpg/revision/latest/scale-to-width-down/400?cb=20180106111103",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-renault-megane-rs-250",
@@ -4061,7 +4639,9 @@
       "rarity": null,
       "price": 29000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dc/FH2_Renault_Megane_RS_250.jpg/revision/latest/scale-to-width-down/400?cb=20170823115032"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/dc/FH2_Renault_Megane_RS_250.jpg/revision/latest/scale-to-width-down/400?cb=20170823115032",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2003-renault-sport-clio-v6",
@@ -4075,7 +4655,9 @@
       "rarity": null,
       "price": 17000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-robby-gordon-7-speed-energy-drink-stadium-super-truck",
@@ -4089,7 +4671,9 @@
       "rarity": null,
       "price": 100000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1995-ruf-ctr2",
@@ -4103,7 +4687,9 @@
       "rarity": null,
       "price": 210000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2e/FH2_RUF_CTR2.jpg/revision/latest/scale-to-width-down/400?cb=20180116153923"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/2e/FH2_RUF_CTR2.jpg/revision/latest/scale-to-width-down/400?cb=20180116153923",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1987-ruf-ctr-yellowbird",
@@ -4117,7 +4703,9 @@
       "rarity": null,
       "price": 238000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d6/FH2_RUF_CTR_Yellowbird.png/revision/latest/scale-to-width-down/400?cb=20260802165941"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d6/FH2_RUF_CTR_Yellowbird.png/revision/latest/scale-to-width-down/400?cb=20260802165941",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-ruf-rt-12-s",
@@ -4131,7 +4719,9 @@
       "rarity": null,
       "price": 220000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/66/FH2_RUF_Rt_12_S.jpg/revision/latest/scale-to-width-down/400?cb=20180311230916"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/66/FH2_RUF_Rt_12_S.jpg/revision/latest/scale-to-width-down/400?cb=20180311230916",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1965-shelby-cobra-daytona-coupe",
@@ -4145,7 +4735,9 @@
       "rarity": null,
       "price": 4200000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1965_Shelby_Cobra_Daytona_Coupe.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1965-shelby-cobra-daytona-coupe"
     },
     {
       "id": "fh2-1965-shelby-cobra-427-s-c",
@@ -4159,7 +4751,9 @@
       "rarity": null,
       "price": 900000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/78/FH5_Shelby_Cobra_427_S-C.png/revision/latest/scale-to-width-down/400?cb=20250718044810",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-ford-f-150-svt-raptor-shelby",
@@ -4173,7 +4767,9 @@
       "rarity": null,
       "price": 85000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-2013-srt-team-forza-viper-gts",
@@ -4187,7 +4783,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH2_SRT_Team_Forza_Viper_GTS.png/revision/latest/scale-to-width-down/400?cb=20260923220616"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/e/e6/FH2_SRT_Team_Forza_Viper_GTS.png/revision/latest/scale-to-width-down/400?cb=20260923220616",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-dodge-srt-viper-gts",
@@ -4201,7 +4799,9 @@
       "rarity": null,
       "price": 95000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/DODGE/2013%20DODGE%20SRT%20VIPER%20GTS/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2013-dodge-srt-viper-gts"
     },
     {
       "id": "fh2-1999-dodge-viper-gts-acr",
@@ -4215,7 +4815,9 @@
       "rarity": null,
       "price": 44000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1999_Dodge_Viper_GTS_ACR.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1999-dodge-viper-gts-acr"
     },
     {
       "id": "fh2-1980-subaru-brat-gl",
@@ -4229,7 +4831,9 @@
       "rarity": null,
       "price": 3000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Subaru_BRATGL.jpg/revision/latest/scale-to-width-down/400?cb=20170420161139"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/f/f4/FH2_Subaru_BRATGL.jpg/revision/latest/scale-to-width-down/400?cb=20170420161139",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-subaru-brz-2013",
@@ -4243,7 +4847,9 @@
       "rarity": null,
       "price": 31000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/60/FH2_Subaru_BRZ_2013.png/revision/latest/scale-to-width-down/400?cb=20260904044458"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/60/FH2_Subaru_BRZ_2013.png/revision/latest/scale-to-width-down/400?cb=20260904044458",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1998-subaru-impreza-22b-sti-version",
@@ -4257,7 +4863,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/79/FH2_Subaru_Impreza_22B-STi_Version.png/revision/latest/scale-to-width-down/400?cb=20261022221837"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/7/79/FH2_Subaru_Impreza_22B-STi_Version.png/revision/latest/scale-to-width-down/400?cb=20261022221837",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2005-subaru-impreza-wrx-sti-2005",
@@ -4271,7 +4879,9 @@
       "rarity": null,
       "price": 18000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2005_Subaru_IMPREZA_WRX_STI.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2005-subaru-impreza-wrx-sti"
     },
     {
       "id": "fh2-2008-subaru-impreza-wrx-sti-2008",
@@ -4285,7 +4895,9 @@
       "rarity": null,
       "price": 31000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/19/FH2_Subaru_IMPREZA_WRX_STI_2008.png/revision/latest/scale-to-width-down/400?cb=20260904044459"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/19/FH2_Subaru_IMPREZA_WRX_STI_2008.png/revision/latest/scale-to-width-down/400?cb=20260904044459",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1990-subaru-legacy-rs",
@@ -4299,7 +4911,9 @@
       "rarity": null,
       "price": 17000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1990_Subaru_LEGACY_RS.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1990-subaru-legacy-rs"
     },
     {
       "id": "fh2-2011-subaru-wrx-sti-2011",
@@ -4313,7 +4927,9 @@
       "rarity": null,
       "price": 32000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Subaru_WRX_STI_2011.png/revision/latest/scale-to-width-down/400?cb=20261022032821"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Subaru_WRX_STI_2011.png/revision/latest/scale-to-width-down/400?cb=20261022032821",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-subaru-wrx-sti-2015",
@@ -4327,7 +4943,9 @@
       "rarity": null,
       "price": 35000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2015_Subaru_WRX_STI.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2015-subaru-wrx-sti"
     },
     {
       "id": "fh2-2014-terradyne-gurkha-lapv",
@@ -4341,7 +4959,9 @@
       "rarity": null,
       "price": 450000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/08/FH2_Terradyne_Gurkha_LAPV.png/revision/latest/scale-to-width-down/400?cb=20260926021400"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/08/FH2_Terradyne_Gurkha_LAPV.png/revision/latest/scale-to-width-down/400?cb=20260926021400",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2014-tesla-model-s",
@@ -4355,7 +4975,9 @@
       "rarity": null,
       "price": 110000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Tesla_Model_S.jpg/revision/latest/scale-to-width-down/400?cb=20180111190224"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/9a/FH2_Tesla_Model_S.jpg/revision/latest/scale-to-width-down/400?cb=20180111190224",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1969-toyota-2000gt",
@@ -4369,7 +4991,9 @@
       "rarity": null,
       "price": 80000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6f/FH2_Toyota_2000GT.jpg/revision/latest/scale-to-width-down/400?cb=20180106122703"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/6f/FH2_Toyota_2000GT.jpg/revision/latest/scale-to-width-down/400?cb=20180106122703",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1974-toyota-celica-gt",
@@ -4383,7 +5007,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Toyota_Celica_GT.png/revision/latest/scale-to-width-down/400?cb=20260812072306"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Toyota_Celica_GT.png/revision/latest/scale-to-width-down/400?cb=20260812072306",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1994-toyota-celica-gt-four-st205",
@@ -4397,7 +5023,9 @@
       "rarity": null,
       "price": 9000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/01/FH2_Toyota_Celica_GT-Four_ST205.png/revision/latest/scale-to-width-down/400?cb=20261022025340"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/0/01/FH2_Toyota_Celica_GT-Four_ST205.png/revision/latest/scale-to-width-down/400?cb=20261022025340",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2013-toyota-gt86",
@@ -4411,7 +5039,9 @@
       "rarity": null,
       "price": 27000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/3/3a/FH3_Toyota_GT86.jpg/revision/latest/scale-to-width-down/400?cb=20170328161332",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-toyota-mr2-gt",
@@ -4425,7 +5055,9 @@
       "rarity": null,
       "price": 7000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Toyota_MR2_GT.jpg/revision/latest/scale-to-width-down/400?cb=20181212202906"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/24/FH2_Toyota_MR2_GT.jpg/revision/latest/scale-to-width-down/400?cb=20181212202906",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1985-toyota-sprinter-trueno-gt-apex",
@@ -4439,7 +5071,9 @@
       "rarity": null,
       "price": 6000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/af/FH2_Toyota_Sprinter_Trueno_GT_Apex.jpg/revision/latest/scale-to-width-down/400?cb=20180109084507"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/a/af/FH2_Toyota_Sprinter_Trueno_GT_Apex.jpg/revision/latest/scale-to-width-down/400?cb=20180109084507",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-toyota-supra-fast-furious-edition-1995",
@@ -4453,7 +5087,9 @@
       "rarity": null,
       "price": 180000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1998-toyota-supra-fast-furious-edition-1998",
@@ -4467,7 +5103,9 @@
       "rarity": null,
       "price": 38000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     },
     {
       "id": "fh2-1998-toyota-supra-rz",
@@ -4481,7 +5119,9 @@
       "rarity": null,
       "price": 28000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/1998_Toyota_Supra_RZ.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/1998-toyota-supra-rz"
     },
     {
       "id": "fh2-2005-tvr-sagaris",
@@ -4495,7 +5135,9 @@
       "rarity": null,
       "price": 56000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/58/FH2_TVR_Sagaris.jpg/revision/latest/scale-to-width-down/400?cb=20190131225811"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/58/FH2_TVR_Sagaris.jpg/revision/latest/scale-to-width-down/400?cb=20190131225811",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-ultima-gtr-720",
@@ -4509,7 +5151,9 @@
       "rarity": null,
       "price": 130000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/c/c8/FH3_UltimaGTR720.png/revision/latest/scale-to-width-down/400?cb=20161018221450",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2012-vauxhall-astra-vxr-2012",
@@ -4523,7 +5167,9 @@
       "rarity": null,
       "price": 32000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2006_Vauxhall_Astra_VXR.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2006-vauxhall-astra-vxr"
     },
     {
       "id": "fh2-2009-vauxhall-corsa-vxr-2009",
@@ -4537,7 +5183,9 @@
       "rarity": null,
       "price": 24000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/VAUXHALL/2016%20VAUXHALL%20CORSA%20VXR/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/2016-vauxhall-corsa-vxr"
     },
     {
       "id": "fh2-1990-vauxhall-lotus-carlton",
@@ -4551,7 +5199,9 @@
       "rarity": null,
       "price": 29000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8e/FH2_Vauxhall_Lotus_Carlton.png/revision/latest/scale-to-width-down/400?cb=20261022232718"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/8/8e/FH2_Vauxhall_Lotus_Carlton.png/revision/latest/scale-to-width-down/400?cb=20261022232718",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1970-volkswagen-1107-desert-dingo-racing-stock-bug",
@@ -4565,7 +5215,9 @@
       "rarity": null,
       "price": 20000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_85,w_400/v1771426428/FH5/FULL_CARS/VOLKSWAGEN/1970%20VOLKSWAGEN%201107%20DESERT%20DINGO%20RACING%20STOCK%20BUG/0.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/forza-horizon-5/cars/1970-volkswagen-1107-desert-dingo-racing-stock-bug"
     },
     {
       "id": "fh2-1963-volkswagen-beetle-1963",
@@ -4579,7 +5231,9 @@
       "rarity": null,
       "price": 15000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b7/FH2_Volkswagen_Beetle_1963.png/revision/latest/scale-to-width-down/400?cb=20260904044501"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/b7/FH2_Volkswagen_Beetle_1963.png/revision/latest/scale-to-width-down/400?cb=20260904044501",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-volkswagen-beetle-grc",
@@ -4593,7 +5247,9 @@
       "rarity": null,
       "price": 185000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/94/FH2_Volkswagen_Beetle_GRC.jpg/revision/latest/scale-to-width-down/400?cb=20180106130806"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/9/94/FH2_Volkswagen_Beetle_GRC.jpg/revision/latest/scale-to-width-down/400?cb=20180106130806",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1995-volkswagen-corrado-vr6",
@@ -4607,7 +5263,9 @@
       "rarity": null,
       "price": 6000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/13/FH2_Volkswagen_Corrado_VR6.png/revision/latest/scale-to-width-down/400?cb=20260903042212"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/13/FH2_Volkswagen_Corrado_VR6.png/revision/latest/scale-to-width-down/400?cb=20260903042212",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1992-volkswagen-golf-gti-16v-mk2",
@@ -4621,7 +5279,9 @@
       "rarity": null,
       "price": 6000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/67/FH2_Volkswagen_Golf_Gti_16v_Mk2.png/revision/latest/scale-to-width-down/400?cb=20260904044503"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/6/67/FH2_Volkswagen_Golf_Gti_16v_Mk2.png/revision/latest/scale-to-width-down/400?cb=20260904044503",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2010-volkswagen-golf-r-2010",
@@ -4635,7 +5295,9 @@
       "rarity": null,
       "price": 42000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2010_Volkswagen_Golf_R.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2010-volkswagen-golf-r"
     },
     {
       "id": "fh2-2003-volkswagen-golf-r32",
@@ -4649,7 +5311,9 @@
       "rarity": null,
       "price": 18000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Volkswagen_Golf_R32.png/revision/latest/scale-to-width-down/400?cb=20260927183450"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/1/1d/FH2_Volkswagen_Golf_R32.png/revision/latest/scale-to-width-down/400?cb=20260927183450",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1984-volkswagen-rabbit-gti",
@@ -4663,7 +5327,9 @@
       "rarity": null,
       "price": 5000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d8/FH2_Volkswagen_Rabbit_GTI.png/revision/latest/scale-to-width-down/400?cb=20260923223628"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/d/d8/FH2_Volkswagen_Rabbit_GTI.png/revision/latest/scale-to-width-down/400?cb=20260923223628",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1988-volkswagen-scirocco-16v",
@@ -4677,7 +5343,9 @@
       "rarity": null,
       "price": 6000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5f/FH2_Volkswagen_Scirocco_16v.png/revision/latest/scale-to-width-down/400?cb=20260923211727"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/5/5f/FH2_Volkswagen_Scirocco_16v.png/revision/latest/scale-to-width-down/400?cb=20260923211727",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2011-volkswagen-scirocco-r",
@@ -4691,7 +5359,9 @@
       "rarity": null,
       "price": 45000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": "https://res.cloudinary.com/nba2klab/image/upload/f_auto,q_auto,w_400/FH6/CAR_ICON/2011_Volkswagen_Scirocco_R.png",
+      "imageCredit": "ForzaLabs (forza.labsgg.com): imagem usada com autorização do autor do site",
+      "imagePage": "https://forza.labsgg.com/cars/2011-volkswagen-scirocco-r"
     },
     {
       "id": "fh2-1981-volkswagen-scirocco-s",
@@ -4705,7 +5375,9 @@
       "rarity": null,
       "price": 12000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/bf/FH2_Volkswagen_Scirocco_S.png/revision/latest/scale-to-width-down/400?cb=20260927185019"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/b/bf/FH2_Volkswagen_Scirocco_S.png/revision/latest/scale-to-width-down/400?cb=20260927185019",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-1963-volkswagen-type-2-de-luxe",
@@ -4719,7 +5391,9 @@
       "rarity": null,
       "price": 55000,
       "acquisition": null,
-      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Volkswagen_Type_2_De_Luxe.png/revision/latest/scale-to-width-down/400?cb=20260927190208"
+      "imageUrl": "https://static.wikia.nocookie.net/forzamotorsport/images/2/29/FH2_Volkswagen_Type_2_De_Luxe.png/revision/latest/scale-to-width-down/400?cb=20260927190208",
+      "imageCredit": "Forza Wiki (forza.fandom.com): imagem da wiki",
+      "imagePage": null
     },
     {
       "id": "fh2-2015-volvo-s60-polestar",
@@ -4733,7 +5407,9 @@
       "rarity": null,
       "price": 65000,
       "acquisition": null,
-      "imageUrl": null
+      "imageUrl": null,
+      "imageCredit": null,
+      "imagePage": null
     }
   ]
 }

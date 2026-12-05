@@ -24,6 +24,10 @@ export interface ForzaCar {
   price: number | null;
   acquisition: string | null;
   imageUrl: string | null;
+  imageCredit: string | null;
+  imagePage: string | null;
+  /** Caminho do arquivo baixado para uso offline; null enquanto não foi baixado. */
+  imageLocal: string | null;
   isOwned: boolean;
   isWishlist: boolean;
   isFavorite: boolean;
@@ -31,7 +35,10 @@ export interface ForzaCar {
 }
 
 /** Formato dos arquivos gerados por scripts/fetch-games-data.js em assets/data. */
-export type SnapshotCar = Omit<ForzaCar, 'isOwned' | 'isWishlist' | 'isFavorite' | 'timesRolled'>;
+export type SnapshotCar = Omit<
+  ForzaCar,
+  'imageLocal' | 'isOwned' | 'isWishlist' | 'isFavorite' | 'timesRolled'
+>;
 
 export interface GameSnapshot {
   gameId: GameId;

@@ -1,5 +1,5 @@
 import { Tabs } from 'expo-router';
-import { ChartColumn, Dices, ShoppingCart, Warehouse } from 'lucide-react-native';
+import { ChartColumn, Dices, Settings, ShoppingCart, Warehouse } from 'lucide-react-native';
 
 import { GameProvider } from '@/context/GameContext';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -43,6 +43,13 @@ export default function TabLayout() {
           options={{
             title: 'Progresso',
             tabBarIcon: ({ color, size }) => <ChartColumn color={color} size={size} />,
+          }}
+        />
+        <Tabs.Screen
+          name="ajustes"
+          options={{
+            title: 'Ajustes',
+            tabBarIcon: ({ color, size }) => <Settings color={color} size={size} />,
           }}
         />
       </Tabs>

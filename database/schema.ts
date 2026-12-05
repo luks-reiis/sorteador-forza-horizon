@@ -1,6 +1,13 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 4;
+
+/** Colunas de imagem que podem faltar em bases antigas (v1/v2 não têm as três). */
+const IMAGE_COLUMNS: Record<string, string> = {
+  image_credit: 'TEXT',
+  image_page: 'TEXT',
+  image_local: 'TEXT',
+};
 
 export async function createSchema(db: SQLiteDatabase): Promise<void> {
   await db.execAsync(`
@@ -17,6 +24,9 @@ export async function createSchema(db: SQLiteDatabase): Promise<void> {
       price INTEGER,
       acquisition TEXT,
       image_url TEXT,
+      image_credit TEXT,
+      image_page TEXT,
+      image_local TEXT,
       is_owned INTEGER NOT NULL DEFAULT 0,
       is_wishlist INTEGER NOT NULL DEFAULT 0,
       is_favorite INTEGER NOT NULL DEFAULT 0,
@@ -25,4 +35,14 @@ export async function createSchema(db: SQLiteDatabase): Promise<void> {
     CREATE INDEX IF NOT EXISTS idx_cars_game_class ON cars (game_id, car_class);
     CREATE INDEX IF NOT EXISTS idx_cars_game_owned ON cars (game_id, is_owned);
   `);
+}
+
+/** Atualiza uma base antiga sem perder o progresso. Só adiciona colunas ausentes, então é seguro rodar de qualquer versão. */
+export async function upgradeSchema(db: SQLiteDatabase): Promise<void> {
+  const existing = new Set(
+    (await db.getAllAsync<{ name: string }>('PRAGMA table_info(cars)')).map((row) => row.name),
+  );
+  for (const [name, type] of Object.entries(IMAGE_COLUMNS)) {
+    if (!existing.has(name)) await db.execAsync(`ALTER TABLE cars ADD COLUMN ${name} ${type}`);
+  }
 }
