@@ -8,6 +8,7 @@ import 'react-native-reanimated';
 
 import { DatabaseProvider } from '@/database/DatabaseProvider';
 import { useColorScheme } from '@/components/useColorScheme';
+import { ThemeProvider as AppThemeProvider, useThemeSettings } from '@/providers/ThemeProvider';
 
 export {
   // Catch any errors thrown by the Layout component.
@@ -44,16 +45,20 @@ export default function RootLayout() {
 
   return (
     <DatabaseProvider>
-      <RootLayoutNav />
+      <AppThemeProvider>
+        <RootLayoutNav />
+      </AppThemeProvider>
     </DatabaseProvider>
   );
 }
 
 function RootLayoutNav() {
   const colorScheme = useColorScheme();
+  const { themeId } = useThemeSettings();
+  const isDark = themeId === 'retrowave' || colorScheme === 'dark';
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
+    <ThemeProvider value={isDark ? DarkTheme : DefaultTheme}>
       {/* Barras do sistema ocultas; no Android aparecem só ao deslizar a borda e somem sozinhas. */}
       <StatusBar hidden />
       <NavigationBar hidden />

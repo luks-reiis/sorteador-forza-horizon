@@ -8,7 +8,9 @@ import { CarCard } from '@/components/CarCard';
 import { Chip } from '@/components/Chip';
 import { GameSelector } from '@/components/GameSelector';
 import { PoolSelector } from '@/components/PoolSelector';
+import { RewardBurst } from '@/components/RewardBurst';
 import { useSelectedGame } from '@/context/GameContext';
+import { neonGlow } from '@/constants/Themes';
 import {
   type CarFilter,
   type CarFlag,
@@ -23,6 +25,7 @@ import {
 import { useDatabase } from '@/database/DatabaseProvider';
 import { type CarClass, type ForzaCar } from '@/database/types';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
+import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { useThemeColors } from '@/hooks/useThemeColors';
 import { carImageSource } from '@/services/carImages';
 
@@ -38,11 +41,13 @@ export default function SorteioScreen() {
   const db = useDatabase();
   const { gameId } = useSelectedGame();
   const colors = useThemeColors();
+  const sfx = useSoundEffects();
   const [pool, setPool] = useState<Pool>('all');
   const [carClasses, setCarClasses] = useState<CarClass[]>([]);
   const [make, setMake] = useState<string | null>(null);
   const [wishlistOnly, setWishlistOnly] = useState(false);
   const [result, setResult] = useState<ForzaCar | null>(null);
+  const [rewardCount, setRewardCount] = useState(0);
   const [message, setMessage] = useState<string | null>(null);
   const [rolling, setRolling] = useState(false);
   const [preview, setPreview] = useState<ForzaCar | null>(null);
@@ -92,6 +97,7 @@ export default function SorteioScreen() {
     setMessage(null);
     setResult(null);
     setRolling(true);
+    sfx.playRoulette();
 
     let delay = FIRST_FRAME_MS;
     for (let frame = 0; frame < FRAME_COUNT; frame++) {
@@ -102,6 +108,7 @@ export default function SorteioScreen() {
     }
     if (rollIdRef.current !== rollId) return;
     setPreview(winner);
+    sfx.playWhoosh();
     await sleep(LANDING_MS);
     if (rollIdRef.current !== rollId) return;
 
@@ -109,6 +116,8 @@ export default function SorteioScreen() {
     setPreview(null);
     setRolling(false);
     setResult({ ...winner, timesRolled: winner.timesRolled + 1 });
+    setRewardCount((count) => count + 1);
+    sfx.playReward();
     if (Platform.OS !== 'web') void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
   };
 
@@ -154,10 +163,13 @@ export default function SorteioScreen() {
       </View>
 
       <Pressable
-        onPress={() => void sortear()}
+        onPress={() => {
+          sfx.playClick();
+          void sortear();
+        }}
         disabled={rolling}
         accessibilityRole="button"
-        style={[styles.rollButton, { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 }]}>
+        style={[styles.rollButton, { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 }, neonGlow(colors.glow)]}>
         <Dices size={22} color={colors.onTint} />
         <Text style={{ color: colors.onTint, fontSize: 18, fontWeight: '700', marginLeft: 8 }}>Sortear</Text>
       </Pressable>
@@ -165,11 +177,14 @@ export default function SorteioScreen() {
       {message ? <Text style={[styles.message, { color: colors.muted }]}>{message}</Text> : null}
       {rolling && preview ? <RollPreview car={preview} /> : null}
       {result ? (
-        <CarCard
-          car={result}
-          onToggle={(flag, value) => void toggleResultFlag(flag, value)}
-          onImageChange={(imageLocal) => setResult({ ...result, imageLocal })}
-        />
+        <View>
+          <CarCard
+            car={result}
+            onToggle={(flag, value) => void toggleResultFlag(flag, value)}
+            onImageChange={(imageLocal) => setResult({ ...result, imageLocal })}
+          />
+          <RewardBurst key={rewardCount} />
+        </View>
       ) : null}
     </ScrollView>
   );
@@ -179,7 +194,7 @@ function RollPreview({ car }: { car: ForzaCar }) {
   const colors = useThemeColors();
 
   return (
-    <View style={[styles.preview, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+    <View style={[styles.preview, { backgroundColor: colors.surface, borderColor: colors.border }, neonGlow(colors.glow)]}>
       <Image source={carImageSource(car)} style={styles.previewImage} contentFit="contain" cachePolicy="memory-disk" />
       <Text style={[styles.previewName, { color: colors.text }]} numberOfLines={2}>
         {car.fullName}

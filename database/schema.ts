@@ -37,6 +37,16 @@ export async function createSchema(db: SQLiteDatabase): Promise<void> {
   `);
 }
 
+/** Preferências do app (ex.: tema). Fica fora da versão do schema porque é idempotente e não mexe nos carros. */
+export async function ensureSettingsTable(db: SQLiteDatabase): Promise<void> {
+  await db.execAsync(`
+    CREATE TABLE IF NOT EXISTS settings (
+      key TEXT PRIMARY KEY NOT NULL,
+      value TEXT NOT NULL
+    );
+  `);
+}
+
 /** Atualiza uma base antiga sem perder o progresso. Só adiciona colunas ausentes, então é seguro rodar de qualquer versão. */
 export async function upgradeSchema(db: SQLiteDatabase): Promise<void> {
   const existing = new Set(

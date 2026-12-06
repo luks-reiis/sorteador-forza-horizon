@@ -2,6 +2,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { Image } from 'expo-image';
 import { Car, Check, Plus, Minus, Star } from 'lucide-react-native';
 
+import { neonGlow } from '@/constants/Themes';
 import { formatPrice } from '@/lib/format';
 import type { CarFlag } from '@/database/carRepository';
 import { type ForzaCar, gameLabel } from '@/database/types';
@@ -20,7 +21,7 @@ export function CarCard({ car, onToggle, onImageChange }: CarCardProps) {
   const { canChangeImage, openImageOptions } = useCarImageActions(car, onImageChange);
 
   return (
-    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }, neonGlow(colors.glow)]}>
       <View style={styles.info}>
         <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
           {car.fullName}

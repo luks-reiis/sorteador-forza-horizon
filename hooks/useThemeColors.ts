@@ -1,6 +1,8 @@
-import Colors from '@/constants/Colors';
 import { useColorScheme } from '@/components/useColorScheme';
+import { resolveColors } from '@/constants/Themes';
+import { useThemeSettings } from '@/providers/ThemeProvider';
 
 export function useThemeColors() {
-  return Colors[useColorScheme()];
+  const { themeId } = useThemeSettings();
+  return resolveColors(themeId, useColorScheme());
 }

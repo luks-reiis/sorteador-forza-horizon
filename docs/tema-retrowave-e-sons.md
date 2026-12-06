@@ -1,6 +1,6 @@
 # Tema Retrowave e sons
 
-Plano de visual e áudio do app. Nada disso está implementado ainda, exceto a parte de barras do sistema, marcada abaixo.
+Plano de visual e áudio do app. Estado atual: barras do sistema e a base do tema Retrowave estão implementados; grade de fundo, fonte display e sons ainda não.
 
 ## Barras do sistema (implementado)
 
@@ -24,17 +24,20 @@ O app esconde a faixa de notificações e a barra de navegação do celular enqu
 | Sol | `#FF6B35` → `#FF2E97` | Gradiente de pôr do sol |
 | Texto | `#F5E6FF` | Texto principal |
 | Texto secundário | `#B39DDB` | Textos auxiliares |
-| Borda | `#FF2E97` com 40% de opacidade | Bordas de cards |
+| Borda | `#7A1A4F` | Bordas de cards |
 
 A inspiração é o pôr do sol quente, os rosas e turquesas e a estética Miami. Não usar logos nem elementos de marca.
 
+Implementado em [Themes.ts](../constants/Themes.ts). Texto escuro (`#0D0221`) sobre o destaque rosa passa melhor no contraste do que texto branco.
+
 ### Estrutura técnica
 
-- Hoje o tema é claro/escuro em [Colors.ts](../constants/Colors.ts), lido por [useThemeColors.ts](../hooks/useThemeColors.ts).
-- Criar um registro de temas (`classic` e `retrowave`) com um contexto.
-- Salvar a escolha numa tabela `settings` no SQLite (`expo-sqlite`, já usado no projeto).
+- [Themes.ts](../constants/Themes.ts): registro dos temas `classic` (claro/escuro do sistema) e `retrowave` (sempre escuro).
+- [ThemeProvider.tsx](../providers/ThemeProvider.tsx): contexto que guarda a escolha e a salva no SQLite.
+- [settingsRepository.ts](../database/settingsRepository.ts): tabela `settings` (chave/valor). Criada com `CREATE TABLE IF NOT EXISTS` em [DatabaseProvider.tsx](../database/DatabaseProvider.tsx), sem subir a versão do schema, para não reexecutar o seed.
+- [useThemeColors.ts](../hooks/useThemeColors.ts): é o único ponto que lê a paleta.
 - Seletor de tema em [ajustes.tsx](../app/(tabs)/ajustes.tsx).
-- Quase todas as cores já passam por `useThemeColors`. Fora dele há só uma cor fixa, em [+not-found.tsx](../app/+not-found.tsx).
+- Fora do hook há só uma cor fixa, em [+not-found.tsx](../app/+not-found.tsx).
 
 ### Tipografia
 
@@ -55,14 +58,33 @@ A inspiração é o pôr do sol quente, os rosas e turquesas e a estética Miami
 
 ### Etapas
 
-1. Centralizar tokens e contexto de tema.
-2. Criar o tema Retrowave e o seletor em Ajustes.
-3. Fonte display e grade de fundo.
-4. Ajustes de contraste e desempenho.
+1. [x] Centralizar tokens e contexto de tema, com persistência.
+2. [x] Criar o tema Retrowave e o seletor em Ajustes.
+3. [ ] Fonte display e grade de fundo.
+4. [ ] Ajustes de contraste e desempenho em aparelho.
 
 ## Sons e música
 
 O app é silencioso hoje. A proposta é um áudio discreto, com clima de sessão de jogo.
+
+### Implementado
+
+- Efeitos em [assets/audio/sfx/](../assets/audio/sfx/), tocados por [useSoundEffects.ts](../hooks/useSoundEffects.ts):
+  - Clique ao tocar em Sortear (`click.mp3`).
+  - Roleta ao começar o sorteio (`roulette.mp3`).
+  - Whoosh ao revelar o carro (`whoosh.mp3`).
+  - Recompensa ao confirmar o resultado (`reward.mp3`, sfx_reward por MATUSTRM, CC0), acompanhada de explosão de partículas e anel de brilho em [RewardBurst.tsx](../components/RewardBurst.tsx).
+- Trilha em loop [berlin-town-loop.mp3](../assets/audio/berlin-town-loop.mp3), tocada em [ajustes.tsx](../app/(tabs)/ajustes.tsx) pelo [useLoopingMusic.ts](../hooks/useLoopingMusic.ts), desligada por padrão. O início mistura o fim da faixa com o começo (crossfade de 4 s), então ao repetir não há corte.
+- Créditos dos sons na seção Sobre de Ajustes.
+
+Pendente: liga/desliga dos efeitos em Ajustes e testar em aparelho.
+
+### Licenças
+
+- Efeitos CC0 (sem atribuição obrigatória): clique e roleta.
+- CC BY 4.0: recompensa. Exige crédito, presente em Ajustes.
+- CC BY-NC 4.0: whoosh. Permitido porque o app é não comercial. Se o app virar comercial, trocar o som.
+- Trilha: Berlin Town (kjartan_abel), CC BY 4.0. Exige crédito, presente em Ajustes.
 
 ### Efeitos sonoros (ligados por padrão, volume baixo)
 

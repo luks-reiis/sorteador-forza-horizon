@@ -2,7 +2,7 @@ import { openDatabaseAsync, type SQLiteDatabase } from 'expo-sqlite';
 import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
-import { createSchema, SCHEMA_VERSION, upgradeSchema } from './schema';
+import { createSchema, ensureSettingsTable, SCHEMA_VERSION, upgradeSchema } from './schema';
 import { seedSnapshots } from './seed';
 
 const DATABASE_NAME = 'forza-companion.db';
@@ -10,7 +10,9 @@ const DATABASE_NAME = 'forza-companion.db';
 const DatabaseContext = createContext<SQLiteDatabase | null>(null);
 
 let progressListener: ((ratio: number) => void) | null = null;
-let databasePromise: Promise<SQLiteDatabase> | null = null;
+
+/** Fica no globalThis para sobreviver ao Fast Refresh: na web, uma segunda conexão ao mesmo arquivo OPFS falha. */
+const globalStore = globalThis as typeof globalThis & { __forzaDatabasePromise?: Promise<SQLiteDatabase> };
 
 async function initializeDatabase(): Promise<SQLiteDatabase> {
   const db = await openDatabaseAsync(DATABASE_NAME);
@@ -26,14 +28,20 @@ async function initializeDatabase(): Promise<SQLiteDatabase> {
       await db.execAsync(`PRAGMA user_version = ${SCHEMA_VERSION}`);
     });
   }
+  await ensureSettingsTable(db);
 
   return db;
 }
 
 /** Garante uma única inicialização, mesmo com efeitos rodando duas vezes (StrictMode). */
 function getDatabase(): Promise<SQLiteDatabase> {
-  databasePromise ??= initializeDatabase();
-  return databasePromise;
+  globalStore.__forzaDatabasePromise ??= initializeDatabase();
+  return globalStore.__forzaDatabasePromise;
+}
+
+/** Na web, o SQLite segura um acesso exclusivo ao arquivo OPFS: uma segunda aba não consegue abri-lo. */
+function isOpenInAnotherTab(error: Error): boolean {
+  return error.message.includes('Access Handle');
 }
 
 export function DatabaseProvider({ children }: { children: ReactNode }) {
@@ -52,6 +60,14 @@ export function DatabaseProvider({ children }: { children: ReactNode }) {
       active = false;
     };
   }, []);
+
+  if (error && isOpenInAnotherTab(error)) {
+    return (
+      <View style={styles.loading}>
+        <Text style={styles.loadingText}>O app já está aberto em outra aba do navegador. Feche as outras abas e recarregue esta.</Text>
+      </View>
+    );
+  }
 
   if (error) throw error;
 
