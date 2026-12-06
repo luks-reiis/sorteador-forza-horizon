@@ -24,8 +24,8 @@ O commit de release tem `[skip ci]`, então o próprio push dele não dispara o 
 
 ## Configuração única
 
-1. **Token do Expo:** em expo.dev, crie um Access Token (Account settings → Access tokens).
-2. **Secret no GitHub:** Settings → Secrets and variables → Actions → New repository secret, nome `EXPO_TOKEN`, com o token.
+1. **Token do Expo:** entre em [expo.dev/settings/access-tokens](https://expo.dev/settings/access-tokens) (menu da conta → Access tokens) e clique em criar token. O valor aparece uma única vez, copie na hora. Você pode criar um token pessoal; para algo mais isolado, use um robot user da conta. Veja [Programmatic access](https://docs.expo.dev/accounts/programmatic-access/).
+2. **Secret no GitHub:** no repositório, Settings → Secrets and variables → Actions → New repository secret, nome `EXPO_TOKEN`, com o token. Não cole o token em arquivos do projeto.
 3. **Branch protection:** se `main` tiver proteção que exija pull request ou bloqueie pushes, o workflow não consegue enviar o commit e a tag. Em Settings → Branches, libere o push para o `github-actions[bot]` ou desative a proteção para esse caso.
 4. **Permissões do Actions:** Settings → Actions → General → Workflow permissions → "Read and write permissions". O workflow também declara `contents: write`.
 
@@ -60,6 +60,7 @@ npx eas-cli@latest build --platform android --profile preview
 
 - O script aborta se a tag `vX.Y.Z` já existir, para não sobrescrever uma release.
 - Se o build falhar depois da tag, a tag e o commit de versão continuam em `main`. Para refazer, apague a tag remota (`git push origin :refs/tags/vX.Y.Z`) e a release, e rode de novo com um novo push.
-- `eas build --json` precisa devolver `artifacts.buildUrl`. Confirme isso na primeira execução, porque o formato do JSON pode mudar entre versões do `eas-cli`.
+- `eas build --wait --json` imprime um array de builds com `artifacts.buildUrl` (verificado no código do `eas-cli` 28.2.0). Se um upgrade mudar esse formato, o passo de download falha com `null` na URL.
+- Se o build falhar, o `eas-cli` sai com erro e o workflow para antes de baixar o APK e criar a release.
 - O workflow usa `eas-cli@latest`. Se um upgrade quebrar o build, fixe uma versão no comando.
 - Builds do EAS no plano gratuito têm fila e limite mensal. Cada push em `main` gera um build.
