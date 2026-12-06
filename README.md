@@ -4,6 +4,20 @@ App Android (e web de teste) para quem joga a franquia Forza. Ele reúne uma gar
 
 > Projeto não oficial. Não tem vínculo com Microsoft, Turn 10 ou Playground Games. Nomes de carros, marcas e imagens pertencem aos seus donos.
 
+## Telas
+
+<p align="center">
+  <img src="docs/imagens/demo.gif" alt="Demonstração do sorteio" width="260">
+</p>
+
+<p align="center">
+  <img src="docs/imagens/tela_sorteio.jpeg" alt="Sorteio" width="160">
+  <img src="docs/imagens/tela_garage.jpeg" alt="Garagem" width="160">
+  <img src="docs/imagens/tela_shop.jpeg" alt="Compras" width="160">
+  <img src="docs/imagens/tela_progress.jpeg" alt="Progresso" width="160">
+  <img src="docs/imagens/tela_config.jpeg" alt="Ajustes" width="160">
+</p>
+
 ## Funcionalidades
 
 - **Sorteio:** escolha o jogo, a classe, a marca e o filtro (todos, só os que você tem ou só os que faltam). A roleta gira e revela o carro, com efeito de recompensa.
