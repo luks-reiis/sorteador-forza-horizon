@@ -10,7 +10,7 @@ Arquivos envolvidos:
 ## Fluxo
 
 1. Você dá push em `main`.
-2. O job valida se o secret `EXPO_TOKEN` existe. Se não existir, para aqui sem criar nada.
+2. O job valida se o secret `EXPO_TOKEN_FH_SORTEIO` existe. Se não existir, para aqui sem criar nada.
 3. `bump-version.mjs` lê a mensagem do último commit:
    - sem marcador: não faz nada, o workflow termina sem release (commits comuns não geram APK);
    - `[minor]`: minor (`1.0.1` → `1.1.0`);
@@ -25,7 +25,7 @@ O commit de release tem `[skip ci]`, então o próprio push dele não dispara o 
 ## Configuração única
 
 1. **Token do Expo:** entre em [expo.dev/settings/access-tokens](https://expo.dev/settings/access-tokens) (menu da conta → Access tokens) e clique em criar token. O valor aparece uma única vez, copie na hora. Você pode criar um token pessoal; para algo mais isolado, use um robot user da conta. Veja [Programmatic access](https://docs.expo.dev/accounts/programmatic-access/).
-2. **Secret no GitHub:** no repositório, Settings → Secrets and variables → Actions → New repository secret, nome `EXPO_TOKEN`, com o token. Não cole o token em arquivos do projeto.
+2. **Secret no GitHub:** no repositório, Settings → Secrets and variables → Actions → New repository secret, nome `EXPO_TOKEN_FH_SORTEIO`, com o token. Essa secret precisa estar em **Actions**, não em Codespaces, porque o workflow roda no GitHub Actions. Não cole o token em arquivos do projeto.
 3. **Branch protection:** se `main` tiver proteção que exija pull request ou bloqueie pushes, o workflow não consegue enviar o commit e a tag. Em Settings → Branches, libere o push para o `github-actions[bot]` ou desative a proteção para esse caso.
 4. **Permissões do Actions:** Settings → Actions → General → Workflow permissions → "Read and write permissions". O workflow também declara `contents: write`.
 
