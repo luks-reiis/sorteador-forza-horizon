@@ -1,0 +1,87 @@
+name: Release Android
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-android
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Validar secret do Expo
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "Secret EXPO_TOKEN não configurado em Settings > Secrets and variables > Actions." >&2
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Definir nova versão
+        id: version
+        run: echo "version=$(node scripts/bump-version.mjs)" >> "$GITHUB_OUTPUT"
+
+      - name: Commitar versão e criar tag
+        if: steps.version.outputs.version != ''
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app.json package.json
+          git commit -m "chore(release): v${VERSION} [skip ci]"
+          git tag "v${VERSION}"
+          git push origin HEAD:main "v${VERSION}"
+
+      - name: Compilar APK no EAS
+        if: steps.version.outputs.version != ''
+        run: npx --yes eas-cli@latest build --platform android --profile preview --non-interactive --wait --json > build.json
+
+      - name: Baixar APK
+        if: steps.version.outputs.version != ''
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          URL=$(jq -r '.[0].artifacts.buildUrl' build.json)
+          echo "BUILD_URL=$URL" >> "$GITHUB_ENV"
+          curl -fL -o "fh-sorteio-v${VERSION}.apk" "$URL"
+
+      - name: Gerar notas da versão
+        if: steps.version.outputs.version != ''
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          PREV=$(git describe --tags --abbrev=0 --match 'v*' "v${VERSION}^" 2>/dev/null || true)
+          RANGE="${PREV:+$PREV..}v${VERSION}^"
+          {
+            echo "## v${VERSION}"
+            echo
+            echo "Build EAS: ${BUILD_URL}"
+            echo
+            echo "### Mudanças"
+            git log --no-merges --pretty='- %s' "$RANGE" | grep -v 'chore(release)' || echo "- Sem mudanças listadas"
+          } > release-notes.md
+
+      - name: Criar release no GitHub
+        if: steps.version.outputs.version != ''
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: gh release create "v${VERSION}" "fh-sorteio-v${VERSION}.apk" --title "v${VERSION}" --notes-file release-notes.md
