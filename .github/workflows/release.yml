@@ -34,6 +34,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
 
       - name: Definir nova versão
         id: version
