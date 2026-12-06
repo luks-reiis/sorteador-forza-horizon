@@ -2,12 +2,13 @@ import { Platform, type ViewStyle } from 'react-native';
 
 import Colors from '@/constants/Colors';
 
-export type ThemeId = 'classic' | 'retrowave';
+export type ThemeId = 'classic-light' | 'classic-dark' | 'retrowave';
 
 export type ThemeColors = (typeof Colors)['light'] & { glow?: string };
 
 export const THEME_OPTIONS: { id: ThemeId; label: string; description: string }[] = [
-  { id: 'classic', label: 'Clássico', description: 'Visual claro ou escuro, conforme o sistema.' },
+  { id: 'classic-light', label: 'Clássico claro', description: 'Fundo claro.' },
+  { id: 'classic-dark', label: 'Clássico escuro', description: 'Fundo escuro.' },
   { id: 'retrowave', label: 'Retrowave', description: 'Neon rosa e ciano, sempre escuro.' },
 ];
 
@@ -36,6 +37,7 @@ export function isThemeId(value: string | null | undefined): value is ThemeId {
   return THEME_OPTIONS.some((option) => option.id === value);
 }
 
-export function resolveColors(themeId: ThemeId, scheme: 'light' | 'dark'): ThemeColors {
-  return themeId === 'retrowave' ? RETROWAVE_COLORS : Colors[scheme];
+export function resolveColors(themeId: ThemeId): ThemeColors {
+  if (themeId === 'retrowave') return RETROWAVE_COLORS;
+  return themeId === 'classic-dark' ? Colors.dark : Colors.light;
 }

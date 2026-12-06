@@ -7,7 +7,6 @@ import { useEffect } from 'react';
 import 'react-native-reanimated';
 
 import { DatabaseProvider } from '@/database/DatabaseProvider';
-import { useColorScheme } from '@/components/useColorScheme';
 import { ThemeProvider as AppThemeProvider, useThemeSettings } from '@/providers/ThemeProvider';
 
 export {
@@ -53,9 +52,8 @@ export default function RootLayout() {
 }
 
 function RootLayoutNav() {
-  const colorScheme = useColorScheme();
   const { themeId } = useThemeSettings();
-  const isDark = themeId === 'retrowave' || colorScheme === 'dark';
+  const isDark = themeId !== 'classic-light';
 
   return (
     <ThemeProvider value={isDark ? DarkTheme : DefaultTheme}>

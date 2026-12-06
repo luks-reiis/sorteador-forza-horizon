@@ -11,7 +11,8 @@ export interface CarFilter {
   wishlistOnly?: boolean;
   favoriteOnly?: boolean;
   carClasses?: CarClass[];
-  make?: string;
+  /** Vazio ou ausente considera todas as marcas. */
+  makes?: string[];
   rarity?: string;
   maxPrice?: number;
   search?: string;
@@ -101,9 +102,9 @@ function buildWhere(filter: CarFilter): { where: string; params: (string | numbe
     clauses.push(`car_class IN (${filter.carClasses.map(() => '?').join(', ')})`);
     params.push(...filter.carClasses);
   }
-  if (filter.make) {
-    clauses.push('make = ?');
-    params.push(filter.make);
+  if (filter.makes?.length) {
+    clauses.push(`make IN (${filter.makes.map(() => '?').join(', ')})`);
+    params.push(...filter.makes);
   }
   if (filter.rarity) {
     clauses.push('rarity = ?');

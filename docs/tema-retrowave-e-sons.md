@@ -32,7 +32,7 @@ Implementado em [Themes.ts](../constants/Themes.ts). Texto escuro (`#0D0221`) so
 
 ### Estrutura técnica
 
-- [Themes.ts](../constants/Themes.ts): registro dos temas `classic` (claro/escuro do sistema) e `retrowave` (sempre escuro).
+- [Themes.ts](../constants/Themes.ts): registro dos temas `classic-light` (claro), `classic-dark` (escuro) e `retrowave` (sempre escuro). O usuário escolhe em Ajustes; o app não segue mais o tema do sistema.
 - [ThemeProvider.tsx](../providers/ThemeProvider.tsx): contexto que guarda a escolha e a salva no SQLite.
 - [settingsRepository.ts](../database/settingsRepository.ts): tabela `settings` (chave/valor). Criada com `CREATE TABLE IF NOT EXISTS` em [DatabaseProvider.tsx](../database/DatabaseProvider.tsx), sem subir a versão do schema, para não reexecutar o seed.
 - [useThemeColors.ts](../hooks/useThemeColors.ts): é o único ponto que lê a paleta.
@@ -52,7 +52,7 @@ Implementado em [Themes.ts](../constants/Themes.ts). Texto escuro (`#0D0221`) so
 
 ### Regras
 
-- Tema só escuro. Quando o Retrowave estiver selecionado, ignora o modo claro do sistema.
+- O Retrowave é sempre escuro. Os temas são escolhidos pelo usuário em Ajustes, independentemente do modo claro/escuro do sistema.
 - Verificar contraste de texto e do destaque.
 - Verificar desempenho do grid em listas como a do [CarMosaic.tsx](../components/CarMosaic.tsx).
 

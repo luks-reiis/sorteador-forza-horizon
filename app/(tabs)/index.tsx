@@ -7,6 +7,7 @@ import { Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 
 import { CarCard } from '@/components/CarCard';
 import { Chip } from '@/components/Chip';
 import { GameSelector } from '@/components/GameSelector';
+import { MakeSelector } from '@/components/MakeSelector';
 import { PoolSelector } from '@/components/PoolSelector';
 import { RewardBurst } from '@/components/RewardBurst';
 import { useSelectedGame } from '@/context/GameContext';
@@ -44,7 +45,7 @@ export default function SorteioScreen() {
   const sfx = useSoundEffects();
   const [pool, setPool] = useState<Pool>('all');
   const [carClasses, setCarClasses] = useState<CarClass[]>([]);
-  const [make, setMake] = useState<string | null>(null);
+  const [makes, setMakes] = useState<string[]>([]);
   const [wishlistOnly, setWishlistOnly] = useState(false);
   const [result, setResult] = useState<ForzaCar | null>(null);
   const [rewardCount, setRewardCount] = useState(0);
@@ -52,7 +53,7 @@ export default function SorteioScreen() {
   const [rolling, setRolling] = useState(false);
   const [preview, setPreview] = useState<ForzaCar | null>(null);
   const rollIdRef = useRef(0);
-  const { data: makes } = useDatabaseData<string[]>([], (database) => listMakes(database, gameId), [gameId]);
+  const { data: allMakes } = useDatabaseData<string[]>([], (database) => listMakes(database, gameId), [gameId]);
 
   useEffect(() => () => {
     rollIdRef.current += 1;
@@ -61,7 +62,7 @@ export default function SorteioScreen() {
   const [lastGameId, setLastGameId] = useState(gameId);
   if (lastGameId !== gameId) {
     setLastGameId(gameId);
-    setMake(null);
+    setMakes([]);
     setResult(null);
     setMessage(null);
     setRolling(false);
@@ -72,7 +73,7 @@ export default function SorteioScreen() {
     gameId,
     pool,
     carClasses,
-    make: make ?? undefined,
+    makes: makes.length ? makes : undefined,
     wishlistOnly,
   };
 
@@ -149,12 +150,7 @@ export default function SorteioScreen() {
       </Section>
 
       <Section title="Marca">
-        <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-          <Chip label="Todas" selected={make === null} onPress={() => setMake(null)} />
-          {makes.map((item) => (
-            <Chip key={item} label={item} selected={make === item} onPress={() => setMake(item)} />
-          ))}
-        </ScrollView>
+        <MakeSelector makes={allMakes} selected={makes} onChange={setMakes} />
       </Section>
 
       <View style={styles.switchRow}>

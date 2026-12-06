@@ -1,11 +1,17 @@
 import { Tabs } from 'expo-router';
 import { ChartColumn, Dices, Settings, ShoppingCart, Warehouse } from 'lucide-react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { GameProvider } from '@/context/GameContext';
 import { useThemeColors } from '@/hooks/useThemeColors';
 
+const TAB_BAR_BASE_HEIGHT = 49;
+const EXTRA_EDGE_SPACING = 16;
+
 export default function TabLayout() {
   const colors = useThemeColors();
+  const insets = useSafeAreaInsets();
+  const bottomSpacing = insets.bottom + EXTRA_EDGE_SPACING;
 
   return (
     <GameProvider>
@@ -13,7 +19,12 @@ export default function TabLayout() {
         screenOptions={{
           tabBarActiveTintColor: colors.tint,
           tabBarInactiveTintColor: colors.tabIconDefault,
-          tabBarStyle: { backgroundColor: colors.surface },
+          tabBarStyle: {
+            backgroundColor: colors.surface,
+            height: TAB_BAR_BASE_HEIGHT + bottomSpacing,
+            paddingBottom: bottomSpacing,
+          },
+          headerStatusBarHeight: insets.top + EXTRA_EDGE_SPACING,
           headerStyle: { backgroundColor: colors.surface },
           headerTitleStyle: { color: colors.text },
         }}>

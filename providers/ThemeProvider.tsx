@@ -12,13 +12,13 @@ interface ThemeSettings {
 }
 
 const ThemeSettingsContext = createContext<ThemeSettings>({
-  themeId: 'classic',
+  themeId: 'classic-light',
   setThemeId: () => {},
 });
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const db = useDatabase();
-  const [themeId, setState] = useState<ThemeId>('classic');
+  const [themeId, setState] = useState<ThemeId>('classic-light');
 
   useEffect(() => {
     let active = true;
