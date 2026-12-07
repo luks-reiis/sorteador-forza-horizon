@@ -24,7 +24,7 @@ export default function TabLayout() {
             height: TAB_BAR_BASE_HEIGHT + bottomSpacing,
             paddingBottom: bottomSpacing,
           },
-          headerStatusBarHeight: insets.top + EXTRA_EDGE_SPACING,
+          headerStatusBarHeight: insets.top,
           headerStyle: { backgroundColor: colors.surface },
           headerTitleStyle: { color: colors.text },
         }}>
