@@ -18,11 +18,12 @@ export interface ImageCredit {
 }
 
 /** Foto enviada pelo usuário tem prioridade; senão, a imagem que vem junto com o app. */
-export type CarImageSource = ImageSource | number;
+export type CarImageSource = ImageSource;
 
 export function carImageSource(car: { id: string; imageLocal: string | null }): CarImageSource | undefined {
   if (car.imageLocal) return { uri: car.imageLocal };
-  return bundledCarImages[car.id];
+  const url = bundledCarImages[car.id];
+  return url ? { uri: url } : undefined;
 }
 
 export async function getImageStatus(db: SQLiteDatabase): Promise<ImageStatus> {

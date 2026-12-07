@@ -8,6 +8,8 @@ const ROOT = path.join(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'assets', 'data');
 const OUT_DIR = path.join(ROOT, 'assets', 'car-images');
 const CONCURRENCY = 8;
+// Repositório com as imagens. Ele precisa ser publicado com `git push` a partir de OUT_DIR.
+const CDN_BASE = 'https://cdn.jsdelivr.net/gh/luks-reiis/sorteador-forza-horizon-images@main/';
 
 function loadCars() {
   const files = fs.readdirSync(DATA_DIR).filter((name) => /^fh\d+\.json$/.test(name)).sort();
@@ -71,11 +73,11 @@ async function main() {
 
   const bundled = cars.filter((car) => findExisting(car));
   const lines = bundled
-    .map((car) => `  ${JSON.stringify(car.id)}: require('./${findExisting(car)}'),`)
+    .map((car) => `  ${JSON.stringify(car.id)}: ${JSON.stringify(CDN_BASE + findExisting(car))},`)
     .join('\n');
   fs.writeFileSync(
     path.join(OUT_DIR, 'index.ts'),
-    `// Gerado por scripts/bundle-car-images.js. Não editar à mão.\nexport const bundledCarImages: Record<string, number> = {\n${lines}\n};\n`,
+    `// Gerado por scripts/bundle-car-images.js. Não editar à mão.\nexport const bundledCarImages: Record<string, string> = {\n${lines}\n};\n`,
   );
   console.log(`[bundle] índice com ${bundled.length} imagens; ${failed.length} falhas`);
   failed.slice(0, 20).forEach((line) => console.log(`[bundle] falha ${line}`));
