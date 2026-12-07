@@ -248,7 +248,7 @@ function Spark({ left, size, delay, duration, color, height }: SparkProps) {
 const styles = StyleSheet.create({
   wrap: {
     width: '100%',
-    paddingHorizontal: 24,
+    paddingHorizontal: 16,
     paddingVertical: 16,
     overflow: 'hidden',
   },
