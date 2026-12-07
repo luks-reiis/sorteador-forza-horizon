@@ -73,7 +73,7 @@ O app é silencioso hoje. A proposta é um áudio discreto, com clima de sessão
   - Clique ao tocar em Sortear (`click.mp3`).
   - Roleta ao começar o sorteio (`roulette.mp3`).
   - Whoosh ao revelar o carro (`whoosh.mp3`).
-  - Recompensa ao confirmar o resultado (`reward.mp3`, sfx_reward por MATUSTRM, CC0), acompanhada de explosão de partículas e anel de brilho em [RewardBurst.tsx](../components/RewardBurst.tsx).
+  - Recompensa ao confirmar o resultado (`reward.mp3`, sfx_reward por MATUSTRM, CC0), acompanhada da revelação do carro em [WinnerReveal.tsx](../components/WinnerReveal.tsx): flash, tremor, holofote com borda na cor da classe, reflexo na lataria, selo de classe e faíscas.
 - Trilha em loop [berlin-town-loop.mp3](../assets/audio/berlin-town-loop.mp3), tocada em [ajustes.tsx](../app/(tabs)/ajustes.tsx) pelo [useLoopingMusic.ts](../hooks/useLoopingMusic.ts), desligada por padrão. O início mistura o fim da faixa com o começo (crossfade de 10 s, com `afade` e `amix`), então ao repetir não há corte.
 - Créditos dos sons na seção Sobre de Ajustes.
 

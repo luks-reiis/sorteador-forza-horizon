@@ -19,6 +19,7 @@ export const RETROWAVE_COLORS: ThemeColors = {
   background: '#0D0221',
   surface: '#241240',
   border: '#FF2E97',
+  stage: '#1A0838',
   tint: '#FF2E97',
   onTint: '#0D0221',
   tabIconDefault: '#B39DDB',

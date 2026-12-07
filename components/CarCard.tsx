@@ -14,14 +14,15 @@ interface CarCardProps {
   car: ForzaCar;
   onToggle: (flag: CarFlag, value: boolean) => void;
   onImageChange?: (imageLocal: string | null) => void;
+  accentColor?: string;
 }
 
-export function CarCard({ car, onToggle, onImageChange }: CarCardProps) {
+export function CarCard({ car, onToggle, onImageChange, accentColor }: CarCardProps) {
   const colors = useThemeColors();
   const { canChangeImage, openImageOptions } = useCarImageActions(car, onImageChange);
 
   return (
-    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }, neonGlow(colors.glow)]}>
+    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: accentColor ?? colors.border }, accentColor ? styles.accentBorder : null, neonGlow(accentColor ?? colors.glow)]}>
       <View style={styles.info}>
         <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
           {car.fullName}
@@ -75,7 +76,7 @@ export function CarImage({ source }: CarImageProps) {
 
   if (!source) {
     return (
-      <View style={[styles.image, styles.placeholder, { backgroundColor: colors.border }]}>
+      <View style={[styles.image, styles.placeholder, { backgroundColor: colors.stage }]}>
         <Car size={28} color={colors.muted} />
       </View>
     );
@@ -84,7 +85,7 @@ export function CarImage({ source }: CarImageProps) {
   return (
     <Image
       source={source}
-      style={[styles.image, { backgroundColor: colors.border }]}
+      style={[styles.image, { backgroundColor: colors.stage }]}
       contentFit="contain"
       cachePolicy="memory-disk"
       transition={150}
@@ -125,6 +126,9 @@ const styles = StyleSheet.create({
     padding: 12,
     borderRadius: 12,
     borderWidth: 1,
+  },
+  accentBorder: {
+    borderWidth: 2,
   },
   info: {
     marginBottom: 10,

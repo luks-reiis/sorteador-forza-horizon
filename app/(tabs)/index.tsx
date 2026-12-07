@@ -1,15 +1,24 @@
-import * as Haptics from 'expo-haptics';
-import { Image } from 'expo-image';
 import { Dices } from 'lucide-react-native';
 import { type ReactNode, useEffect, useRef, useState } from 'react';
-import { Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import {
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Switch,
+  Text,
+  View,
+} from 'react-native';
 
-import { CarCard } from '@/components/CarCard';
+import {
+  CarRoulette,
+  buildRouletteStrip,
+  type RouletteStrip,
+} from '@/components/CarRoulette';
 import { Chip } from '@/components/Chip';
 import { GameSelector } from '@/components/GameSelector';
 import { MakeSelector } from '@/components/MakeSelector';
 import { PoolSelector } from '@/components/PoolSelector';
-import { RewardBurst } from '@/components/RewardBurst';
+import { WinnerReveal } from '@/components/WinnerReveal';
 import { useSelectedGame } from '@/context/GameContext';
 import { neonGlow } from '@/constants/Themes';
 import {
@@ -28,15 +37,12 @@ import { type CarClass, type ForzaCar } from '@/database/types';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { useThemeColors } from '@/hooks/useThemeColors';
-import { carImageSource } from '@/services/carImages';
-
 const CLASSES: CarClass[] = ['X', 'S2', 'S1', 'A', 'B', 'C', 'D'];
-const FRAME_COUNT = 16;
-const FIRST_FRAME_MS = 70;
-const SLOWDOWN = 1.12;
-const LANDING_MS = 600;
 
-const sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+interface Spin extends RouletteStrip {
+  id: number;
+  winner: ForzaCar;
+}
 
 export default function SorteioScreen() {
   const db = useDatabase();
@@ -48,16 +54,22 @@ export default function SorteioScreen() {
   const [makes, setMakes] = useState<string[]>([]);
   const [wishlistOnly, setWishlistOnly] = useState(false);
   const [result, setResult] = useState<ForzaCar | null>(null);
-  const [rewardCount, setRewardCount] = useState(0);
   const [message, setMessage] = useState<string | null>(null);
   const [rolling, setRolling] = useState(false);
-  const [preview, setPreview] = useState<ForzaCar | null>(null);
+  const [spin, setSpin] = useState<Spin | null>(null);
   const rollIdRef = useRef(0);
-  const { data: allMakes } = useDatabaseData<string[]>([], (database) => listMakes(database, gameId), [gameId]);
+  const { data: allMakes } = useDatabaseData<string[]>(
+    [],
+    (database) => listMakes(database, gameId),
+    [gameId],
+  );
 
-  useEffect(() => () => {
-    rollIdRef.current += 1;
-  }, [gameId]);
+  useEffect(
+    () => () => {
+      rollIdRef.current += 1;
+    },
+    [gameId],
+  );
 
   const [lastGameId, setLastGameId] = useState(gameId);
   if (lastGameId !== gameId) {
@@ -66,7 +78,7 @@ export default function SorteioScreen() {
     setResult(null);
     setMessage(null);
     setRolling(false);
-    setPreview(null);
+    setSpin(null);
   }
 
   const filter: CarFilter = {
@@ -79,7 +91,9 @@ export default function SorteioScreen() {
 
   const toggleClass = (carClass: CarClass) => {
     setCarClasses((current) =>
-      current.includes(carClass) ? current.filter((item) => item !== carClass) : [...current, carClass],
+      current.includes(carClass)
+        ? current.filter((item) => item !== carClass)
+        : [...current, carClass],
     );
   };
 
@@ -90,6 +104,7 @@ export default function SorteioScreen() {
     const candidates = await listCars(db, filter);
     const winner = await pickRandomCar(db, filter);
     if (!winner || candidates.length === 0) {
+      setSpin(null);
       setResult(null);
       setMessage('Nenhum carro com esses filtros.');
       return;
@@ -98,28 +113,18 @@ export default function SorteioScreen() {
     setMessage(null);
     setResult(null);
     setRolling(true);
+    setSpin({ id: rollId, winner, ...buildRouletteStrip(candidates, winner) });
     sfx.playRoulette();
+  };
 
-    let delay = FIRST_FRAME_MS;
-    for (let frame = 0; frame < FRAME_COUNT; frame++) {
-      if (rollIdRef.current !== rollId) return;
-      setPreview(candidates[Math.floor(Math.random() * candidates.length)]);
-      await sleep(delay);
-      delay *= SLOWDOWN;
-    }
+  const finishRoll = async (rollId: number, winner: ForzaCar) => {
     if (rollIdRef.current !== rollId) return;
-    setPreview(winner);
-    sfx.playWhoosh();
-    await sleep(LANDING_MS);
-    if (rollIdRef.current !== rollId) return;
-
     await recordRoll(db, winner.id);
-    setPreview(null);
+    if (rollIdRef.current !== rollId) return;
+
     setRolling(false);
     setResult({ ...winner, timesRolled: winner.timesRolled + 1 });
-    setRewardCount((count) => count + 1);
     sfx.playReward();
-    if (Platform.OS !== 'web') void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
   };
 
   const toggleResultFlag = async (flag: CarFlag, value: boolean) => {
@@ -129,73 +134,90 @@ export default function SorteioScreen() {
   };
 
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: colors.background }} contentContainerStyle={styles.content}>
-      <GameSelector />
+    <ScrollView
+      style={{ flex: 1, backgroundColor: colors.background }}
+      contentContainerStyle={styles.content}
+    >
+      <View>
+        <GameSelector />
 
-      <Section title="Coleção">
-        <PoolSelector value={pool} onChange={setPool} />
-      </Section>
+        <Section title="Coleção">
+          <PoolSelector value={pool} onChange={setPool} />
+        </Section>
 
-      <Section title="Classe">
-        <View style={styles.wrap}>
-          {CLASSES.map((carClass) => (
-            <Chip
-              key={carClass}
-              label={carClass}
-              selected={carClasses.includes(carClass)}
-              onPress={() => toggleClass(carClass)}
-            />
-          ))}
+        <Section title="Classe">
+          <View style={styles.wrap}>
+            {CLASSES.map((carClass) => (
+              <Chip
+                key={carClass}
+                label={carClass}
+                selected={carClasses.includes(carClass)}
+                onPress={() => toggleClass(carClass)}
+              />
+            ))}
+          </View>
+        </Section>
+
+        <Section title="Marca">
+          <MakeSelector makes={allMakes} selected={makes} onChange={setMakes} />
+        </Section>
+
+        <View style={styles.switchRow}>
+          <Text style={{ color: colors.text, fontSize: 15 }}>
+            Só lista de desejos
+          </Text>
+          <Switch value={wishlistOnly} onValueChange={setWishlistOnly} />
         </View>
-      </Section>
 
-      <Section title="Marca">
-        <MakeSelector makes={allMakes} selected={makes} onChange={setMakes} />
-      </Section>
+        <Pressable
+          onPress={() => {
+            sfx.playClick();
+            void sortear();
+          }}
+          disabled={rolling}
+          accessibilityRole="button"
+          style={[
+            styles.rollButton,
+            { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 },
+            neonGlow(colors.glow),
+          ]}
+        >
+          <Dices size={22} color={colors.onTint} />
+          <Text
+            style={{
+              color: colors.onTint,
+              fontSize: 18,
+              fontWeight: '700',
+              marginLeft: 8,
+            }}
+          >
+            Sortear
+          </Text>
+        </Pressable>
 
-      <View style={styles.switchRow}>
-        <Text style={{ color: colors.text, fontSize: 15 }}>Só lista de desejos</Text>
-        <Switch value={wishlistOnly} onValueChange={setWishlistOnly} />
+        {message ? (
+          <Text style={[styles.message, { color: colors.muted }]}>
+            {message}
+          </Text>
+        ) : null}
       </View>
 
-      <Pressable
-        onPress={() => {
-          sfx.playClick();
-          void sortear();
-        }}
-        disabled={rolling}
-        accessibilityRole="button"
-        style={[styles.rollButton, { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 }, neonGlow(colors.glow)]}>
-        <Dices size={22} color={colors.onTint} />
-        <Text style={{ color: colors.onTint, fontSize: 18, fontWeight: '700', marginLeft: 8 }}>Sortear</Text>
-      </Pressable>
-
-      {message ? <Text style={[styles.message, { color: colors.muted }]}>{message}</Text> : null}
-      {rolling && preview ? <RollPreview car={preview} /> : null}
-      {result ? (
-        <View>
-          <CarCard
-            car={result}
-            onToggle={(flag, value) => void toggleResultFlag(flag, value)}
-            onImageChange={(imageLocal) => setResult({ ...result, imageLocal })}
-          />
-          <RewardBurst key={rewardCount} />
-        </View>
+      {rolling && spin ? (
+        <CarRoulette
+          key={spin.id}
+          cars={spin.cars}
+          winnerIndex={spin.winnerIndex}
+          onFinish={() => void finishRoll(spin.id, spin.winner)}
+        />
+      ) : result ? (
+        <WinnerReveal
+          key={spin?.id}
+          car={result}
+          onToggle={(flag, value) => void toggleResultFlag(flag, value)}
+          onImageChange={(imageLocal) => setResult({ ...result, imageLocal })}
+        />
       ) : null}
     </ScrollView>
-  );
-}
-
-function RollPreview({ car }: { car: ForzaCar }) {
-  const colors = useThemeColors();
-
-  return (
-    <View style={[styles.preview, { backgroundColor: colors.surface, borderColor: colors.border }, neonGlow(colors.glow)]}>
-      <Image source={carImageSource(car)} style={styles.previewImage} contentFit="contain" cachePolicy="memory-disk" />
-      <Text style={[styles.previewName, { color: colors.text }]} numberOfLines={2}>
-        {car.fullName}
-      </Text>
-    </View>
   );
 }
 
@@ -203,7 +225,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   const colors = useThemeColors();
   return (
     <View style={styles.section}>
-      <Text style={[styles.sectionTitle, { color: colors.muted }]}>{title}</Text>
+      <Text style={[styles.sectionTitle, { color: colors.muted }]}>
+        {title}
+      </Text>
       {children}
     </View>
   );
@@ -246,23 +270,5 @@ const styles = StyleSheet.create({
   message: {
     textAlign: 'center',
     marginTop: 16,
-  },
-  preview: {
-    marginHorizontal: 16,
-    marginTop: 16,
-    padding: 12,
-    borderRadius: 12,
-    borderWidth: 1,
-    alignItems: 'center',
-  },
-  previewImage: {
-    width: '100%',
-    aspectRatio: 16 / 10,
-  },
-  previewName: {
-    marginTop: 8,
-    fontSize: 16,
-    fontWeight: '700',
-    textAlign: 'center',
   },
 });
