@@ -7,7 +7,11 @@ import { useEffect } from 'react';
 import 'react-native-reanimated';
 
 import { DatabaseProvider } from '@/database/DatabaseProvider';
-import { ThemeProvider as AppThemeProvider, useThemeSettings } from '@/providers/ThemeProvider';
+import { ImageSetupGate } from '@/components/ImageSetupGate';
+import {
+  ThemeProvider as AppThemeProvider,
+  useThemeSettings,
+} from '@/providers/ThemeProvider';
 
 export {
   // Catch any errors thrown by the Layout component.
@@ -45,7 +49,9 @@ export default function RootLayout() {
   return (
     <DatabaseProvider>
       <AppThemeProvider>
-        <RootLayoutNav />
+        <ImageSetupGate>
+          <RootLayoutNav />
+        </ImageSetupGate>
       </AppThemeProvider>
     </DatabaseProvider>
   );

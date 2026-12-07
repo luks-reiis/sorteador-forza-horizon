@@ -1,11 +1,31 @@
-import { useState } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import {
+  Linking,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Switch,
+  Text,
+  View,
+} from 'react-native';
 
 import { THEME_OPTIONS } from '@/constants/Themes';
+import { useDatabase } from '@/database/DatabaseProvider';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useLoopingMusic } from '@/hooks/useLoopingMusic';
 import { useThemeColors } from '@/hooks/useThemeColors';
-import { getImageStatus, type ImageCredit, type ImageStatus, listImageCredits } from '@/services/carImages';
+import {
+  downloadCarImages,
+  fetchLatestImagesVersion,
+  getImageSyncState,
+  type ImageSyncState,
+} from '@/services/carImageSync';
+import {
+  getImageStatus,
+  type ImageCredit,
+  type ImageStatus,
+  listImageCredits,
+} from '@/services/carImages';
 import { useThemeSettings } from '@/providers/ThemeProvider';
 
 const SOURCE_LINKS = [
@@ -25,14 +45,86 @@ const SOUND_CREDITS = [
 export default function AjustesScreen() {
   const colors = useThemeColors();
   const { themeId, setThemeId } = useThemeSettings();
-  const { data: status } = useDatabaseData<ImageStatus>({ bundled: 0, uploaded: 0 }, getImageStatus, []);
-  const { data: credits } = useDatabaseData<ImageCredit[]>([], listImageCredits, []);
+  const db = useDatabase();
+  const { data: status } = useDatabaseData<ImageStatus>(
+    { bundled: 0, uploaded: 0 },
+    getImageStatus,
+    [],
+  );
+  const { data: credits } = useDatabaseData<ImageCredit[]>(
+    [],
+    listImageCredits,
+    [],
+  );
   const [musicOn, setMusicOn] = useState(false);
   useLoopingMusic(musicOn);
+  const [imageSync, setImageSync] = useState<ImageSyncState>({
+    mode: null,
+    version: null,
+  });
+  const [latestVersion, setLatestVersion] = useState<string | null>(null);
+  const [download, setDownload] = useState<{
+    done: number;
+    total: number;
+  } | null>(null);
+  const [imageError, setImageError] = useState<string | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    getImageSyncState(db).then(async (state) => {
+      const latest = await fetchLatestImagesVersion().catch(() => null);
+      if (!active) return;
+      setImageSync(state);
+      setLatestVersion(latest);
+    });
+    return () => {
+      active = false;
+    };
+  }, [db]);
+
+  const isDownloaded = imageSync.mode === 'downloaded';
+  const needsUpdate =
+    isDownloaded &&
+    latestVersion !== null &&
+    latestVersion !== imageSync.version;
+  const imageButtonLabel = !isDownloaded
+    ? 'Baixar imagens'
+    : needsUpdate
+      ? 'Atualizar imagens'
+      : 'Imagens atualizadas';
+  const imageButtonDisabled =
+    download !== null || (isDownloaded && !needsUpdate);
+
+  const runImageDownload = async () => {
+    setImageError(null);
+    setDownload({ done: 0, total: 0 });
+    try {
+      await downloadCarImages(db, (done, total) =>
+        setDownload({ done, total }),
+      );
+    } catch (reason) {
+      setImageError(
+        reason instanceof Error ? reason.message : 'Erro ao baixar as imagens.',
+      );
+    } finally {
+      setDownload(null);
+      const state = await getImageSyncState(db);
+      setImageSync(state);
+      setLatestVersion(await fetchLatestImagesVersion().catch(() => null));
+    }
+  };
 
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: colors.background }} contentContainerStyle={styles.content}>
-      <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+    <ScrollView
+      style={{ flex: 1, backgroundColor: colors.background }}
+      contentContainerStyle={styles.content}
+    >
+      <View
+        style={[
+          styles.card,
+          { backgroundColor: colors.surface, borderColor: colors.border },
+        ]}
+      >
         <Text style={[styles.title, { color: colors.text }]}>Tema</Text>
         {THEME_OPTIONS.map((option) => {
           const selected = option.id === themeId;
@@ -42,58 +134,144 @@ export default function AjustesScreen() {
               accessibilityRole="radio"
               accessibilityState={{ selected }}
               onPress={() => setThemeId(option.id)}
-              style={[styles.option, { borderColor: selected ? colors.tint : colors.border }]}>
+              style={[
+                styles.option,
+                { borderColor: selected ? colors.tint : colors.border },
+              ]}
+            >
               <View style={styles.optionText}>
-                <Text style={{ color: colors.text, fontSize: 15, fontWeight: '600' }}>{option.label}</Text>
-                <Text style={{ color: colors.muted, fontSize: 13 }}>{option.description}</Text>
+                <Text
+                  style={{
+                    color: colors.text,
+                    fontSize: 15,
+                    fontWeight: '600',
+                  }}
+                >
+                  {option.label}
+                </Text>
+                <Text style={{ color: colors.muted, fontSize: 13 }}>
+                  {option.description}
+                </Text>
               </View>
               <View style={[styles.radio, { borderColor: colors.tint }]}>
-                {selected && <View style={[styles.radioDot, { backgroundColor: colors.tint }]} />}
+                {selected && (
+                  <View
+                    style={[styles.radioDot, { backgroundColor: colors.tint }]}
+                  />
+                )}
               </View>
             </Pressable>
           );
         })}
       </View>
 
-      <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+      <View
+        style={[
+          styles.card,
+          { backgroundColor: colors.surface, borderColor: colors.border },
+        ]}
+      >
         <View style={styles.row}>
           <Text style={[styles.title, { color: colors.text }]}>Música</Text>
-          <Switch value={musicOn} onValueChange={setMusicOn} trackColor={{ true: colors.tint }} />
+          <Switch
+            value={musicOn}
+            onValueChange={setMusicOn}
+            trackColor={{ true: colors.tint }}
+          />
         </View>
         <Text style={{ color: colors.muted, fontSize: 13 }}>
-          Música de fundo em loop. Fica ligada só enquanto esta tela está aberta.
+          Música de fundo em loop. Fica ligada só enquanto esta tela está
+          aberta.
         </Text>
       </View>
 
-      <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+      <View
+        style={[
+          styles.card,
+          { backgroundColor: colors.surface, borderColor: colors.border },
+        ]}
+      >
         <Text style={[styles.title, { color: colors.text }]}>Imagens</Text>
         <Text style={{ color: colors.muted, fontSize: 14 }}>
-          {status.bundled} imagens incluídas no app para uso offline
+          {status.bundled} imagens de carros no catálogo
         </Text>
         <Text style={{ color: colors.muted, fontSize: 14 }}>
           {status.uploaded} fotos enviadas por você
         </Text>
+        <Text style={{ color: colors.muted, fontSize: 14 }}>
+          {imageSync.mode === 'downloaded'
+            ? `Salvas no aparelho (versão ${imageSync.version?.slice(0, 7) ?? '?'}). Funcionam sem internet.`
+            : 'Usando as imagens online. Precisa de internet.'}
+        </Text>
+        {imageSync.mode === 'downloaded' && latestVersion === null ? (
+          <Text style={{ color: colors.muted, fontSize: 13 }}>
+            Não foi possível verificar atualizações agora.
+          </Text>
+        ) : null}
+        {download ? (
+          <Text style={{ color: colors.muted, fontSize: 13 }}>
+            Baixando {download.done} de {download.total}…
+          </Text>
+        ) : null}
+        {imageError ? (
+          <Text style={{ color: colors.tint, fontSize: 13 }}>{imageError}</Text>
+        ) : null}
+        <Pressable
+          disabled={imageButtonDisabled}
+          onPress={runImageDownload}
+          style={[
+            styles.button,
+            {
+              backgroundColor: colors.tint,
+              opacity: imageButtonDisabled ? 0.5 : 1,
+            },
+          ]}
+        >
+          <Text
+            style={{
+              color: colors.background,
+              fontWeight: '600',
+              fontSize: 15,
+            }}
+          >
+            {imageButtonLabel}
+          </Text>
+        </Pressable>
         <Text style={{ color: colors.muted, fontSize: 13 }}>
-          Para trocar a foto de um carro, toque na miniatura dele na garagem, na lista de compras ou no sorteio.
+          Para trocar a foto de um carro, toque na miniatura dele na garagem, na
+          lista de compras ou no sorteio.
         </Text>
       </View>
 
-      <View style={[styles.card, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+      <View
+        style={[
+          styles.card,
+          { backgroundColor: colors.surface, borderColor: colors.border },
+        ]}
+      >
         <Text style={[styles.title, { color: colors.text }]}>Sobre</Text>
         <Text style={{ color: colors.muted, fontSize: 14 }}>
-          Companheiro e sorteador de carros para Forza Horizon 1 a 6. Projeto pessoal e de aprendizado, sem fins
-          comerciais.
+          Companheiro e sorteador de carros para Forza Horizon 1 a 6. Projeto
+          pessoal e de aprendizado, sem fins comerciais.
         </Text>
         <Text style={{ color: colors.muted, fontSize: 13 }}>
-          Forza é marca da Microsoft e da Turn 10 Studios. Este app não é oficial e não tem vínculo com elas.
+          Forza é marca da Microsoft e da Turn 10 Studios. Este app não é
+          oficial e não tem vínculo com elas.
         </Text>
 
-        <Text style={[styles.subtitle, { color: colors.text }]}>Créditos das imagens</Text>
+        <Text style={[styles.subtitle, { color: colors.text }]}>
+          Créditos das imagens
+        </Text>
         {credits.length === 0 ? (
-          <Text style={{ color: colors.muted, fontSize: 13 }}>Nenhuma imagem com crédito.</Text>
+          <Text style={{ color: colors.muted, fontSize: 13 }}>
+            Nenhuma imagem com crédito.
+          </Text>
         ) : (
           credits.map((item) => (
-            <Text key={item.credit} style={{ color: colors.muted, fontSize: 13 }}>
+            <Text
+              key={item.credit}
+              style={{ color: colors.muted, fontSize: 13 }}
+            >
               {item.credit} · {item.count} imagens
             </Text>
           ))
@@ -109,7 +287,9 @@ export default function AjustesScreen() {
         <Text style={[styles.subtitle, { color: colors.text }]}>Sites</Text>
         {SOURCE_LINKS.map((link) => (
           <Pressable key={link.url} onPress={() => Linking.openURL(link.url)}>
-            <Text style={{ color: colors.tint, fontSize: 14 }}>{link.label} · {link.url}</Text>
+            <Text style={{ color: colors.tint, fontSize: 14 }}>
+              {link.label} · {link.url}
+            </Text>
           </Pressable>
         ))}
       </View>
@@ -121,6 +301,11 @@ const styles = StyleSheet.create({
   content: {
     padding: 16,
     paddingBottom: 32,
+  },
+  button: {
+    paddingVertical: 12,
+    borderRadius: 10,
+    alignItems: 'center',
   },
   card: {
     padding: 16,
