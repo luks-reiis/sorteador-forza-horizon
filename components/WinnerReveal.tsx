@@ -303,8 +303,8 @@ const styles = StyleSheet.create({
   },
   badge: {
     position: 'absolute',
-    top: 12,
-    right: 14,
+    top: 6,
+    right: 16,
     minWidth: 40,
     paddingHorizontal: 8,
     paddingVertical: 4,
