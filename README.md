@@ -25,7 +25,7 @@ App Android (e web de teste) para quem joga a franquia Forza. Ele reúne uma gar
 - **Compras:** a lista de carros que você quer comprar.
 - **Progresso:** quantos carros você já tem em cada jogo.
 - **Fotos próprias:** envie a sua foto para qualquer carro. Ela tem prioridade sobre a imagem que vem com o app.
-- **Ajustes:** tema (Clássico claro, Clássico escuro ou Retrowave), som, vibração e créditos das músicas e efeitos.
+- **Ajustes:** tema (Clássico claro, Clássico escuro, Retrowave ou Retrowave 2), som, vibração e créditos das músicas e efeitos.
 - **Tema Retrowave:** visual neon com brilho, trilha sonora em loop e efeitos sonoros. A barra de status e a barra de navegação do Android somem enquanto o app está aberto.
 
 ## Tecnologia

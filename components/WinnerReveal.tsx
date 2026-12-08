@@ -21,6 +21,7 @@ import Animated, {
 import { CarCard } from '@/components/CarCard';
 import { type CarFlag } from '@/database/carRepository';
 import { type CarClass, type ForzaCar } from '@/database/types';
+import { useThemeColors } from '@/hooks/useThemeColors';
 
 const SPARK_COUNT = 18;
 const RAY_ANGLES = [0, 30, 60, 90, 120, 150];
@@ -63,6 +64,8 @@ export function WinnerReveal({
   onImageChange,
 }: WinnerRevealProps) {
   const accent = accentForClass(car.carClass);
+  const colors = useThemeColors();
+  const badgeColor = colors.classColors?.[car.carClass] ?? accent;
   const [sparks] = useState(makeSparks);
   const [clip, setClip] = useState({ width: 0, height: 0 });
   const flash = useSharedValue(0);
@@ -179,7 +182,7 @@ export function WinnerReveal({
         <Animated.View
           style={[
             styles.badge,
-            { backgroundColor: accent, borderColor: accent },
+            { backgroundColor: badgeColor, borderColor: badgeColor },
             stampStyle,
           ]}
           pointerEvents="none"

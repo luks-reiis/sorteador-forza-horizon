@@ -39,6 +39,18 @@ Implementado em [Themes.ts](../constants/Themes.ts). Texto escuro (`#0D0221`) so
 - Seletor de tema em [ajustes.tsx](../app/(tabs)/ajustes.tsx).
 - Fora do hook há só uma cor fixa, em [+not-found.tsx](../app/+not-found.tsx).
 
+### Tema Retrowave 2 (versão suave)
+
+Opção `retrowave2` em [Themes.ts](../constants/Themes.ts), ao lado do `retrowave` original, que fica intacto como referência. Sempre escuro.
+
+- Fundo `#121215`, superfícies e chips inativos `#1C1C22`, bordas `#2D2D36` de 1px.
+- Magenta `#E11D74` só no filtro ativo, nos switches ligados e na aba selecionada. Ícones inativos `#71717A`.
+- Botão Sortear com degradê `#E11D74` → `#FF5E3A`, texto branco em negrito, `borderRadius: 14`.
+- Sem borda de destaque nem brilho neon nos cards. A miniatura tem respiro interno (`softCards`).
+- Badge de classe com cores próprias por classe (`classColors`). Os valores são uma escolha de aparência e precisam ser conferidos com a tabela oficial do Forza.
+
+Os campos extras (`gradient`, `switchOn`, `softCards`, `classColors`) são opcionais em `ThemeColors`. Os outros temas não os definem e seguem como antes.
+
 ### Tipografia
 
 - Fonte display tipo Orbitron ou Audiowide para títulos, carregada com `expo-font`.

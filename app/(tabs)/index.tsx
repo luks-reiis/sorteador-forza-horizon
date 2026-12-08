@@ -1,4 +1,5 @@
 import * as Haptics from 'expo-haptics';
+import { LinearGradient } from 'expo-linear-gradient';
 import { Dices } from 'lucide-react-native';
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import {
@@ -172,7 +173,11 @@ export default function SorteioScreen() {
           <Text style={{ color: colors.text, fontSize: 15 }}>
             Só lista de desejos
           </Text>
-          <Switch value={wishlistOnly} onValueChange={setWishlistOnly} />
+          <Switch
+            value={wishlistOnly}
+            onValueChange={setWishlistOnly}
+            trackColor={colors.switchOn ? { false: colors.border, true: colors.switchOn } : undefined}
+          />
         </View>
 
         <Pressable
@@ -184,10 +189,19 @@ export default function SorteioScreen() {
           accessibilityRole="button"
           style={[
             styles.rollButton,
-            { backgroundColor: colors.tint, opacity: rolling ? 0.6 : 1 },
+            colors.gradient ? styles.rollGradient : { backgroundColor: colors.tint },
+            { opacity: rolling ? 0.6 : 1 },
             neonGlow(colors.glow),
           ]}
         >
+          {colors.gradient ? (
+            <LinearGradient
+              colors={colors.gradient}
+              start={{ x: 0, y: 0.5 }}
+              end={{ x: 1, y: 0.5 }}
+              style={StyleSheet.absoluteFill}
+            />
+          ) : null}
           <Dices size={22} color={colors.onTint} />
           <Text
             style={{
@@ -272,6 +286,10 @@ const styles = StyleSheet.create({
     marginTop: 8,
     paddingVertical: 14,
     borderRadius: 12,
+  },
+  rollGradient: {
+    borderRadius: 14,
+    overflow: 'hidden',
   },
   message: {
     textAlign: 'center',

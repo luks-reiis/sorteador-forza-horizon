@@ -5,9 +5,10 @@ import { CarDetailModal } from '@/components/CarDetailModal';
 import { CarMosaic } from '@/components/CarMosaic';
 import { Chip } from '@/components/Chip';
 import { GameSelector } from '@/components/GameSelector';
+import { MakeSelector } from '@/components/MakeSelector';
 import { PoolSelector } from '@/components/PoolSelector';
 import { useSelectedGame } from '@/context/GameContext';
-import { type CarFlag, type Pool, listCars, setCarFlag } from '@/database/carRepository';
+import { type CarFlag, type Pool, listCars, listMakes, setCarFlag } from '@/database/carRepository';
 import { useDatabase } from '@/database/DatabaseProvider';
 import type { ForzaCar } from '@/database/types';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
@@ -18,15 +19,34 @@ export default function GaragemScreen() {
   const { gameId } = useSelectedGame();
   const colors = useThemeColors();
   const [pool, setPool] = useState<Pool>('all');
+  const [makes, setMakes] = useState<string[]>([]);
   const [search, setSearch] = useState('');
   const [favoriteOnly, setFavoriteOnly] = useState(false);
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const { data: allMakes } = useDatabaseData<string[]>(
+    [],
+    (database) => listMakes(database, gameId),
+    [gameId],
+  );
   const { data: cars, refresh } = useDatabaseData<ForzaCar[]>(
     [],
-    (database) => listCars(database, { gameId, pool, search, favoriteOnly }),
-    [gameId, pool, search, favoriteOnly],
+    (database) =>
+      listCars(database, {
+        gameId,
+        pool,
+        search,
+        favoriteOnly,
+        makes: makes.length ? makes : undefined,
+      }),
+    [gameId, pool, makes, search, favoriteOnly],
   );
   const selected = cars.find((car) => car.id === selectedId) ?? null;
+
+  const [lastGameId, setLastGameId] = useState(gameId);
+  if (lastGameId !== gameId) {
+    setLastGameId(gameId);
+    setMakes([]);
+  }
 
   const toggle = async (car: ForzaCar, flag: CarFlag, value: boolean) => {
     await setCarFlag(db, car.id, flag, value);
@@ -37,6 +57,9 @@ export default function GaragemScreen() {
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <GameSelector />
       <PoolSelector value={pool} onChange={setPool} />
+      <View style={styles.makeRow}>
+        <MakeSelector makes={allMakes} selected={makes} onChange={setMakes} />
+      </View>
       <View style={styles.filterRow}>
         <Chip label="★ Favoritos" selected={favoriteOnly} onPress={() => setFavoriteOnly(!favoriteOnly)} />
       </View>
@@ -74,6 +97,10 @@ const styles = StyleSheet.create({
   },
   filterRow: {
     flexDirection: 'row',
+    paddingHorizontal: 16,
+    paddingVertical: 4,
+  },
+  makeRow: {
     paddingHorizontal: 16,
     paddingVertical: 4,
   },

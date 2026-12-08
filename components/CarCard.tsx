@@ -20,9 +20,10 @@ interface CarCardProps {
 export function CarCard({ car, onToggle, onImageChange, accentColor }: CarCardProps) {
   const colors = useThemeColors();
   const { canChangeImage, openImageOptions } = useCarImageActions(car, onImageChange);
+  const cardAccent = colors.softCards ? undefined : accentColor;
 
   return (
-    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: accentColor ?? colors.border }, accentColor ? styles.accentBorder : null, neonGlow(accentColor ?? colors.glow)]}>
+    <View style={[styles.card, { backgroundColor: colors.surface, borderColor: cardAccent ?? colors.border }, cardAccent ? styles.accentBorder : null, neonGlow(cardAccent ?? colors.glow)]}>
       <View style={styles.info}>
         <Text style={[styles.name, { color: colors.text }]} numberOfLines={2}>
           {car.fullName}
@@ -73,10 +74,11 @@ interface CarImageProps {
 /** Miniatura do carro; sem imagem, mostra um placeholder do mesmo tamanho. */
 export function CarImage({ source }: CarImageProps) {
   const colors = useThemeColors();
+  const framed = colors.softCards ? styles.framed : null;
 
   if (!source) {
     return (
-      <View style={[styles.image, styles.placeholder, { backgroundColor: colors.stage }]}>
+      <View style={[styles.image, styles.placeholder, { backgroundColor: colors.stage }, framed]}>
         <Car size={28} color={colors.muted} />
       </View>
     );
@@ -85,7 +87,7 @@ export function CarImage({ source }: CarImageProps) {
   return (
     <Image
       source={source}
-      style={[styles.image, { backgroundColor: colors.stage }]}
+      style={[styles.image, { backgroundColor: colors.stage }, framed]}
       contentFit="contain"
       cachePolicy="memory-disk"
       transition={150}
@@ -145,6 +147,9 @@ const styles = StyleSheet.create({
   placeholder: {
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  framed: {
+    padding: 14,
   },
   name: {
     fontSize: 16,
