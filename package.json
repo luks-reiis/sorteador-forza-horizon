@@ -1,6 +1,6 @@
 {
   "name": "forza-companion",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "main": "expo-router/entry",
   "dependencies": {
     "@react-native-community/slider": "5.2.1",
