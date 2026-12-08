@@ -1,6 +1,8 @@
+import * as Haptics from 'expo-haptics';
 import { Dices } from 'lucide-react-native';
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import {
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -37,6 +39,7 @@ import { type CarClass, type ForzaCar } from '@/database/types';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useSoundEffects } from '@/hooks/useSoundEffects';
 import { useThemeColors } from '@/hooks/useThemeColors';
+import { useFeedbackSettings } from '@/providers/FeedbackSettingsProvider';
 const CLASSES: CarClass[] = ['X', 'S2', 'S1', 'A', 'B', 'C', 'D'];
 
 interface Spin extends RouletteStrip {
@@ -49,6 +52,7 @@ export default function SorteioScreen() {
   const { gameId } = useSelectedGame();
   const colors = useThemeColors();
   const sfx = useSoundEffects();
+  const { hapticsOn } = useFeedbackSettings();
   const [pool, setPool] = useState<Pool>('all');
   const [carClasses, setCarClasses] = useState<CarClass[]>([]);
   const [makes, setMakes] = useState<string[]>([]);
@@ -125,6 +129,8 @@ export default function SorteioScreen() {
     setRolling(false);
     setResult({ ...winner, timesRolled: winner.timesRolled + 1 });
     sfx.playReward();
+    if (hapticsOn && Platform.OS !== 'web')
+      void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
   };
 
   const toggleResultFlag = async (flag: CarFlag, value: boolean) => {

@@ -1,9 +1,7 @@
-import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useEffect, useState } from 'react';
 import {
   type LayoutChangeEvent,
-  Platform,
   StyleSheet,
   Text,
   View,
@@ -76,9 +74,6 @@ export function WinnerReveal({
   const stamp = useSharedValue(0);
 
   useEffect(() => {
-    if (Platform.OS !== 'web')
-      void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
-
     flash.value = withSequence(
       withTiming(0.65, { duration: 0 }),
       withTiming(0, { duration: 180 }),

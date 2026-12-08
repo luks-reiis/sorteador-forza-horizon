@@ -77,7 +77,7 @@ O app é silencioso hoje. A proposta é um áudio discreto, com clima de sessão
 - Trilha em loop [berlin-town-loop.mp3](../assets/audio/berlin-town-loop.mp3), tocada em [ajustes.tsx](../app/(tabs)/ajustes.tsx) pelo [useLoopingMusic.ts](../hooks/useLoopingMusic.ts), desligada por padrão. O início mistura o fim da faixa com o começo (crossfade de 10 s, com `afade` e `amix`), então ao repetir não há corte.
 - Créditos dos sons na seção Sobre de Ajustes.
 
-Pendente: liga/desliga dos efeitos em Ajustes e testar em aparelho.
+Ligar/desligar efeitos sonoros e vibração fica em Ajustes (ligados por padrão, salvos no banco). Volume da música e dos efeitos tem slider de 0 a 100% (passos de 5%), também salvo no banco e aplicado como multiplicador sobre o volume base de cada som. Os efeitos usam `mixWithOthers` e não pausam Spotify ou outros apps; a música do app mantém `doNotMix`, via [audioSession.ts](../lib/audioSession.ts). Pendente: testar em aparelho Android.
 
 ### Licenças
 
@@ -111,7 +111,7 @@ Não usar trilhas de GTA nem sons de Forza: têm direitos autorais.
 
 - `expo-audio` (recomendado pela documentação do SDK 58).
 - Respeitar o modo silencioso do iPhone.
-- Controle de volume e liga/desliga em Ajustes.
+- Volume da música e dos efeitos, e liga/desliga, em Ajustes.
 
 ## Gerar o APK
 

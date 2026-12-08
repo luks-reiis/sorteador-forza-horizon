@@ -8,6 +8,7 @@ import 'react-native-reanimated';
 
 import { DatabaseProvider } from '@/database/DatabaseProvider';
 import { ImageSetupGate } from '@/components/ImageSetupGate';
+import { FeedbackSettingsProvider } from '@/providers/FeedbackSettingsProvider';
 import {
   ThemeProvider as AppThemeProvider,
   useThemeSettings,
@@ -49,9 +50,11 @@ export default function RootLayout() {
   return (
     <DatabaseProvider>
       <AppThemeProvider>
-        <ImageSetupGate>
-          <RootLayoutNav />
-        </ImageSetupGate>
+        <FeedbackSettingsProvider>
+          <ImageSetupGate>
+            <RootLayoutNav />
+          </ImageSetupGate>
+        </FeedbackSettingsProvider>
       </AppThemeProvider>
     </DatabaseProvider>
   );

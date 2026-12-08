@@ -1,3 +1,4 @@
+import Slider from '@react-native-community/slider';
 import { useEffect, useState } from 'react';
 import {
   Linking,
@@ -14,6 +15,10 @@ import { useDatabase } from '@/database/DatabaseProvider';
 import { useDatabaseData } from '@/hooks/useDatabaseData';
 import { useLoopingMusic } from '@/hooks/useLoopingMusic';
 import { useThemeColors } from '@/hooks/useThemeColors';
+import {
+  useFeedbackSettings,
+  type Volume,
+} from '@/providers/FeedbackSettingsProvider';
 import {
   downloadCarImages,
   fetchLatestImagesVersion,
@@ -33,6 +38,40 @@ const SOURCE_LINKS = [
   { label: 'ForzaLabs', url: 'https://forza.labsgg.com' },
   { label: 'Planet Carz', url: 'https://www.planetcarsz.com' },
 ];
+
+function VolumeSlider({
+  label,
+  value,
+  onChange,
+}: {
+  label: string;
+  value: Volume;
+  onChange: (volume: Volume) => void;
+}) {
+  const colors = useThemeColors();
+  const percent = Math.round(value * 100);
+  return (
+    <View style={{ gap: 4 }}>
+      <View style={styles.row}>
+        <Text style={{ color: colors.text, fontSize: 14, fontWeight: '600' }}>
+          {label}
+        </Text>
+        <Text style={{ color: colors.muted, fontSize: 14 }}>{percent}%</Text>
+      </View>
+      <Slider
+        accessibilityLabel={label}
+        value={value}
+        onValueChange={onChange}
+        minimumValue={0}
+        maximumValue={1}
+        step={0.05}
+        minimumTrackTintColor={colors.tint}
+        maximumTrackTintColor={colors.border}
+        thumbTintColor={colors.tint}
+      />
+    </View>
+  );
+}
 
 const SOUND_CREDITS = [
   'Retro UI Click por SignatureSoundsOrg (Freesound, CC0)',
@@ -58,6 +97,16 @@ export default function AjustesScreen() {
   );
   const [musicOn, setMusicOn] = useState(false);
   useLoopingMusic(musicOn);
+  const {
+    sfxOn,
+    setSfxOn,
+    hapticsOn,
+    setHapticsOn,
+    sfxVolume,
+    setSfxVolume,
+    musicVolume,
+    setMusicVolume,
+  } = useFeedbackSettings();
   const [imageSync, setImageSync] = useState<ImageSyncState>({
     mode: null,
     version: null,
@@ -182,6 +231,46 @@ export default function AjustesScreen() {
         <Text style={{ color: colors.muted, fontSize: 13 }}>
           Música de fundo em loop. Fica ligada só enquanto esta tela está
           aberta.
+        </Text>
+        <VolumeSlider
+          label="Volume da música"
+          value={musicVolume}
+          onChange={setMusicVolume}
+        />
+      </View>
+
+      <View
+        style={[
+          styles.card,
+          { backgroundColor: colors.surface, borderColor: colors.border },
+        ]}
+      >
+        <View style={styles.row}>
+          <Text style={[styles.title, { color: colors.text }]}>
+            Efeitos sonoros
+          </Text>
+          <Switch
+            value={sfxOn}
+            onValueChange={setSfxOn}
+            trackColor={{ true: colors.tint }}
+          />
+        </View>
+        <VolumeSlider
+          label="Volume dos efeitos"
+          value={sfxVolume}
+          onChange={setSfxVolume}
+        />
+        <View style={styles.row}>
+          <Text style={[styles.title, { color: colors.text }]}>Vibração</Text>
+          <Switch
+            value={hapticsOn}
+            onValueChange={setHapticsOn}
+            trackColor={{ true: colors.tint }}
+          />
+        </View>
+        <Text style={{ color: colors.muted, fontSize: 13 }}>
+          Efeitos sonoros não pausam o Spotify ou outros apps de música. A
+          vibração acompanha o sorteio e a revelação do carro.
         </Text>
       </View>
 

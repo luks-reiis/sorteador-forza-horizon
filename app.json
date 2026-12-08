@@ -48,7 +48,8 @@
       "expo-sqlite",
       "expo-image",
       "expo-sharing",
-      "expo-audio"
+      "expo-audio",
+      "react-native-zip-archive"
     ],
     "experiments": {
       "typedRoutes": true

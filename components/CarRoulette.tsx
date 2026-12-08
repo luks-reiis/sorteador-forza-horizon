@@ -19,6 +19,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 
+import { useFeedbackSettings } from '@/providers/FeedbackSettingsProvider';
+
 import { CarImage } from '@/components/CarCard';
 import { neonGlow } from '@/constants/Themes';
 import { useThemeColors } from '@/hooks/useThemeColors';
@@ -62,6 +64,7 @@ interface CarRouletteProps {
 /** Roleta horizontal: a faixa desliza até o vencedor parar sob o ponteiro central. Remonte com `key` para cada sorteio. */
 export function CarRoulette({ cars, winnerIndex, onFinish }: CarRouletteProps) {
   const colors = useThemeColors();
+  const { hapticsOn } = useFeedbackSettings();
   const translateX = useSharedValue(0);
   const containerWidth = useSharedValue(0);
   const spinning = useSharedValue(false);
@@ -75,12 +78,12 @@ export function CarRoulette({ cars, winnerIndex, onFinish }: CarRouletteProps) {
   }, [onFinish]);
 
   const tick = useCallback(() => {
-    if (Platform.OS === 'web') return;
+    if (!hapticsOn || Platform.OS === 'web') return;
     const now = Date.now();
     if (now - lastTickRef.current < TICK_MIN_MS) return;
     lastTickRef.current = now;
     void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-  }, []);
+  }, [hapticsOn]);
 
   // Cada troca de índice significa que uma borda de card passou pelo ponteiro.
   useAnimatedReaction(
