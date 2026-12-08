@@ -41,6 +41,16 @@ Opção recomendada: manter o repositório de imagens e colocar os lotes nele, s
 
 Alternativa: publicar os lotes como assets de uma GitHub Release. Não tem o limite de 20 MB, mas o download não passa pelo jsDelivr, então o cache e o comportamento de rede mudam.
 
+#### Publicar os lotes
+
+O `GITHUB_TOKEN` do Codespace não tem permissão de escrita em `luks-reiis/sorteador-forza-horizon-images`, e o push falha com 403. Use o secret do Codespace `IMAGES_REPO_TOKEN`, que tem essa permissão, sem gravá-lo em arquivo:
+
+```bash
+git -c credential.helper= -c 'credential.helper=!f() { echo username=x-access-token; echo "password=$IMAGES_REPO_TOKEN"; }; f' push origin HEAD:main
+```
+
+Execute no clone do repositório de imagens, depois de gerar os lotes com `node scripts/build-image-batches.js <repo-dir>`.
+
 ### Descompactação no aparelho
 
 - A `expo-file-system` não descompacta arquivos. Isso foi conferido no pacote instalado.
@@ -65,15 +75,17 @@ Minha recomendação: opção A. O custo é um APK novo, que já estamos planeja
 
 1. Script novo (ou extensão de `scripts/bundle-car-images.js`) que gera os lotes e o manifesto a partir de `assets/car-images/`.
 2. Publicar os lotes e o manifesto no repositório de imagens, com um commit por atualização.
-3. Trocar `downloadCarImages` em `services/carImageSync.ts` para baixar lotes, conferir o hash e descompactar.
+3. Trocar `downloadCarImages` em `services/carImageSync.ts` para baixar lotes em uma pasta de staging, conferir o hash, descompactar e só então trocar a pasta antiga pela nova e gravar a versão. Se algo falhar, a versão anterior continua válida.
 4. Manter o CDN por arquivo como fallback (já é o modo `remote`).
 5. Medir no celular o tempo total e a taxa de falha antes e depois.
 
-## Decisões em aberto
+## Decisões
 
-- Opção de descompactação: nativa (exige APK novo) ou JavaScript (medir antes).
-- Hospedagem: repositório de imagens com jsDelivr, ou GitHub Release.
-- Tamanho alvo dos lotes (sugestão: 15 MB).
+- Descompactação: nativa, direto (`react-native-zip-archive`). Exige APK novo; o APK faz parte da versão `2.0.0`.
+- Tamanho dos lotes: 15 MB.
+- Zip sem compressão (store). As imagens já são comprimidas, e o ganho de tamanho é pequeno.
+- Atribuição de arquivos a lotes por `hash(nomeDoArquivo) % N`, para que uma inserção não reembaralhe os lotes seguintes.
+- Hospedagem: repositório de imagens com jsDelivr, ainda em aberto.
 - Direitos de redistribuição das imagens, que continuam pendentes.
 
 ## Como validar
